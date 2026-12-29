@@ -1,0 +1,3019 @@
+[
+ {
+  "slug": "the-line",
+  "name": "The Line",
+  "type": "city",
+  "country": "SA",
+  "place": "Neom, Tabuk Province",
+  "also": "Neom",
+  "lat": 28.0792,
+  "lon": 35.2204,
+  "km": 16,
+  "rank": 1,
+  "what": "A city meant to be 170 kilometers long and only 200 meters wide, straight through the desert of northwestern Saudi Arabia. It was announced in 2021 for nine million people. By 2025 the plans had been cut back sharply.",
+  "look": "A thin, perfectly straight line runs from left to right above the bay. It is the trench and the row of foundations, up to a few hundred meters wide, and it only appears in the pictures after 2021.",
+  "dates": [
+   [
+    "2021",
+    "The project is announced"
+   ],
+   [
+    "2022",
+    "Earthworks along the line become visible from space"
+   ],
+   [
+    "April 2024",
+    "Reports say that the first stage is cut to 2.4 kilometers"
+   ],
+   [
+    "September 2025",
+    "Work is suspended"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/The_Line,_Saudi_Arabia"
+ },
+ {
+  "slug": "starbase",
+  "name": "SpaceX Starbase",
+  "type": "factory",
+  "country": "US",
+  "place": "Boca Chica, Texas",
+  "also": "Starship, Brownsville",
+  "lat": 25.9873,
+  "lon": -97.17,
+  "km": 5,
+  "rank": 2,
+  "what": "The place where SpaceX builds and launches Starship, between tidal flats and a beach on the Gulf coast close to the border with Mexico. It became a town of its own in 2025.",
+  "look": "The white dots by the river on the left are the factory, the small bright spot near the beach on the right is the launch site. In 2017 both places are almost empty.",
+  "dates": [
+   [
+    "2014",
+    "The site is chosen"
+   ],
+   [
+    "April 2023",
+    "First flight of the complete Starship"
+   ],
+   [
+    "May 2025",
+    "Residents vote to found the city of Starbase"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/SpaceX_Starbase"
+ },
+ {
+  "slug": "forest-city",
+  "name": "Forest City",
+  "type": "land",
+  "country": "MY",
+  "place": "Johor, opposite Singapore",
+  "also": "Country Garden",
+  "lat": 1.3358,
+  "lon": 103.587,
+  "km": 5,
+  "need": 0.95,
+  "rank": 3,
+  "what": "A city for 700,000 people on artificial islands, begun by a Chinese developer. Buyers stayed away, the developer ran into debt, and it became known around the world as a ghost town.",
+  "look": "In 2017 the island is bare sand. Buildings throw long shadows by 2020, and then the picture hardly changes any more, except that the empty parts turn green.",
+  "dates": [
+   [
+    "March 2016",
+    "Official opening"
+   ],
+   [
+    "September 2024",
+    "The government announces tax breaks to revive it"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Forest_City,_Johor"
+ },
+ {
+  "slug": "jeddah-tower",
+  "name": "Jeddah Tower",
+  "type": "city",
+  "country": "SA",
+  "place": "Jeddah",
+  "also": "Kingdom Tower",
+  "lat": 21.7357,
+  "lon": 39.0825,
+  "km": 4,
+  "rank": 4,
+  "what": "The tower is planned as the first building in the world that is one kilometer tall. Work began in 2013, stood still for years and started again in 2025.",
+  "look": "Look for the shadow, not for the tower. In the early pictures it is a short stroke in the middle of the round building site, in the newest one it falls like the hand of a sundial across the desert.",
+  "dates": [
+   [
+    "2013",
+    "Construction begins"
+   ],
+   [
+    "January 2018",
+    "Work stops"
+   ],
+   [
+    "January 2025",
+    "Work starts again"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Jeddah_Tower"
+ },
+ {
+  "slug": "egypt-capital",
+  "name": "Egypt's New Capital",
+  "type": "city",
+  "country": "EG",
+  "place": "East of Cairo",
+  "also": "New Administrative Capital, NAC",
+  "lat": 30.005,
+  "lon": 31.74,
+  "km": 14,
+  "rank": 5,
+  "what": "A new seat of government in the desert east of Cairo, built since the middle of the 2010s. More than a dozen ministries have moved there, and the president was sworn in there in 2024.",
+  "look": "The first pictures show curved roads drawn on empty sand. District by district the desert between them fills up, and a long green strip, the park called Green River, grows through the city.",
+  "dates": [
+   [
+    "2015",
+    "The plan is announced"
+   ],
+   [
+    "2023",
+    "Fourteen ministries and offices have moved"
+   ],
+   [
+    "April 2024",
+    "Officially inaugurated with the president's oath"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/The_New_Capital"
+ },
+ {
+  "slug": "stargate-abilene",
+  "name": "Stargate Abilene",
+  "type": "data",
+  "country": "US",
+  "place": "Abilene, Texas",
+  "also": "OpenAI, Oracle, Crusoe",
+  "lat": 32.4973,
+  "lon": -99.78,
+  "km": 5,
+  "rank": 5,
+  "what": "The first site of Stargate, the data center program of OpenAI, Oracle and SoftBank. Eight long halls stand on what was ranch land.",
+  "look": "Dry ranch land in 2023. At the end of 2024 the first two halls stand on a red clearing, and one year later there are eight, with a second group beside them.",
+  "dates": [
+   [
+    "June 2024",
+    "Construction begins"
+   ],
+   [
+    "January 2025",
+    "Stargate is announced at the White House"
+   ],
+   [
+    "September 2025",
+    "The first halls are running"
+   ]
+  ],
+  "source": "announcements by OpenAI and Crusoe"
+ },
+ {
+  "slug": "gerd",
+  "name": "Grand Ethiopian Renaissance Dam",
+  "type": "dam",
+  "country": "ET",
+  "place": "Blue Nile",
+  "also": "GERD, Hidase",
+  "lat": 11.215,
+  "lon": 35.0946,
+  "km": 11,
+  "rank": 6,
+  "what": "The largest hydroelectric dam in Africa, on the Blue Nile close to the border with Sudan. The lake behind it has been filling since 2020.",
+  "look": "At first the brown river winds through a building site. Then the dark lake pushes in from the right and climbs higher every year, and the river below the wall turns from brown to green.",
+  "dates": [
+   [
+    "2011",
+    "Construction begins"
+   ],
+   [
+    "July 2020",
+    "The lake starts to fill"
+   ],
+   [
+    "February 2022",
+    "First electricity"
+   ],
+   [
+    "September 2025",
+    "Inaugurated"
+   ]
+  ],
+  "land": true,
+  "hero": true,
+  "wiki": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam"
+ },
+ {
+  "slug": "hyperion",
+  "name": "Meta Hyperion",
+  "type": "data",
+  "country": "US",
+  "place": "Richland Parish, Louisiana",
+  "also": "Holly Ridge",
+  "lat": 32.51,
+  "lon": -91.6375,
+  "km": 7,
+  "rank": 6,
+  "what": "Meta's largest data center for artificial intelligence, on flat farmland in the northeast of Louisiana. In 2026 the company raised the plan to a power use of five gigawatts.",
+  "look": "Nothing but fields until the end of 2024. One year later a strip several kilometers long is torn open from top to bottom, and rows of white halls stand in it in 2026.",
+  "dates": [
+   [
+    "December 2024",
+    "Announced"
+   ],
+   [
+    "July 2026",
+    "The plan is raised to five gigawatts"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Hyperion_Data_Center"
+ },
+ {
+  "slug": "fehmarnbelt",
+  "name": "Fehmarnbelt tunnel",
+  "type": "link",
+  "country": "DK",
+  "place": "Lolland, Denmark",
+  "also": "Femern, Puttgarden, Rødby",
+  "lat": 54.6478,
+  "lon": 11.3822,
+  "km": 6,
+  "rank": 7,
+  "what": "The longest immersed tunnel in the world, 18 kilometers under the Baltic Sea between Denmark and Germany. Its concrete pieces are cast in a factory built for this purpose on the Danish coast and then sunk into a trench.",
+  "look": "Fields and a straight dike become a harbor, then rows of long factory halls. New land grows along the shore from the sand and clay dug out of the sea floor.",
+  "dates": [
+   [
+    "2020",
+    "Work on the Danish side begins"
+   ],
+   [
+    "2024",
+    "The factory for the tunnel pieces is opened"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel"
+ },
+ {
+  "slug": "khavda",
+  "name": "Khavda Renewable Energy Park",
+  "type": "solar",
+  "country": "IN",
+  "place": "Rann of Kutch, Gujarat",
+  "also": "Adani, largest solar park",
+  "lat": 24.08,
+  "lon": 69.42,
+  "km": 22,
+  "rank": 7,
+  "what": "What is planned as the largest power plant in the world, with sun and wind, is being built on a salt desert near the border with Pakistan. The whole park is planned to cover 726 square kilometers. The frame shows only a part of it.",
+  "look": "A pattern of mud and salt until 2022. Then dark blue fields push in from the top left, and the dotted lines between them are wind turbines and their paths. The green squares at the bottom look like the ponds of a salt works.",
+  "dates": [
+   [
+    "December 2020",
+    "Foundation stone"
+   ],
+   [
+    "March 2024",
+    "One gigawatt is running"
+   ],
+   [
+    "March 2026",
+    "9.4 gigawatts are running"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Gujarat_Hybrid_Renewable_Energy_Park"
+ },
+ {
+  "slug": "palm-jebel-ali",
+  "name": "Palm Jebel Ali",
+  "type": "land",
+  "country": "AE",
+  "place": "Dubai",
+  "also": "Palm island",
+  "lat": 25.012,
+  "lon": 54.985,
+  "km": 10,
+  "need": 0.85,
+  "rank": 8,
+  "what": "The bigger sister of the famous Palm Jumeirah. The sand was laid from 2002, then the financial crisis left the palm empty for well over ten years, until Dubai started it again.",
+  "look": "The shape of a palm tree with a ring around it has been there all along. What changes is on it: the fronds get their final outline, roads and the first houses.",
+  "dates": [
+   [
+    "October 2002",
+    "Sand filling begins"
+   ],
+   [
+    "2009",
+    "Everything stops"
+   ],
+   [
+    "2023",
+    "The project is started again"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Palm_Jebel_Ali"
+ },
+ {
+  "slug": "oxagon",
+  "name": "Oxagon",
+  "type": "port",
+  "country": "SA",
+  "place": "Neom, Tabuk Province",
+  "also": "Neom, Port of Neom, Duba",
+  "lat": 27.5684,
+  "lon": 35.545,
+  "km": 8,
+  "rank": 9,
+  "what": "The industrial city and port of Neom on the Red Sea, planned as an eight-sided town that partly floats. What is being built so far is the port, on the site of the old Duba harbor.",
+  "look": "In the first years there is a small harbor basin with a narrow entrance. Later a much longer basin is cut into the land next to it, dark blue against the sand.",
+  "dates": [
+   [
+    "2021",
+    "Oxagon is announced"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Neom"
+ },
+ {
+  "slug": "giga-berlin",
+  "name": "Tesla Gigafactory Berlin",
+  "type": "factory",
+  "country": "DE",
+  "place": "Grünheide, Brandenburg",
+  "also": "Giga Berlin, Tesla",
+  "lat": 52.398,
+  "lon": 13.795,
+  "km": 5,
+  "rank": 10,
+  "what": "Tesla's car factory in the pine forests southeast of Berlin. Its first cars were delivered in March 2022, a little more than two years after the first trees were cut.",
+  "look": "A motorway and dark forest, nothing else, until 2019. Then a pale rectangle is cut into the trees, and the white roof of the main hall appears within a year.",
+  "dates": [
+   [
+    "November 2019",
+    "The site is announced"
+   ],
+   [
+    "Early 2020",
+    "The forest is cleared"
+   ],
+   [
+    "March 2022",
+    "The factory opens"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Gigafactory_Berlin-Brandenburg"
+ },
+ {
+  "slug": "texcoco",
+  "name": "Texcoco airport, cancelled",
+  "type": "airport",
+  "country": "MX",
+  "place": "Lake Texcoco, Mexico City",
+  "also": "NAIM",
+  "lat": 19.5208,
+  "lon": -98.995,
+  "km": 11,
+  "rank": 10,
+  "what": "Mexico City's huge new airport on the bed of a dried-out lake was about a third finished when it was cancelled after a public vote in 2018. The ground is now a nature park.",
+  "look": "The cross shape in the middle was going to be the terminal, the long pale strips were the runways. After 2018 nothing is added. Water and green plants take them back.",
+  "dates": [
+   [
+    "2015",
+    "Construction begins"
+   ],
+   [
+    "October 2018",
+    "A vote decides against the airport"
+   ],
+   [
+    "August 2024",
+    "The park on the lake bed opens"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Mexico_City_Texcoco_Airport"
+ },
+ {
+  "slug": "giga-texas",
+  "name": "Tesla Gigafactory Texas",
+  "type": "factory",
+  "country": "US",
+  "place": "Austin, Texas",
+  "also": "Giga Texas, Giga Austin",
+  "lat": 30.222,
+  "lon": -97.617,
+  "km": 5,
+  "rank": 11,
+  "what": "Tesla's largest factory and its headquarters, on the Colorado River east of Austin. The main building is more than a kilometer long.",
+  "look": "In 2019 there are old gravel pits beside the river. In 2020 a long rectangle is cleared, and in 2021 a single white roof more than a kilometer long covers it.",
+  "dates": [
+   [
+    "July 2020",
+    "Construction begins"
+   ],
+   [
+    "Late 2021",
+    "The first cars are made"
+   ],
+   [
+    "April 2022",
+    "Official opening"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Gigafactory_Texas"
+ },
+ {
+  "slug": "long-thanh",
+  "name": "Long Thanh airport",
+  "type": "airport",
+  "country": "VN",
+  "place": "Đồng Nai, near Ho Chi Minh City",
+  "also": "Saigon",
+  "lat": 10.775,
+  "lon": 107.0409,
+  "km": 9,
+  "need": 0.96,
+  "rank": 11,
+  "what": "The new main airport for the area of Ho Chi Minh City, planned for up to 100 million passengers a year when all stages are built.",
+  "look": "Rubber plantations, dark green, cover the site at first. They are cleared to bare red earth, and on it a runway and a terminal shaped like a lotus flower take form.",
+  "dates": [
+   [
+    "January 2021",
+    "Construction begins"
+   ],
+   [
+    "December 2025",
+    "Inaugurated, before the first passengers"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Long_Thanh_International_Airport"
+ },
+ {
+  "slug": "qiddiya",
+  "name": "Qiddiya City",
+  "type": "leisure",
+  "country": "SA",
+  "place": "Riyadh Province",
+  "also": "Six Flags Qiddiya",
+  "lat": 24.5889,
+  "lon": 46.3235,
+  "km": 8,
+  "rank": 12,
+  "what": "A city for entertainment, sports and motor racing at the edge of the Tuwaiq cliffs, about 45 kilometers from Riyadh. It is one of the big projects of the Saudi state.",
+  "look": "The cliffs run through the frame like torn paper. Around 2019 the white cuts of quarries and roads appear, then the theme parks and the racing track fill the plain between the cliff arms.",
+  "dates": [
+   [
+    "2017",
+    "The project is announced"
+   ],
+   [
+    "Early 2019",
+    "Construction begins"
+   ],
+   [
+    "December 2025",
+    "The Six Flags park opens"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Qiddiya_City"
+ },
+ {
+  "slug": "tsmc-arizona",
+  "name": "TSMC Arizona",
+  "type": "chips",
+  "country": "US",
+  "place": "Phoenix, Arizona",
+  "also": "Fab 21",
+  "lat": 33.7777,
+  "lon": -112.16,
+  "km": 5,
+  "rank": 13,
+  "what": "The first factories of the Taiwanese chip maker for advanced chips in the United States. The company has since raised its plan to at least ten factories on this desert site.",
+  "look": "Empty desert with dry stream beds until 2020. Then a square is cut out of it, and each year another block of buildings stands inside. The dark rectangle next to it is a pond.",
+  "dates": [
+   [
+    "May 2020",
+    "Announced"
+   ],
+   [
+    "2021",
+    "Construction begins"
+   ],
+   [
+    "Early 2025",
+    "The first factory is in production"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/TSMC_Arizona"
+ },
+ {
+  "slug": "xiongan",
+  "name": "Xiong'an",
+  "type": "city",
+  "country": "CN",
+  "place": "Hebei, south of Beijing",
+  "also": "Xiongan New Area",
+  "lat": 39.045,
+  "lon": 115.98,
+  "km": 16,
+  "rank": 13,
+  "what": "A new city about 100 kilometers south of Beijing that is meant to take offices, universities and hospitals off the capital's hands. It is one of the largest state building projects in China.",
+  "look": "In 2017 there are only villages between fields. Then a lattice of roads and blocks is laid over them from the west, and village after village disappears into it.",
+  "dates": [
+   [
+    "April 2017",
+    "The new area is founded"
+   ],
+   [
+    "December 2020",
+    "The railway station opens"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Xiong'an"
+ },
+ {
+  "slug": "al-maktoum",
+  "name": "Al Maktoum airport",
+  "type": "airport",
+  "country": "AE",
+  "place": "Dubai",
+  "also": "Dubai World Central, DWC",
+  "lat": 24.9,
+  "lon": 55.16,
+  "km": 12,
+  "rank": 14,
+  "what": "Dubai's second airport, planned to grow into the largest in the world with five runways and to take over from the present main airport.",
+  "look": "One runway crosses the frame since the first year. Watch the empty sand around it: roads, warehouses and the ground for the next runways appear.",
+  "dates": [
+   [
+    "June 2010",
+    "Opened for cargo"
+   ],
+   [
+    "April 2024",
+    "The large expansion is approved"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Al_Maktoum_International_Airport"
+ },
+ {
+  "slug": "ocean-flower",
+  "name": "Ocean Flower Island",
+  "type": "land",
+  "country": "CN",
+  "place": "Danzhou, Hainan",
+  "also": "Evergrande",
+  "lat": 19.655,
+  "lon": 109.165,
+  "km": 7,
+  "rank": 14,
+  "what": "Three artificial islands in the outline of a flower with two leaves, built by the property company Evergrande for tourists. After its collapse a court case over dozens of illegal towers followed.",
+  "look": "The flower has five petals and lies between two leaves. In 2018 the sand is bare. Later the petals are filled with buildings and gardens, each in its own pattern.",
+  "dates": [
+   [
+    "January 2021",
+    "The first test visitors are let in"
+   ],
+   [
+    "December 2021",
+    "The city orders 39 towers to be torn down"
+   ],
+   [
+    "April 2022",
+    "The towers are confiscated instead"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Ocean_Flower_Island"
+ },
+ {
+  "slug": "arkadag",
+  "name": "Arkadag",
+  "type": "city",
+  "country": "TM",
+  "place": "Ahal Province",
+  "also": "Serdar Berdimuhamedow, Turkmenistan",
+  "lat": 38.06,
+  "lon": 58.0746,
+  "km": 7,
+  "rank": 15,
+  "what": "A new city of white marble in Turkmenistan, named after the honorary title of the former president. It was built on open land in about four years.",
+  "look": "Fields until 2019. One year later the whole rectangle is stripped at once, and by 2023 it is a city of dark blocks and wide streets. The second stage begins at the upper right.",
+  "dates": [
+   [
+    "April 2019",
+    "Cornerstone"
+   ],
+   [
+    "June 2023",
+    "Inaugurated"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Arkadag"
+ },
+ {
+  "slug": "red-sea",
+  "name": "The Red Sea resorts",
+  "type": "leisure",
+  "country": "SA",
+  "place": "Tabuk Province",
+  "also": "Shura Island, Red Sea Global",
+  "lat": 25.545,
+  "lon": 36.76,
+  "km": 9,
+  "rank": 15,
+  "what": "A chain of hotel islands in a lagoon full of coral reefs. The frame shows Shura, the main island, which has the outline of a dolphin.",
+  "look": "Turquoise is shallow water over sand and coral, dark blue is deep sea. The bare sandbank in the center gets paths, a golf course, buildings and a long bridge to the mainland.",
+  "dates": [
+   [
+    "2017",
+    "The project is announced"
+   ],
+   [
+    "February 2019",
+    "Construction begins"
+   ],
+   [
+    "September 2025",
+    "The first hotels on Shura open"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/The_Red_Sea_Destination"
+ },
+ {
+  "slug": "dubai-solar",
+  "name": "Dubai Solar Park",
+  "type": "solar",
+  "country": "AE",
+  "place": "Dubai",
+  "also": "Mohammed bin Rashid Al Maktoum Solar Park",
+  "lat": 24.74,
+  "lon": 55.4038,
+  "km": 14,
+  "rank": 16,
+  "what": "Dubai's large solar park in the desert south of the city. Besides ordinary panels it has fields of mirrors that heat salt, so that it can make power at night too.",
+  "look": "One dark rectangle in 2017. New ones are added to the right and below, and each is a different technology. The very black field at the bottom has the newest panels.",
+  "dates": [
+   [
+    "October 2013",
+    "The first part starts"
+   ],
+   [
+    "March 2017",
+    "The second part starts"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Mohammed_bin_Rashid_Al_Maktoum_Solar_Park"
+ },
+ {
+  "slug": "istanbul-airport",
+  "name": "Istanbul Airport",
+  "type": "airport",
+  "country": "TR",
+  "place": "Istanbul",
+  "also": "IST",
+  "lat": 41.27,
+  "lon": 28.74,
+  "km": 12,
+  "rank": 16,
+  "what": "One of the busiest airports in Europe, built from scratch on the Black Sea coast on land scarred by old coal pits. All scheduled flights moved there within one weekend in 2019.",
+  "look": "The first pictures show yellow earth and greenish ponds left by the mines. Then runways, the terminal with its star-shaped arms and rows of aircraft stands take over.",
+  "dates": [
+   [
+    "2015",
+    "Construction begins"
+   ],
+   [
+    "October 2018",
+    "Official opening"
+   ],
+   [
+    "April 2019",
+    "All flights move from Atatürk Airport"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Istanbul_Airport"
+ },
+ {
+  "slug": "dalian-airport",
+  "name": "Dalian Jinzhouwan airport",
+  "type": "airport",
+  "country": "CN",
+  "place": "Liaoning Province",
+  "also": "Dalian Bay, artificial island",
+  "lat": 39.11,
+  "lon": 121.61,
+  "km": 10,
+  "rank": 17,
+  "what": "An airport on an artificial island that is planned to be larger than any other airport island in the world. About 21 square kilometers of sea are being filled for it.",
+  "look": "A rectangle of rock and earth stands in the bay, tied to the coast by one road. For years dark water shows through holes in the middle. In 2025 they are filled and the island is whole.",
+  "dates": [
+   [
+    "2011",
+    "The project enters the national five-year plan"
+   ],
+   [
+    "2016 to 2020",
+    "Work stands almost still"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Dalian_Jinzhouwan_International_Airport"
+ },
+ {
+  "slug": "talatan",
+  "name": "Talatan Solar Park",
+  "type": "solar",
+  "country": "CN",
+  "place": "Qinghai Province",
+  "also": "Gonghe, Longyangxia",
+  "lat": 36.15,
+  "lon": 100.55,
+  "km": 20,
+  "need": 0.97,
+  "rank": 17,
+  "what": "Solar fields on the Tibetan Plateau at almost 3,000 meters above the sea, by now the largest group in the world. Sheep graze under the panels.",
+  "look": "The dark stripes on the grassland are solar fields. The bright discs that appear in some years on the right are mirrors arranged around a tower, and they shine when they reflect the sun toward the satellite.",
+  "dates": [
+   [
+    "2011",
+    "The first fields are built"
+   ],
+   [
+    "2021",
+    "A single new field reaches 2.2 gigawatts"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Talatan_Solar_Park"
+ },
+ {
+  "slug": "garzweiler",
+  "name": "Garzweiler mine",
+  "type": "mine",
+  "country": "DE",
+  "place": "North Rhine-Westphalia",
+  "also": "Lützerath",
+  "lat": 51.0699,
+  "lon": 6.47,
+  "km": 10,
+  "rank": 18,
+  "what": "An open pit for brown coal that moves slowly westward through fields and villages. The last village to go was Lützerath in January 2023, after large protests.",
+  "look": "The whole pit moves to the left. Its front edge eats into the fields, the back edge is filled in and turns into farmland again.",
+  "dates": [
+   [
+    "January 2023",
+    "The police clear Lützerath"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Garzweiler_surface_mine"
+ },
+ {
+  "slug": "tuas-port",
+  "name": "Tuas mega port",
+  "type": "port",
+  "country": "SG",
+  "place": "Singapore",
+  "also": "Port of Singapore",
+  "lat": 1.235,
+  "lon": 103.62,
+  "km": 9,
+  "need": 0.95,
+  "rank": 18,
+  "what": "Singapore is moving all its container terminals to one place at the western tip of the island. The land for them is made from the sea, and most of the cranes and vehicles run without drivers.",
+  "look": "The port grows like a comb: long rectangular piers of new land reach out from the west coast, one after the other. The rows on the finished ones are stacks of containers.",
+  "dates": [
+   [
+    "September 2021",
+    "The first berths begin work"
+   ],
+   [
+    "September 2022",
+    "Official opening"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Port_of_Singapore"
+ },
+ {
+  "slug": "daxing",
+  "name": "Beijing Daxing Airport",
+  "type": "airport",
+  "country": "CN",
+  "place": "Beijing",
+  "also": "PKX, starfish airport",
+  "lat": 39.51,
+  "lon": 116.41,
+  "km": 10,
+  "rank": 19,
+  "what": "Beijing's second large airport, 46 kilometers south of the center. Its terminal has the outline of a starfish and is one of the largest single buildings in the world.",
+  "look": "The pale lines are the runways. In 2018 the star in the middle is still a building site. One year later all five arms of the terminal can be made out.",
+  "dates": [
+   [
+    "December 2014",
+    "Construction begins"
+   ],
+   [
+    "September 2019",
+    "Opened"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Beijing_Daxing_International_Airport"
+ },
+ {
+  "slug": "hinkley-point-c",
+  "name": "Hinkley Point C",
+  "type": "nuclear",
+  "country": "GB",
+  "place": "Somerset, England",
+  "lat": 51.206,
+  "lon": -3.14,
+  "km": 4,
+  "rank": 19,
+  "what": "The first new nuclear power station in Britain in a generation, with two French-designed reactors on the Bristol Channel. It stands beside two older stations.",
+  "look": "The old plant is the gray block on the right. Next to it the fields turn into a brown building site that gets denser every year. The water is brown by nature here, the tides carry a lot of mud.",
+  "dates": [
+   [
+    "September 2016",
+    "Approved by the government"
+   ],
+   [
+    "December 2018",
+    "Construction of the first reactor begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Hinkley_Point_C_nuclear_power_station"
+ },
+ {
+  "slug": "el-dabaa",
+  "name": "El Dabaa nuclear power plant",
+  "type": "nuclear",
+  "country": "EG",
+  "place": "Mediterranean coast",
+  "lat": 31.0511,
+  "lon": 28.501,
+  "km": 6,
+  "rank": 20,
+  "what": "Egypt's first nuclear power plant, with four Russian-designed reactors, on an empty stretch of coast about 320 kilometers northwest of Cairo.",
+  "look": "For years there is only pale sand and turquoise surf. Then the whole square fills with pits, cranes and halls, and a small harbor for heavy parts grows into the sea.",
+  "dates": [
+   [
+    "July 2022",
+    "Construction of the first reactor begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/El_Dabaa_Nuclear_Power_Plant"
+ },
+ {
+  "slug": "project-rainier",
+  "name": "Amazon Project Rainier",
+  "type": "data",
+  "country": "US",
+  "place": "New Carlisle, Indiana",
+  "also": "Anthropic",
+  "lat": 41.6895,
+  "lon": -86.4681,
+  "km": 6,
+  "rank": 20,
+  "what": "A campus of about thirty data halls that Amazon builds for artificial intelligence. It stands on corn fields west of South Bend.",
+  "look": "The straight country roads stay, the fields between them vanish. White halls in tight rows appear in two places from 2024 on.",
+  "dates": [
+   [
+    "2024",
+    "Construction begins"
+   ],
+   [
+    "October 2025",
+    "The first part is running"
+   ]
+  ],
+  "source": "announcements by Amazon"
+ },
+ {
+  "slug": "akkuyu",
+  "name": "Akkuyu nuclear power plant",
+  "type": "nuclear",
+  "country": "TR",
+  "place": "Mersin Province",
+  "lat": 36.144,
+  "lon": 33.541,
+  "km": 4,
+  "rank": 21,
+  "what": "Turkey's first nuclear power plant, on a bay of the Mediterranean. Russia builds and owns it, with four reactors that are meant to supply about a tenth of the country's electricity.",
+  "look": "A green, hilly bay is cut into terraces. Halls and round reactor buildings follow, and long breakwaters grow into the blue water for the cooling system.",
+  "dates": [
+   [
+    "April 2018",
+    "Construction of the first reactor begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Akkuyu_Nuclear_Power_Plant"
+ },
+ {
+  "slug": "giga-shanghai",
+  "name": "Tesla Gigafactory Shanghai",
+  "type": "factory",
+  "country": "CN",
+  "place": "Shanghai",
+  "also": "Giga Shanghai, Lingang",
+  "lat": 30.8742,
+  "lon": 121.7708,
+  "km": 4,
+  "rank": 21,
+  "what": "Tesla's first factory outside the United States went from muddy field to finished cars in less than a year. Today it is one of the company's most productive plants.",
+  "look": "At the end of 2018 the site is an empty field between other factories. One year later a white roof stands there, and in 2020 it is twice as long.",
+  "dates": [
+   [
+    "January 2019",
+    "Construction begins"
+   ],
+   [
+    "December 2019",
+    "The first cars are delivered"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Gigafactory_Shanghai"
+ },
+ {
+  "slug": "colossus-2",
+  "name": "xAI Colossus 2",
+  "type": "data",
+  "country": "US",
+  "place": "Memphis, Tennessee",
+  "also": "Elon Musk",
+  "lat": 34.99,
+  "lon": -90.0355,
+  "km": 4,
+  "rank": 22,
+  "what": "The second data center of Elon Musk's company xAI in Memphis. An old warehouse was turned into one of the largest computing sites in the world within months.",
+  "look": "In the upper middle a long white warehouse was built in 2023. In 2026 more long roofs stand to the left of it, and near the lower edge two large yards have been cleared and filled with equipment.",
+  "dates": [
+   [
+    "March 2025",
+    "xAI buys the site"
+   ]
+  ],
+  "source": "news reports"
+ },
+ {
+  "slug": "tulum-airport",
+  "name": "Tulum Airport",
+  "type": "airport",
+  "country": "MX",
+  "place": "Quintana Roo",
+  "also": "Maya Train, TQO",
+  "lat": 20.1724,
+  "lon": -87.6586,
+  "km": 8,
+  "rank": 22,
+  "what": "An airport cut into the forest of the Yucatán Peninsula within little more than a year, for beach tourism and the new Maya Train.",
+  "look": "Five years of unbroken green forest. In January 2023 one long clearing with a road leads into it, and a year later planes land there.",
+  "dates": [
+   [
+    "2022",
+    "Construction begins"
+   ],
+   [
+    "December 2023",
+    "Opened"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Tulum_International_Airport"
+ },
+ {
+  "slug": "western-sydney",
+  "name": "Western Sydney airport",
+  "type": "airport",
+  "country": "AU",
+  "place": "Badgerys Creek, Sydney",
+  "also": "WSI, Nancy-Bird Walton",
+  "lat": -33.888,
+  "lon": 150.7112,
+  "km": 7,
+  "rank": 22,
+  "what": "Sydney's second international airport, 44 kilometers west of the center. Farmland was leveled with one of the largest earthworks in the history of Australia.",
+  "look": "Paddocks with small dark ponds become a wide pale platform. Then one runway, the terminal and the roads that lead to it stand out clearly.",
+  "dates": [
+   [
+    "September 2018",
+    "Construction begins"
+   ],
+   [
+    "July 2026",
+    "First cargo flights"
+   ],
+   [
+    "October 2026",
+    "First passenger flights"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Western_Sydney_Airport"
+ },
+ {
+  "slug": "new-manila-airport",
+  "name": "New Manila airport, Bulacan",
+  "type": "airport",
+  "country": "PH",
+  "place": "Bulakan, Manila Bay",
+  "also": "NMIA, San Miguel Aerocity",
+  "lat": 14.735,
+  "lon": 120.8666,
+  "km": 10,
+  "need": 0.96,
+  "rank": 23,
+  "what": "The Philippines' largest airport project covers former fish ponds and mangroves on the north shore of Manila Bay. The site is about 1,700 hectares in size and was raised with sand from the bay.",
+  "look": "The first pictures show a fringe of fish ponds dissolving into the bay. In 2023 a huge pale shape with straight edges covers the same place.",
+  "dates": [
+   [
+    "October 2020",
+    "Groundbreaking"
+   ],
+   [
+    "2021",
+    "Sand filling is prepared"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/New_Manila_International_Airport"
+ },
+ {
+  "slug": "sokhna",
+  "name": "Ain Sokhna port",
+  "type": "port",
+  "country": "EG",
+  "place": "Gulf of Suez",
+  "also": "Sukhna",
+  "lat": 29.6564,
+  "lon": 32.36,
+  "km": 8,
+  "rank": 23,
+  "what": "Egypt is turning this port 40 kilometers south of Suez into one of the largest on the Red Sea, with new basins cut deep into the desert.",
+  "look": "In 2017 the port has one basin. From 2021 new ones are dug into the sand like the arms of a letter, and the coast is moved outward on both sides.",
+  "dates": [
+   [
+    "2021",
+    "New basins begin to show in the pictures"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Ain_Sokhna_port"
+ },
+ {
+  "slug": "noida-airport",
+  "name": "Noida airport, Jewar",
+  "type": "airport",
+  "country": "IN",
+  "place": "Uttar Pradesh",
+  "also": "DXN, Delhi",
+  "lat": 28.175,
+  "lon": 77.61,
+  "km": 8,
+  "rank": 24,
+  "what": "A new airport for the region of Delhi, 70 kilometers southeast of the capital. It is planned to grow in stages from one runway to several.",
+  "look": "The area is a mosaic of small fields and villages, often under winter haze. The airport appears as one large rectangle with a runway along its northern edge.",
+  "dates": [
+   [
+    "November 2021",
+    "Foundation stone"
+   ],
+   [
+    "March 2026",
+    "Inaugurated"
+   ],
+   [
+    "June 2026",
+    "First commercial flights"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Noida_International_Airport"
+ },
+ {
+  "slug": "xiamen-airport",
+  "name": "Xiamen Xiang'an Airport",
+  "type": "airport",
+  "country": "CN",
+  "place": "Dadeng Island, Fujian",
+  "lat": 24.54,
+  "lon": 118.36,
+  "km": 9,
+  "rank": 24,
+  "what": "A new airport on an island that was made several times larger for it. It will replace the present airport of Xiamen, which is hemmed in by the city.",
+  "look": "In 2018 the sand is already there, bare and pale. From 2022 the outline is completed, and in 2025 runways and a large terminal cover it.",
+  "dates": [
+   [
+    "January 2022",
+    "Construction of the airport begins"
+   ],
+   [
+    "End of 2025",
+    "The main buildings and runways are finished"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Xiamen_Xiang'an_International_Airport"
+ },
+ {
+  "slug": "ellinikon",
+  "name": "The Ellinikon",
+  "type": "city",
+  "country": "GR",
+  "place": "Athens",
+  "also": "old Athens airport",
+  "lat": 37.89,
+  "lon": 23.7322,
+  "km": 5,
+  "rank": 25,
+  "what": "The former airport of Athens on the sea is being turned into a new part of the city, with a park, homes, a marina and a tower of 200 meters.",
+  "look": "In 2018 the two runways are still there, dark and straight. Then they are broken up, and the bare ground between city and sea is laid out anew. The marina on the left has been there all along.",
+  "dates": [
+   [
+    "March 2001",
+    "The airport closes"
+   ],
+   [
+    "2020",
+    "Demolition begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Ellinikon_International_Airport"
+ },
+ {
+  "slug": "navi-mumbai",
+  "name": "Navi Mumbai airport",
+  "type": "airport",
+  "country": "IN",
+  "place": "Maharashtra",
+  "also": "NMI",
+  "lat": 18.993,
+  "lon": 73.07,
+  "km": 7,
+  "rank": 25,
+  "what": "The second airport of the Mumbai region, built on leveled hills and filled wetland. A hill was blasted away and a river was led around the site.",
+  "look": "In the first picture a river winds through the middle of the site. Later it is gone from there, and a flat, reddish platform with a runway lies in its place.",
+  "dates": [
+   [
+    "February 2018",
+    "Foundation stone"
+   ],
+   [
+    "October 2025",
+    "Inaugurated"
+   ],
+   [
+    "December 2025",
+    "First commercial flights"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Navi_Mumbai_International_Airport"
+ },
+ {
+  "slug": "fairwater",
+  "name": "Microsoft Fairwater",
+  "type": "data",
+  "country": "US",
+  "place": "Mount Pleasant, Wisconsin",
+  "also": "Foxconn",
+  "lat": 42.6781,
+  "lon": -87.916,
+  "km": 5,
+  "rank": 26,
+  "what": "Microsoft's data center for artificial intelligence on land that was once cleared for a Foxconn screen factory that never came in the planned size.",
+  "look": "The large gray and white block on the left is what Foxconn built in 2019. Microsoft's halls are the white groups that appear to the right of it in 2024 and at the top in 2025.",
+  "dates": [
+   [
+    "2017",
+    "Foxconn announces a factory here"
+   ],
+   [
+    "September 2025",
+    "Microsoft presents Fairwater"
+   ],
+   [
+    "June 2026",
+    "The first building is finished"
+   ]
+  ],
+  "source": "announcements by Foxconn and Microsoft"
+ },
+ {
+  "slug": "lynetteholm",
+  "name": "Lynetteholm",
+  "type": "land",
+  "country": "DK",
+  "place": "Copenhagen",
+  "also": "Refshaleøen, Nordhavn",
+  "lat": 55.706,
+  "lon": 12.626,
+  "km": 6,
+  "rank": 26,
+  "what": "An artificial island at the entrance of Copenhagen's harbor. It is filled with soil from the city's building sites and is meant to protect the city from storm floods.",
+  "look": "Open water lies between the harbor piers until 2021. Then a stone wall draws the outline of the island, and the enclosed water slowly fills with earth.",
+  "dates": [
+   [
+    "June 2021",
+    "Approved by parliament"
+   ],
+   [
+    "2022",
+    "Work in the sea begins"
+   ]
+  ],
+  "land": true,
+  "source": "the city and port of Copenhagen"
+ },
+ {
+  "slug": "intel-ohio",
+  "name": "Intel Ohio One",
+  "type": "chips",
+  "country": "US",
+  "place": "New Albany, Ohio",
+  "also": "Licking County",
+  "lat": 40.1173,
+  "lon": -82.717,
+  "km": 5,
+  "rank": 27,
+  "what": "Two chip factories on former farmland near Columbus. Intel announced them as the start of the largest chip site in the world and has since pushed the opening back into the next decade.",
+  "look": "A patchwork of fields and woods. In 2022 it is cleared, and the pale quadrangle in the middle is the factory site. The white roofs that appear to the left of it are data centers.",
+  "dates": [
+   [
+    "January 2022",
+    "Announced"
+   ],
+   [
+    "September 2022",
+    "Construction begins"
+   ],
+   [
+    "February 2025",
+    "The opening is put off to 2030 or later"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/New_Albany,_Ohio"
+ },
+ {
+  "slug": "rogun-dam",
+  "name": "Rogun Dam",
+  "type": "dam",
+  "country": "TJ",
+  "place": "Vakhsh River",
+  "also": "Roghun",
+  "lat": 38.68,
+  "lon": 69.77,
+  "km": 8,
+  "rank": 27,
+  "what": "A dam that is planned to become the tallest in the world, 335 meters high. It was begun in 1976 in Soviet times, given up in the 1990s and started again in 2016.",
+  "look": "The valley is dry and red. A blue lake appears at the top of the frame and grows from year to year, because the wall is raised while the plant is already making electricity.",
+  "dates": [
+   [
+    "1976",
+    "First start"
+   ],
+   [
+    "October 2016",
+    "The river is dammed again"
+   ],
+   [
+    "November 2018",
+    "The first turbine runs"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Rogun_Dam"
+ },
+ {
+  "slug": "bhadla",
+  "name": "Bhadla Solar Park",
+  "type": "solar",
+  "country": "IN",
+  "place": "Rajasthan",
+  "also": "Thar Desert",
+  "lat": 27.5192,
+  "lon": 71.9322,
+  "km": 13,
+  "rank": 28,
+  "what": "One of the largest solar parks in the world, in a corner of the Thar Desert that is too hot and sandy for almost anything else. It covers 56 square kilometers.",
+  "look": "The blue and gray patches are solar panels. In 2017 there are two groups, by 2019 they have doubled, and since then the gaps between them close.",
+  "dates": [
+   [
+    "2015",
+    "Work on the first of four parts begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Bhadla_Solar_Park"
+ },
+ {
+  "slug": "dangote",
+  "name": "Dangote refinery",
+  "type": "gas",
+  "country": "NG",
+  "place": "Lekki, Lagos State",
+  "lat": 6.455,
+  "lon": 4.0016,
+  "km": 8,
+  "need": 0.95,
+  "rank": 28,
+  "what": "The largest refinery in Africa, and the largest in the world with a single distillation line. It stands on former swamp near Lagos.",
+  "look": "A huge triangle of white sand is prepared first. Over the years it fills with tanks and pipes, and a harbor appears on the coast below.",
+  "dates": [
+   [
+    "May 2023",
+    "Officially opened"
+   ],
+   [
+    "January 2024",
+    "First diesel and jet fuel"
+   ],
+   [
+    "September 2024",
+    "First gasoline"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Dangote_refinery"
+ },
+ {
+  "slug": "marker-wadden",
+  "name": "Marker Wadden",
+  "type": "land",
+  "country": "NL",
+  "place": "Markermeer lake",
+  "also": "Lelystad",
+  "lat": 52.585,
+  "lon": 5.37,
+  "km": 7,
+  "rank": 29,
+  "what": "A group of islands for birds and fish, not for people. They are made of sand and of the mud that had turned this large Dutch lake cloudy.",
+  "look": "The islands look like leaves with bright rims of sand. In 2018 they are bare, later reeds turn them green. Two new rings are added to the right in 2022.",
+  "dates": [
+   [
+    "April 2016",
+    "Work begins"
+   ],
+   [
+    "September 2016",
+    "The first island is inaugurated"
+   ],
+   [
+    "2021",
+    "The first group is complete"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Marker_Wadden"
+ },
+ {
+  "slug": "techo-airport",
+  "name": "Techo airport",
+  "type": "airport",
+  "country": "KH",
+  "place": "Phnom Penh",
+  "also": "KTI, Techo Takhmao",
+  "lat": 11.36,
+  "lon": 104.9237,
+  "km": 8,
+  "rank": 29,
+  "what": "Cambodia's largest airport, 19 kilometers south of Phnom Penh. It replaced the old airport of the capital in September 2025.",
+  "look": "Half of the frame is fields, the other half a green wetland. A brown strip appears in the wetland, and a few years later the whole outline of an airport with its runway is there.",
+  "dates": [
+   [
+    "2019",
+    "Construction begins"
+   ],
+   [
+    "September 2025",
+    "First flights"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Techo_International_Airport"
+ },
+ {
+  "slug": "hyundai-metaplant",
+  "name": "Hyundai Metaplant",
+  "type": "factory",
+  "country": "US",
+  "place": "Ellabell, Georgia",
+  "also": "HMGMA, Savannah",
+  "lat": 32.16,
+  "lon": -81.4526,
+  "km": 6,
+  "rank": 30,
+  "what": "Hyundai's factory for electric cars on former forest land west of Savannah, with a battery plant right beside it.",
+  "look": "Dark pine forest in 2021, a bare brown clearing of several square kilometers one year later, a complete factory two years after that. The green water at its edge is a pit from which soil was dug.",
+  "dates": [
+   [
+    "Spring 2022",
+    "Announced"
+   ],
+   [
+    "October 2022",
+    "Construction begins"
+   ],
+   [
+    "October 2024",
+    "Full production begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Hyundai_Motor_Group_Metaplant_America"
+ },
+ {
+  "slug": "new-alamein",
+  "name": "New Alamein",
+  "type": "city",
+  "country": "EG",
+  "place": "Mediterranean coast",
+  "also": "El Alamein",
+  "lat": 30.8416,
+  "lon": 28.965,
+  "km": 8,
+  "rank": 30,
+  "what": "A seaside city for tourism, universities and summer government offices on Egypt's Mediterranean coast. It was inaugurated in 2018 while most of it was still being built.",
+  "look": "Behind the white beach, lagoons are dug and lined with houses. The row of high-rise towers on the shore throws dark shadows in the later pictures.",
+  "dates": [
+   [
+    "March 2018",
+    "Inaugurated by the president"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/New_Alamein"
+ },
+ {
+  "slug": "nyerere-dam",
+  "name": "Julius Nyerere dam",
+  "type": "dam",
+  "country": "TZ",
+  "place": "Rufiji River",
+  "also": "Stiegler's Gorge, Rufiji",
+  "lat": -7.8,
+  "lon": 37.85,
+  "km": 14,
+  "need": 0.97,
+  "rank": 31,
+  "what": "Tanzania's largest power station, built where the Rufiji River leaves a gorge inside a huge wildlife area. With 2,115 megawatts it is one of the most powerful dams in Africa.",
+  "look": "The river is a thin thread at first. After the wall is closed, water spreads into every side valley, and the green hills become islands and headlands.",
+  "dates": [
+   [
+    "2019",
+    "Construction begins"
+   ],
+   [
+    "2025",
+    "Completed"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Julius_Nyerere_Hydropower_Station"
+ },
+ {
+  "slug": "yumeshima",
+  "name": "Yumeshima, Osaka",
+  "type": "land",
+  "country": "JP",
+  "place": "Osaka Bay",
+  "also": "Expo 2025, MGM Osaka",
+  "lat": 34.65,
+  "lon": 135.3877,
+  "km": 4,
+  "rank": 31,
+  "what": "An artificial island that stayed half empty for decades and then hosted the world's fair of 2025. Its landmark was a wooden ring of two kilometers. Now a casino resort is being built next to it.",
+  "look": "The island is a pentagon with a container port on its right side. The green pond in the middle is filled up, and in 2024 the thin circle of the wooden ring appears. In the newest picture most of the fair is gone.",
+  "dates": [
+   [
+    "April to October 2025",
+    "Expo 2025"
+   ],
+   [
+    "April 2025",
+    "Work on the casino resort begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Yumeshima"
+ },
+ {
+  "slug": "baihetan",
+  "name": "Baihetan Dam",
+  "type": "dam",
+  "country": "CN",
+  "place": "Jinsha River, Sichuan and Yunnan",
+  "lat": 27.2146,
+  "lon": 102.9,
+  "km": 12,
+  "need": 0.97,
+  "rank": 32,
+  "what": "An arch dam 289 meters high on the upper Yangtze. Its 16 turbines make it the second largest hydroelectric station in the world after Three Gorges.",
+  "look": "The pale notch in the narrowest part of the gorge is the dam. From 2021 a green lake fills the valley below it in the picture, and in dry years its banks show as a light rim.",
+  "dates": [
+   [
+    "August 2017",
+    "Work on the dam wall begins"
+   ],
+   [
+    "April 2021",
+    "The lake starts to fill"
+   ],
+   [
+    "December 2022",
+    "All 16 turbines run"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Baihetan_Dam"
+ },
+ {
+  "slug": "blueoval-city",
+  "name": "BlueOval City",
+  "type": "factory",
+  "country": "US",
+  "place": "Stanton, Tennessee",
+  "also": "Ford, SK On",
+  "lat": 35.423,
+  "lon": -89.42,
+  "km": 5,
+  "rank": 33,
+  "what": "Ford planned its most modern factory here, for electric trucks and their batteries, on nearly 15 square kilometers of fields. That plan was given up in 2025, and Ford now wants to build trucks with gasoline engines here.",
+  "look": "Until 2021 the picture shows only fields and hedges. In 2022 the ground is bare, and by 2023 the two large groups of white roofs stand, the car plant above and the battery plant below.",
+  "dates": [
+   [
+    "September 2021",
+    "Announced"
+   ],
+   [
+    "December 2025",
+    "Ford gives up the electric truck planned for this factory"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/BlueOval_City"
+ },
+ {
+  "slug": "felipe-angeles",
+  "name": "Felipe Ángeles Airport",
+  "type": "airport",
+  "country": "MX",
+  "place": "Zumpango, State of Mexico",
+  "also": "AIFA, Santa Lucía",
+  "lat": 19.745,
+  "lon": -99.02,
+  "km": 9,
+  "rank": 33,
+  "what": "Mexico City's second airport, built on the grounds of an air base within less than three years. It took the place of the cancelled airport at Texcoco.",
+  "look": "One single runway in 2019. A year later the whole plain around it is torn up, and at the end of 2021 three runways lie side by side.",
+  "dates": [
+   [
+    "October 2019",
+    "Construction begins"
+   ],
+   [
+    "March 2022",
+    "Opened"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Felipe_%C3%81ngeles_International_Airport"
+ },
+ {
+  "slug": "sizewell-c",
+  "name": "Sizewell C",
+  "type": "nuclear",
+  "country": "GB",
+  "place": "Suffolk, England",
+  "lat": 52.2238,
+  "lon": 1.612,
+  "km": 4,
+  "rank": 33,
+  "what": "A nuclear power station with two reactors on the North Sea coast, planned as a close copy of Hinkley Point C. It stands north of the running Sizewell B.",
+  "look": "Woods and fields lie behind the beach in the early years. Then pale strips of cleared ground spread out inland, for roads, stores and a construction campus.",
+  "dates": [
+   [
+    "July 2022",
+    "Planning permission"
+   ],
+   [
+    "January 2024",
+    "Construction begins"
+   ],
+   [
+    "July 2025",
+    "Final decision to invest"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Sizewell_C_nuclear_power_station"
+ },
+ {
+  "slug": "sanya",
+  "name": "Sanya Hongtangwan airport",
+  "type": "airport",
+  "country": "CN",
+  "place": "Hainan Province",
+  "also": "Hongtang Bay",
+  "lat": 18.2881,
+  "lon": 109.2682,
+  "km": 7,
+  "rank": 34,
+  "what": "An airport island in front of the beaches of Sanya that was stopped soon after the work had begun, because of its damage to the sea. Later a part of the island was declared illegal, and the pictures show how the sand is taken away again.",
+  "look": "The white shapes off the beach are what remains of the plan. They hardly change for years, then get smaller, and after 2024 only one of them is left.",
+  "dates": [
+   [
+    "2017",
+    "Work begins and is stopped in the same year"
+   ],
+   [
+    "2020",
+    "Part of the island is declared illegal"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Sanya_Hongtangwan_International_Airport"
+ },
+ {
+  "slug": "vistula-spit",
+  "name": "Vistula Spit canal",
+  "type": "link",
+  "country": "PL",
+  "place": "Baltic coast",
+  "also": "Mierzeja Wiślana, Nowy Świat",
+  "lat": 54.355,
+  "lon": 19.3161,
+  "km": 5,
+  "rank": 34,
+  "what": "A canal with a lock through the narrow strip of land that separates the Vistula Lagoon from the open Baltic. Ships reach the Polish port of Elbląg without passing Russian waters.",
+  "look": "The white line is the beach, the dark band behind it forest. A cut appears straight through both, and two curved breakwaters reach out into the sea.",
+  "dates": [
+   [
+    "2019",
+    "Work begins"
+   ],
+   [
+    "September 2022",
+    "The canal opens"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Vistula_Spit_canal"
+ },
+ {
+  "slug": "hong-kong-airport",
+  "name": "Hong Kong airport, third runway",
+  "type": "airport",
+  "country": "HK",
+  "place": "Chek Lap Kok",
+  "also": "HKIA, Lantau",
+  "lat": 22.315,
+  "lon": 113.93,
+  "km": 9,
+  "rank": 35,
+  "what": "Hong Kong's airport was already built on an artificial island. For its third runway about 650 hectares more were taken from the sea on the north side.",
+  "look": "At first there are two runways. In 2019 a pale patch of sand appears in the water to the north, a year later it is a third strip, and in the newest pictures a building with four arms stands on it.",
+  "dates": [
+   [
+    "August 2016",
+    "Work begins"
+   ],
+   [
+    "July 2022",
+    "The third runway is used for the first time"
+   ],
+   [
+    "November 2024",
+    "All three runways are in use"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport"
+ },
+ {
+  "slug": "eko-atlantic",
+  "name": "Eko Atlantic",
+  "type": "land",
+  "country": "NG",
+  "place": "Lagos",
+  "also": "Victoria Island",
+  "lat": 6.412,
+  "lon": 3.415,
+  "km": 5,
+  "need": 0.95,
+  "rank": 36,
+  "what": "A new district of Lagos on land taken from the Atlantic, where storms used to eat the beach. A sea wall of more than eight kilometers protects it.",
+  "look": "The bright area with the grid of roads is the new land. It is mostly empty sand at first, later towers and streets appear on its northern side. Haze is common here, so some years look brownish.",
+  "dates": [
+   [
+    "2009",
+    "Sand filling begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Eko_Atlantic"
+ },
+ {
+  "slug": "samsung-taylor",
+  "name": "Samsung Taylor",
+  "type": "chips",
+  "country": "US",
+  "place": "Taylor, Texas",
+  "lat": 30.5398,
+  "lon": -97.4496,
+  "km": 5,
+  "rank": 36,
+  "what": "Samsung's chip factory in a small farming town northeast of Austin. It was meant to start in 2024 and was delayed until a large order from Tesla came in.",
+  "look": "Dark plowed fields until 2021. In 2022 the whole site is torn open at once, and the long white block that follows is the factory.",
+  "dates": [
+   [
+    "November 2021",
+    "Announced"
+   ],
+   [
+    "July 2025",
+    "Tesla signs a contract for chips from Taylor"
+   ]
+  ],
+  "source": "announcements by the governor of Texas, Samsung and Tesla"
+ },
+ {
+  "slug": "hulhumale",
+  "name": "Hulhumalé",
+  "type": "land",
+  "country": "MV",
+  "place": "North Malé Atoll",
+  "also": "Malé, Maldives",
+  "lat": 4.215,
+  "lon": 73.5432,
+  "km": 7,
+  "need": 0.94,
+  "rank": 37,
+  "what": "An island pumped up from the sea floor next to the crowded capital of the Maldives. It lies about two meters above the sea, higher than most natural islands of the country.",
+  "look": "The long island is made of several fillings, and each new one is brighter than the rest. Watch the lagoon on the left side fill up with sand. The straight strip at the bottom is the airport.",
+  "dates": [
+   [
+    "May 2004",
+    "The first settlement is inaugurated"
+   ],
+   [
+    "2015",
+    "The second part is filled"
+   ],
+   [
+    "September 2018",
+    "The bridge to Malé opens"
+   ],
+   [
+    "January 2026",
+    "A third part is filled"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Hulhumal%C3%A9"
+ },
+ {
+  "slug": "hambach",
+  "name": "Hambach mine",
+  "type": "mine",
+  "country": "DE",
+  "place": "North Rhine-Westphalia",
+  "also": "Hambach Forest, Hambacher Forst",
+  "lat": 50.915,
+  "lon": 6.51,
+  "km": 11,
+  "rank": 38,
+  "what": "The largest open pit mine in Germany, more than 400 meters deep. Protests saved the rest of the old Hambach Forest at its edge. After the end of coal the hole is to become a lake.",
+  "look": "The pit is so large that the stripes in it, the terraces of the diggers, can be counted. The dark green hill at the top left is made of its waste and covered with trees.",
+  "dates": [
+   [
+    "1978",
+    "Digging begins"
+   ],
+   [
+    "October 2018",
+    "A court stops the clearing of the forest"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Hambach_surface_mine"
+ },
+ {
+  "slug": "manila-bay",
+  "name": "Manila Bay reclamation",
+  "type": "land",
+  "country": "PH",
+  "place": "Pasay, Metro Manila",
+  "also": "Pasay Harbor City, SM Smart City",
+  "lat": 14.5372,
+  "lon": 120.965,
+  "km": 8,
+  "need": 0.96,
+  "rank": 38,
+  "what": "New islands in front of the shopping malls and casinos of Pasay. Several projects of this kind were approved for the bay, and all of them are disputed.",
+  "look": "There is nothing but water off the shore until 2022. In 2023 the first white islands lie in the bay, and in the newest picture they form a chain in front of the city.",
+  "dates": [
+   [
+    "August 2023",
+    "The government halts reclamation in the bay for a review"
+   ]
+  ],
+  "land": true,
+  "source": "news reports"
+ },
+ {
+  "slug": "chinchero",
+  "name": "Chinchero airport",
+  "type": "airport",
+  "country": "PE",
+  "place": "Cusco Region",
+  "also": "Machu Picchu",
+  "lat": -13.4037,
+  "lon": -72.0652,
+  "km": 6,
+  "rank": 39,
+  "what": "An airport on a high plain at 3,700 meters between Cusco and the Sacred Valley, planned for visitors to Machu Picchu. Archaeologists from many countries have protested against it.",
+  "look": "Red earth and small fields until 2020. In 2021 the leveled ground of the future runway cuts through them, and since then it only gets smoother.",
+  "dates": [
+   [
+    "2019",
+    "The first earthworks begin"
+   ],
+   [
+    "November 2021",
+    "Main construction begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Chinchero_International_Airport"
+ },
+ {
+  "slug": "colombo-port-city",
+  "name": "Port City Colombo",
+  "type": "land",
+  "country": "LK",
+  "place": "Colombo",
+  "also": "Colombo International Financial City",
+  "lat": 6.937,
+  "lon": 79.8327,
+  "km": 5,
+  "need": 0.96,
+  "rank": 39,
+  "what": "A new business district on 269 hectares of land taken from the Indian Ocean beside the old center of Colombo, financed by a Chinese state company.",
+  "look": "In 2017 half of the new land is there. A year later it is complete, with a canal curving through it and a breakwater drawn around it like a brush stroke. After that the change is in the harbor above.",
+  "dates": [
+   [
+    "September 2014",
+    "Work begins"
+   ],
+   [
+    "January 2019",
+    "The sand filling is finished"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Port_City_Colombo"
+ },
+ {
+  "slug": "king-salman-park",
+  "name": "King Salman Park",
+  "type": "leisure",
+  "country": "SA",
+  "place": "Riyadh",
+  "also": "Riyadh Air Base",
+  "lat": 24.714,
+  "lon": 46.725,
+  "km": 7,
+  "rank": 40,
+  "what": "One of the largest city parks in the world, laid out on the former air base in the middle of Riyadh. It covers more than 17 square kilometers.",
+  "look": "The old runway crosses the first pictures from top to bottom. Then the ground is torn up, a ring of roads and paths appears, and the runway disappears piece by piece.",
+  "dates": [
+   [
+    "2019",
+    "The park is announced"
+   ],
+   [
+    "Late 2021",
+    "Construction begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/King_Salman_Park"
+ },
+ {
+  "slug": "thacker-pass",
+  "name": "Thacker Pass lithium mine",
+  "type": "mine",
+  "country": "US",
+  "place": "Humboldt County, Nevada",
+  "also": "Lithium Americas",
+  "lat": 41.7054,
+  "lon": -118.0328,
+  "km": 6,
+  "rank": 40,
+  "what": "The largest known lithium deposit in the United States, in an old volcanic crater in the north of Nevada. Ranchers and Native American groups fought the mine in court.",
+  "look": "A fan of dry stream beds in sagebrush. In 2023 the first pale patches are scraped off along the road, and since then the site grows from the middle outward.",
+  "dates": [
+   [
+    "January 2021",
+    "Approved"
+   ],
+   [
+    "March 2023",
+    "Construction begins"
+   ],
+   [
+    "October 2025",
+    "The US government takes a share"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Thacker_Pass_lithium_mine"
+ },
+ {
+  "slug": "dubai-islands",
+  "name": "Dubai Islands",
+  "type": "land",
+  "country": "AE",
+  "place": "Dubai",
+  "also": "Deira Islands, Palm Deira",
+  "lat": 25.3072,
+  "lon": 55.306,
+  "km": 8,
+  "rank": 41,
+  "what": "Artificial islands off the old town of Deira. They were begun as a third and largest palm, which was never finished, and now become beaches, hotels and homes.",
+  "look": "The islands lie there as bare sand in the first pictures. Later the southern one next to the city fills with streets and buildings, while the outer ones wait.",
+  "dates": [
+   [
+    "2004",
+    "Planned as Palm Deira"
+   ],
+   [
+    "2022",
+    "Renamed Dubai Islands"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Dubai_Islands"
+ },
+ {
+  "slug": "shenzhen-link",
+  "name": "Shenzhen to Zhongshan link",
+  "type": "link",
+  "country": "CN",
+  "place": "Pearl River Delta",
+  "also": "Shenzhong Link",
+  "lat": 22.5645,
+  "lon": 113.7603,
+  "km": 10,
+  "rank": 41,
+  "what": "A crossing of 24 kilometers with bridges, artificial islands and a tunnel across the mouth of the Pearl River. It cut the drive between Shenzhen and Zhongshan from two hours to about 30 minutes.",
+  "look": "The bright diamond is an artificial island. The tunnel comes from the right, invisible under the water, and rises there. From 2019 the bridge grows from the island to the left.",
+  "dates": [
+   [
+    "December 2016",
+    "Work on the artificial island begins"
+   ],
+   [
+    "June 2024",
+    "Opened"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Shenzhen%E2%80%93Zhongshan_Link"
+ },
+ {
+  "slug": "chancay-port",
+  "name": "Chancay megaport",
+  "type": "port",
+  "country": "PE",
+  "place": "North of Lima",
+  "also": "COSCO",
+  "lat": -11.594,
+  "lon": -77.275,
+  "km": 5,
+  "need": 0.94,
+  "rank": 42,
+  "what": "A deep-water port 80 kilometers north of Lima, built and run by a Chinese state company. It lets the largest container ships sail straight between South America and Asia.",
+  "look": "A bare headland and a surf line are all there is until 2021. Then a breakwater with a sharp corner grows out of the cliff, and the calm water behind it becomes the harbor.",
+  "dates": [
+   [
+    "November 2024",
+    "Inaugurated"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Port_of_Chancay"
+ },
+ {
+  "slug": "gordie-howe-bridge",
+  "name": "Gordie Howe Bridge",
+  "type": "link",
+  "country": "US",
+  "place": "Detroit and Windsor",
+  "also": "Detroit River, Canada",
+  "lat": 42.288,
+  "lon": -83.098,
+  "km": 4,
+  "rank": 43,
+  "what": "A cable-stayed bridge between Detroit in the United States and Windsor in Canada. Its main span of 853 meters is the longest of its kind in North America.",
+  "look": "For six years only the clearings on both banks grow. In 2023 two short white lines reach out over the river, and in 2024 they have become one.",
+  "dates": [
+   [
+    "2018",
+    "Construction begins"
+   ],
+   [
+    "June 2024",
+    "The two halves meet over the river"
+   ],
+   [
+    "July 2026",
+    "Opened to traffic"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Gordie_Howe_International_Bridge"
+ },
+ {
+  "slug": "yongin",
+  "name": "SK hynix Yongin",
+  "type": "chips",
+  "country": "KR",
+  "place": "Gyeonggi Province",
+  "also": "Wonsam, semiconductor cluster",
+  "lat": 37.1464,
+  "lon": 127.3179,
+  "km": 6,
+  "rank": 43,
+  "what": "Four large memory chip factories are planned here between wooded hills south of Seoul. The hills were leveled before the first building could start.",
+  "look": "Green hills with a few roads until 2022. Then one hill is taken off completely, and the pale plateau that is left has the outline of a foot.",
+  "dates": [
+   [
+    "February 2025",
+    "Work on the first factory begins"
+   ]
+  ],
+  "source": "announcements by SK hynix"
+ },
+ {
+  "slug": "amaravati",
+  "name": "Amaravati",
+  "type": "city",
+  "country": "IN",
+  "place": "Andhra Pradesh",
+  "also": "Vijayawada",
+  "lat": 16.515,
+  "lon": 80.515,
+  "km": 12,
+  "rank": 44,
+  "what": "The planned capital of the state of Andhra Pradesh on the Krishna River. After a change of government in 2019 the building sites stood still for five years, then a new election brought them back.",
+  "look": "In 2017 the plain is brown and empty. A year later a grid of roads lies over it. Then green grows over the plots, and from 2025 they turn bare again, because work goes on.",
+  "dates": [
+   [
+    "October 2015",
+    "Foundation stone"
+   ],
+   [
+    "2019",
+    "Work stops"
+   ],
+   [
+    "May 2025",
+    "Work is started again"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Amaravati"
+ },
+ {
+  "slug": "hs2-interchange",
+  "name": "HS2 Interchange station",
+  "type": "link",
+  "country": "GB",
+  "place": "Solihull, England",
+  "also": "High Speed 2, Birmingham Airport",
+  "lat": 52.452,
+  "lon": -1.7013,
+  "km": 5,
+  "rank": 44,
+  "what": "A stop on Britain's new high-speed railway from London to Birmingham, built on fields next to Birmingham Airport and the exhibition halls.",
+  "look": "The airport runway and the white halls are on the left. A light brown band of bare ground cuts through the green fields to the right of them: that is the railway.",
+  "dates": [
+   [
+    "September 2020",
+    "Main construction of the line begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Birmingham_Interchange"
+ },
+ {
+  "slug": "ijburg",
+  "name": "IJburg and Strandeiland",
+  "type": "land",
+  "country": "NL",
+  "place": "Amsterdam",
+  "also": "Centrumeiland, Buiteneiland",
+  "lat": 52.3567,
+  "lon": 5.02,
+  "km": 5,
+  "rank": 45,
+  "what": "A district of Amsterdam made of artificial islands in the lake IJmeer. The newest one, Strandeiland, is sprayed up from sand and will hold about 8,000 homes.",
+  "look": "Watch the end of the long built-up island. A bright patch grows out of it into the lake, gets basins and straight edges, and since 2024 a second narrow island lies beyond it.",
+  "dates": [
+   [
+    "2002",
+    "The first residents arrive"
+   ],
+   [
+    "2018",
+    "Work on Strandeiland begins"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/IJburg"
+ },
+ {
+  "slug": "polavaram",
+  "name": "Polavaram dam",
+  "type": "dam",
+  "country": "IN",
+  "place": "Godavari River, Andhra Pradesh",
+  "lat": 17.285,
+  "lon": 81.65,
+  "km": 8,
+  "rank": 45,
+  "what": "A dam on the Godavari for irrigation, drinking water and power, declared a national project by the Indian government.",
+  "look": "The wide sandy river bed is squeezed step by step. In the end the river leaves its old course and runs through a new channel past the long row of gates.",
+  "dates": [
+   [
+    "2021",
+    "The river is led through the new spillway"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Polavaram_Project"
+ },
+ {
+  "slug": "silicon-island",
+  "name": "Silicon Island, Penang",
+  "type": "land",
+  "country": "MY",
+  "place": "Penang",
+  "also": "Penang South Islands",
+  "lat": 5.2647,
+  "lon": 100.2623,
+  "km": 6,
+  "need": 0.96,
+  "rank": 46,
+  "what": "An artificial island off the southern coast of Penang, planned for the chip industry, homes and a light rail line. Fishing villages opposed it for years.",
+  "look": "South of the green headland there is open water until 2023. Then a white spot appears beside the coast, and within two years a curved island of sand lies there.",
+  "dates": [
+   [
+    "April 2023",
+    "The environment authority gives its approval"
+   ],
+   [
+    "2023",
+    "Sand filling begins"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Silicon_Island"
+ },
+ {
+  "slug": "vizhinjam",
+  "name": "Vizhinjam port",
+  "type": "port",
+  "country": "IN",
+  "place": "Kerala",
+  "also": "Adani, Trivandrum",
+  "lat": 8.37,
+  "lon": 76.995,
+  "km": 5,
+  "need": 0.97,
+  "rank": 46,
+  "what": "India's first port made for the very largest container ships, close to the southern tip of the country and to the main sea route between Asia and Europe.",
+  "look": "A fishing harbor lies in the upper part. Below it a breakwater grows from the coast, first straight, then with a long bend, until it shelters the whole new quay.",
+  "dates": [
+   [
+    "December 2015",
+    "Construction begins"
+   ],
+   [
+    "July 2024",
+    "The first container ship docks"
+   ],
+   [
+    "May 2025",
+    "Inaugurated"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Vizhinjam_International_Seaport_Thiruvananthapuram"
+ },
+ {
+  "slug": "pyeongtaek",
+  "name": "Samsung Pyeongtaek",
+  "type": "chips",
+  "country": "KR",
+  "place": "Gyeonggi Province",
+  "also": "P3, P4, P5",
+  "lat": 37.0335,
+  "lon": 127.0534,
+  "km": 4,
+  "rank": 47,
+  "what": "The largest chip factory site in the world, about 60 kilometers south of Seoul. Each block is about as long as five soccer fields.",
+  "look": "Each long roof with blue stripes is one factory. In 2017 there is one, in the newest pictures there are four, and the pits for the next ones lie to the left.",
+  "dates": [
+   [
+    "July 2017",
+    "The first block starts production"
+   ]
+  ],
+  "source": "announcements by Samsung"
+ },
+ {
+  "slug": "site-c-dam",
+  "name": "Site C dam",
+  "type": "dam",
+  "country": "CA",
+  "place": "Peace River, British Columbia",
+  "also": "John Horgan Dam",
+  "lat": 56.195,
+  "lon": -120.91,
+  "km": 9,
+  "rank": 47,
+  "what": "The third dam on the Peace River, since 2026 officially named after a former premier of the province. It was the most expensive building project in the history of British Columbia.",
+  "look": "Two pale work sites face each other across the river. In 2024 the dam is closed, and a year later the valley to the left has filled with dark water.",
+  "dates": [
+   [
+    "2015",
+    "Construction begins"
+   ],
+   [
+    "August 2024",
+    "The lake starts to fill"
+   ],
+   [
+    "November 2024",
+    "The lake is full and the first turbine runs"
+   ],
+   [
+    "August 2025",
+    "All turbines run"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/John_Horgan_Dam"
+ },
+ {
+  "slug": "changi-t5",
+  "name": "Changi Airport, Terminal 5",
+  "type": "airport",
+  "country": "SG",
+  "place": "Singapore",
+  "also": "T5",
+  "lat": 1.335,
+  "lon": 104.0181,
+  "km": 8,
+  "need": 0.95,
+  "rank": 48,
+  "what": "The new terminal is planned for about 50 million passengers a year, more than some whole airports handle. It stands on land filled in the 1990s at the eastern end of Singapore.",
+  "look": "The torn-up ground between the two eastern runways is the building site. Since 2024 a ring of new land has been growing in the sea to the right of it.",
+  "dates": [
+   [
+    "May 2025",
+    "Groundbreaking for the terminal"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Infrastructure_of_Changi_Airport"
+ },
+ {
+  "slug": "skelleftea",
+  "name": "Northvolt Ett",
+  "type": "factory",
+  "country": "SE",
+  "place": "Skellefteå",
+  "also": "Lyten",
+  "lat": 64.7383,
+  "lon": 21.095,
+  "km": 4,
+  "rank": 48,
+  "what": "The first large battery factory of a European company, on a forest site in the north of Sweden. The company went bankrupt in 2025, and an American firm agreed to take over the plant.",
+  "look": "In 2018 a piece of forest is cut down near the river. Gray gravel covers it a year later, and the white halls are added until 2023. After that nothing more is built.",
+  "dates": [
+   [
+    "December 2021",
+    "The first battery cell is made"
+   ],
+   [
+    "March 2025",
+    "Northvolt goes bankrupt"
+   ],
+   [
+    "June 2025",
+    "The American firm Lyten agrees to buy most of the plants"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Northvolt"
+ },
+ {
+  "slug": "scout-motors",
+  "name": "Scout Motors plant",
+  "type": "factory",
+  "country": "US",
+  "place": "Blythewood, South Carolina",
+  "also": "Volkswagen",
+  "lat": 34.1995,
+  "lon": -80.9963,
+  "km": 5,
+  "rank": 49,
+  "what": "Volkswagen builds a car factory north of Columbia to bring back the American off-road brand Scout. The site was pine forest until 2023.",
+  "look": "Forest with a few old clearings until 2022. Then the trees go, first in patches, then on the whole site, and in 2026 long white halls stand on the bare ground.",
+  "dates": [
+   [
+    "March 2023",
+    "The site is announced"
+   ],
+   [
+    "February 2024",
+    "Groundbreaking"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Scout_Motors"
+ },
+ {
+  "slug": "padma-bridge",
+  "name": "Padma Bridge",
+  "type": "link",
+  "country": "BD",
+  "place": "Padma River",
+  "lat": 23.445,
+  "lon": 90.26,
+  "km": 9,
+  "rank": 50,
+  "what": "A bridge of more than six kilometers for cars and trains across the main arm of the Ganges. It connects the southwest of Bangladesh with the capital Dhaka.",
+  "look": "The river moves its sandbanks every year. In 2020 a dotted line of piers crosses it, in 2021 the line is whole. North is up, so the capital lies beyond the top edge.",
+  "dates": [
+   [
+    "December 2015",
+    "Main work begins"
+   ],
+   [
+    "December 2020",
+    "The last piece is lifted into place"
+   ],
+   [
+    "June 2022",
+    "Opened"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Padma_Bridge"
+ },
+ {
+  "slug": "micron-clay",
+  "name": "Micron New York",
+  "type": "chips",
+  "country": "US",
+  "place": "Clay, New York",
+  "also": "Syracuse, White Pine",
+  "lat": 43.1916,
+  "lon": -76.1585,
+  "km": 5,
+  "rank": 51,
+  "what": "Micron plans up to four large memory chip factories on this piece of forest and wetland north of Syracuse. It would be the largest private investment in the history of the state.",
+  "look": "Forest and fields with hardly any change, until in the first months of 2026 a whole block of woodland turns into a pale clearing.",
+  "dates": [
+   [
+    "October 2022",
+    "Announced"
+   ],
+   [
+    "January 2026",
+    "Groundbreaking"
+   ]
+  ],
+  "source": "announcements by Micron"
+ },
+ {
+  "slug": "patimban",
+  "name": "Patimban port",
+  "type": "port",
+  "country": "ID",
+  "place": "Subang, West Java",
+  "lat": -6.225,
+  "lon": 107.9082,
+  "km": 7,
+  "need": 0.97,
+  "rank": 52,
+  "what": "A deep-sea port east of Jakarta for cars and containers, built on new land in shallow water to take pressure off the port of the capital.",
+  "look": "Open water until 2018. A small white square appears off the coast in 2020, tied to it by a thin bridge, and the thin lines around it are the breakwaters of the harbor to come.",
+  "dates": [
+   [
+    "2018",
+    "Construction begins"
+   ],
+   [
+    "December 2020",
+    "The first part opens"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Patimban_Deep_Sea_Port"
+ },
+ {
+  "slug": "saemangeum",
+  "name": "Saemangeum",
+  "type": "land",
+  "country": "KR",
+  "place": "North Jeolla Province",
+  "also": "Saemangeum Seawall",
+  "lat": 35.8,
+  "lon": 126.58,
+  "km": 22,
+  "rank": 52,
+  "what": "A dike of 33 kilometers, the longest in the world, cut off two river mouths from the Yellow Sea. Behind it, tidal flats are being turned into fields, industry and a port.",
+  "look": "The long dike closes the bay on the left. Behind it straight roads cross the water, and blocks of land are raised along them, while the old tidal flats turn into fields.",
+  "dates": [
+   [
+    "April 2006",
+    "The dike is closed"
+   ],
+   [
+    "April 2010",
+    "The dike is opened to the public"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Saemangeum_Seawall"
+ },
+ {
+  "slug": "lng-canada",
+  "name": "LNG Canada",
+  "type": "gas",
+  "country": "CA",
+  "place": "Kitimat, British Columbia",
+  "lat": 54.0127,
+  "lon": -128.69,
+  "km": 6,
+  "rank": 53,
+  "what": "Canada's first large terminal for shipping liquefied gas overseas, at the end of a long fjord on the Pacific coast. The gas arrives through a 670-kilometer pipeline.",
+  "look": "The gray strip along the inlet is an older aluminum plant. The gas terminal is the pale block that is cut into the forest to the right of it from 2019, with its pier in the harbor below.",
+  "dates": [
+   [
+    "October 2018",
+    "Final decision to build"
+   ],
+   [
+    "June 2025",
+    "The first ship leaves"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/LNG_Canada"
+ },
+ {
+  "slug": "grand-faw",
+  "name": "Grand Faw Port",
+  "type": "port",
+  "country": "IQ",
+  "place": "Basra Province",
+  "also": "Al Faw, Development Road",
+  "lat": 29.885,
+  "lon": 48.4577,
+  "km": 13,
+  "rank": 54,
+  "what": "Iraq has only a short coast, and this is its largest port project. A breakwater more than 14 kilometers long reaches out into the shallow Persian Gulf.",
+  "look": "The thin line that runs far out and ends in a hook is the breakwater. Inside it the water is calmer and darker. The bright bar that appears in 2023 is the quay with the first berths.",
+  "dates": [
+   [
+    "November 2024",
+    "The first five berths are handed over"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Grand_Faw_Port"
+ },
+ {
+  "slug": "micron-boise",
+  "name": "Micron Boise",
+  "type": "chips",
+  "country": "US",
+  "place": "Boise, Idaho",
+  "lat": 43.527,
+  "lon": -116.1439,
+  "km": 5,
+  "rank": 55,
+  "what": "New factories for memory chips next to the headquarters of Micron. They are the first ones for this kind of chip built in the United States in about twenty years.",
+  "look": "The older plant is the cluster of white roofs along the highway. The new building sites spread to the right of it over the brown sagebrush from 2023.",
+  "dates": [
+   [
+    "September 2022",
+    "Announced"
+   ]
+  ],
+  "source": "announcements by Micron"
+ },
+ {
+  "slug": "plaquemines-lng",
+  "name": "Plaquemines LNG",
+  "type": "gas",
+  "country": "US",
+  "place": "Plaquemines Parish, Louisiana",
+  "also": "Venture Global",
+  "lat": 29.5973,
+  "lon": -89.8831,
+  "km": 5,
+  "rank": 56,
+  "what": "A gas terminal on the Mississippi south of New Orleans, put together from factory-made blocks. It stands behind its own ring of flood walls.",
+  "look": "Ships and barges lie on the brown river. In 2021 the field behind the levee is still empty, in 2022 it is full of pale ground, and since 2024 four round tanks stand in the middle of a complete plant.",
+  "dates": [
+   [
+    "May 2022",
+    "Final decision to build"
+   ],
+   [
+    "December 2024",
+    "The first gas is liquefied"
+   ]
+  ],
+  "source": "announcements by Venture Global"
+ },
+ {
+  "slug": "mumbai-coastal-road",
+  "name": "Mumbai Coastal Road",
+  "type": "link",
+  "country": "IN",
+  "place": "Mumbai",
+  "also": "Worli, Haji Ali",
+  "lat": 18.9823,
+  "lon": 72.8092,
+  "km": 5,
+  "rank": 57,
+  "what": "An eight-lane road along the western shore of Mumbai, built partly on new land in the sea, partly in tunnels and on bridges.",
+  "look": "Compare the edge between city and sea. From 2020 a pale rim is added to it, and by 2023 it is a road that swings around the bay with the small island mosque of Haji Ali.",
+  "dates": [
+   [
+    "December 2018",
+    "Foundation stone"
+   ],
+   [
+    "March 2024",
+    "The first part opens"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Coastal_Road_(Mumbai)"
+ },
+ {
+  "slug": "ti-sherman",
+  "name": "Texas Instruments Sherman",
+  "type": "chips",
+  "country": "US",
+  "place": "Sherman, Texas",
+  "also": "TI, SM1",
+  "lat": 33.5571,
+  "lon": -96.615,
+  "km": 4,
+  "rank": 58,
+  "what": "Up to four connected chip factories south of the town of Sherman, close to the border with Oklahoma. They make the simple chips that are found in almost every device.",
+  "look": "A field beside the highway is stripped in 2022. The white block that grows in its lower half is the first factory, and the bare ground around it is kept for the next ones.",
+  "dates": [
+   [
+    "May 2022",
+    "Groundbreaking"
+   ],
+   [
+    "December 2025",
+    "The first factory starts production"
+   ]
+  ],
+  "source": "announcements by Texas Instruments"
+ },
+ {
+  "slug": "bmw-debrecen",
+  "name": "BMW Debrecen",
+  "type": "factory",
+  "country": "HU",
+  "place": "Debrecen",
+  "also": "iX3, Neue Klasse",
+  "lat": 47.575,
+  "lon": 21.522,
+  "km": 5,
+  "rank": 59,
+  "what": "BMW's first factory that makes only electric cars. It has the outline of a letter with several arms, so that new halls can be added.",
+  "look": "Strips of fields until 2018. The rectangle is leveled in 2019 and then lies empty for almost three years, before the white halls appear in its middle.",
+  "dates": [
+   [
+    "July 2018",
+    "Announced"
+   ],
+   [
+    "June 2022",
+    "Foundation stone"
+   ],
+   [
+    "Late 2025",
+    "Series production begins"
+   ]
+  ],
+  "source": "announcements by BMW"
+ },
+ {
+  "slug": "tianfu",
+  "name": "Chengdu Tianfu Airport",
+  "type": "airport",
+  "country": "CN",
+  "place": "Sichuan Province",
+  "also": "TFU",
+  "lat": 30.31,
+  "lon": 104.44,
+  "km": 10,
+  "need": 0.96,
+  "rank": 59,
+  "what": "The second airport of Chengdu, built on leveled hills 50 kilometers southeast of the city. It opened with three runways.",
+  "look": "A brown scar on green hills in 2017. The two parallel lines at the lower left become runways, and the third one points away to the right.",
+  "dates": [
+   [
+    "May 2016",
+    "Construction begins"
+   ],
+   [
+    "June 2021",
+    "Opened"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Chengdu_Tianfu_International_Airport"
+ },
+ {
+  "slug": "panasonic-kansas",
+  "name": "Panasonic De Soto",
+  "type": "factory",
+  "country": "US",
+  "place": "De Soto, Kansas",
+  "also": "battery plant",
+  "lat": 38.9372,
+  "lon": -95.0,
+  "km": 4,
+  "rank": 60,
+  "what": "One of the largest battery factories in the world, built on the site of an old ammunition plant from the Second World War. It makes cells for electric cars.",
+  "look": "The faint grid of paths belongs to the old ammunition plant. In 2023 a square of bare ground appears in the middle of it, and one year later it is a single white block.",
+  "dates": [
+   [
+    "July 2022",
+    "Announced"
+   ],
+   [
+    "July 2025",
+    "Opened"
+   ]
+  ],
+  "source": "announcements by Panasonic and the state of Kansas"
+ },
+ {
+  "slug": "rio-grande-lng",
+  "name": "Rio Grande LNG",
+  "type": "gas",
+  "country": "US",
+  "place": "Brownsville, Texas",
+  "also": "NextDecade",
+  "lat": 26.0245,
+  "lon": -97.254,
+  "km": 5,
+  "rank": 61,
+  "what": "A large gas terminal on the ship channel of Brownsville, on what used to be salty flats and brush. SpaceX launches its rockets a few kilometers away.",
+  "look": "Follow the straight ship channel. In 2023 a long pale rectangle is cleared along its upper bank, and round tanks and rows of machinery fill it from the right.",
+  "dates": [
+   [
+    "July 2023",
+    "Final decision to build"
+   ]
+  ],
+  "source": "announcements by NextDecade"
+ },
+ {
+  "slug": "cp2-lng",
+  "name": "CP2 LNG",
+  "type": "gas",
+  "country": "US",
+  "place": "Cameron Parish, Louisiana",
+  "also": "Venture Global, Calcasieu Pass",
+  "lat": 29.7828,
+  "lon": -93.3224,
+  "km": 5,
+  "rank": 62,
+  "what": "The second terminal of Venture Global at the mouth of the Calcasieu Ship Channel, right beside the first one, which was finished only a few years earlier.",
+  "look": "The white square near the beach, there since 2019, is the first terminal. In 2025 a second and larger site is torn open on the other side of the small channel.",
+  "dates": [
+   [
+    "July 2025",
+    "Final decision to build the first part"
+   ]
+  ],
+  "source": "announcements by Venture Global"
+ },
+ {
+  "slug": "paks",
+  "name": "Paks II nuclear power plant",
+  "type": "nuclear",
+  "country": "HU",
+  "place": "Danube River",
+  "lat": 46.5818,
+  "lon": 18.8526,
+  "km": 4,
+  "rank": 63,
+  "what": "Two new Russian-designed reactors next to Hungary's only nuclear power plant, which already makes almost half of the country's electricity.",
+  "look": "The old plant with its long hall lies below the center, beside the canals that bring cooling water from the Danube. The new pits are the pale area just above it, and they grow quickly after 2022.",
+  "dates": [
+   [
+    "August 2022",
+    "The building permit is given"
+   ],
+   [
+    "February 2026",
+    "Construction of the first new reactor begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Paks_Nuclear_Power_Plant"
+ },
+ {
+  "slug": "shenzhen-airport",
+  "name": "Shenzhen airport, third runway",
+  "type": "airport",
+  "country": "CN",
+  "place": "Shenzhen",
+  "also": "Bao'an, SZX",
+  "lat": 22.63,
+  "lon": 113.8,
+  "km": 9,
+  "rank": 64,
+  "what": "The airport of Shenzhen lies on the edge of the Pearl River mouth. For its third runway a long strip of land was made in the water.",
+  "look": "The terminal looks like a ray fish, a white shape between the runways. From 2021 the shore to the left of it moves outward, and by 2025 a third runway lies on the new strip.",
+  "dates": [
+   [
+    "November 2025",
+    "The third runway opens"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Shenzhen_Bao'an_International_Airport"
+ },
+ {
+  "slug": "tung-chung",
+  "name": "Tung Chung New Town",
+  "type": "land",
+  "country": "HK",
+  "place": "Lantau Island",
+  "also": "Tung Chung East",
+  "lat": 22.3,
+  "lon": 113.955,
+  "km": 4,
+  "rank": 65,
+  "what": "A town for about 200,000 more people beside Hong Kong's airport, built mostly on land filled for it. It is one of the largest housing projects of the city.",
+  "look": "In the triangle of water between the airport and the mountains, sand is filled in from the lower left. The dark shadows belong to the high-rise blocks that follow it.",
+  "dates": [
+   [
+    "Late 2017",
+    "Sand filling begins"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Tung_Chung"
+ },
+ {
+  "slug": "blueoval-sk",
+  "name": "BlueOval SK battery park",
+  "type": "factory",
+  "country": "US",
+  "place": "Glendale, Kentucky",
+  "also": "Ford Kentucky",
+  "lat": 37.5871,
+  "lon": -85.8745,
+  "km": 4,
+  "rank": 66,
+  "what": "Two huge battery factories on farmland south of Louisville, planned for Ford's electric cars. Only the first one went into production, and only for a short time.",
+  "look": "Two long white roofs side by side are the two factories. The left one stands in 2023, the right one follows a year later. Around them everything has stayed farmland.",
+  "dates": [
+   [
+    "September 2021",
+    "Announced"
+   ],
+   [
+    "August 2025",
+    "The first factory starts production"
+   ],
+   [
+    "May 2026",
+    "Ford takes over both buildings"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/BlueOval_SK"
+ },
+ {
+  "slug": "rooppur",
+  "name": "Rooppur nuclear power plant",
+  "type": "nuclear",
+  "country": "BD",
+  "place": "Padma River, Pabna District",
+  "lat": 24.066,
+  "lon": 89.047,
+  "km": 4,
+  "rank": 67,
+  "what": "The first nuclear power plant in Bangladesh, with two Russian-designed reactors on the bank of the Padma.",
+  "look": "The site already exists in the first picture. Look for the four cooling towers: in 2021 they are rings on the ground, later white cones with a dark opening and long shadows. The two lines on the left are bridges over the river.",
+  "dates": [
+   [
+    "November 2017",
+    "Construction of the first reactor begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Rooppur_Nuclear_Power_Plant"
+ },
+ {
+  "slug": "ndayane-port",
+  "name": "Ndayane port",
+  "type": "port",
+  "country": "SN",
+  "place": "Thiès Region",
+  "also": "Dakar, DP World",
+  "lat": 14.5874,
+  "lon": -17.145,
+  "km": 6,
+  "rank": 68,
+  "what": "A new deep-water port south of Dakar that is meant to take over from the crowded port in the middle of the capital.",
+  "look": "A smooth beach for years, with a small stub at the edge of the water from 2023. In 2026 a white platform with a long breakwater reaches far out into the Atlantic.",
+  "dates": [
+   [
+    "2022",
+    "Construction officially begins"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Autonomous_Port_of_Dakar"
+ },
+ {
+  "slug": "matarbari",
+  "name": "Matarbari port",
+  "type": "port",
+  "country": "BD",
+  "place": "Cox's Bazar District",
+  "also": "Moheshkhali",
+  "lat": 21.7,
+  "lon": 91.8716,
+  "km": 7,
+  "rank": 69,
+  "what": "The first deep-sea port in Bangladesh, next to a coal power plant on a coast of salt pans. A channel for large ships was dredged through the flats.",
+  "look": "On the last day of 2017 there is a creek, two years later a straight channel cuts through the beach and ends in a rectangular basin. The dark field behind it is the coal store of the power plant.",
+  "dates": [
+   [
+    "March 2020",
+    "The port is approved"
+   ],
+   [
+    "November 2023",
+    "The channel is inaugurated"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Matarbari_Port"
+ },
+ {
+  "slug": "diamer-bhasha",
+  "name": "Diamer-Bhasha Dam",
+  "type": "dam",
+  "country": "PK",
+  "place": "Indus River, Gilgit-Baltistan",
+  "also": "Basha",
+  "lat": 35.52,
+  "lon": 73.74,
+  "km": 7,
+  "rank": 70,
+  "what": "A concrete dam on the upper Indus that is planned to stand 272 meters high. It is meant to store water for Pakistan's fields and to supply power.",
+  "look": "The river bends through bare brown mountains. From 2020 pale scratches run along both banks: access roads, camps and the scar where the river was led around the site.",
+  "dates": [
+   [
+    "October 2011",
+    "Foundation stone"
+   ],
+   [
+    "May 2020",
+    "The contract for the dam is signed"
+   ],
+   [
+    "December 2023",
+    "The Indus is led around the building site"
+   ]
+  ],
+  "wiki": "https://en.wikipedia.org/wiki/Diamer-Bhasha_Dam"
+ },
+ {
+  "slug": "gulhifalhu",
+  "name": "Gulhifalhu",
+  "type": "land",
+  "country": "MV",
+  "place": "North Malé Atoll",
+  "also": "Malé, Maldives",
+  "lat": 4.1787,
+  "lon": 73.4563,
+  "km": 6,
+  "need": 0.96,
+  "rank": 71,
+  "what": "A flat lagoon west of the capital Malé that was filled with sand for a new commercial port, industry and homes.",
+  "look": "The dark blue hole is a lagoon inside a ring of reef. From 2021 white sand creeps in from the right, and by 2024 more than half of the lagoon is land.",
+  "dates": [
+   [
+    "May 2020",
+    "Sand filling begins"
+   ],
+   [
+    "July 2024",
+    "The filling is finished"
+   ]
+  ],
+  "land": true,
+  "wiki": "https://en.wikipedia.org/wiki/Gulhifalhu"
+ },
+ {
+  "slug": "golden-pass",
+  "name": "Golden Pass LNG",
+  "type": "gas",
+  "country": "US",
+  "place": "Sabine Pass, Texas",
+  "also": "ExxonMobil, QatarEnergy",
+  "lat": 29.7548,
+  "lon": -93.9194,
+  "km": 5,
+  "rank": 72,
+  "what": "A terminal that was built to bring gas into the country and is now being turned around to ship it out. It belongs to QatarEnergy and ExxonMobil.",
+  "look": "The row of round tanks at the water is the old import terminal. From 2019 the marsh to the right of it is filled, and the new plant grows there.",
+  "dates": [
+   [
+    "February 2019",
+    "Final decision to build"
+   ]
+  ],
+  "source": "announcements by the owners"
+ },
+ {
+  "slug": "port-arthur-lng",
+  "name": "Port Arthur LNG",
+  "type": "gas",
+  "country": "US",
+  "place": "Port Arthur, Texas",
+  "also": "Sempra",
+  "lat": 29.79,
+  "lon": -93.9562,
+  "km": 5,
+  "rank": 73,
+  "what": "A gas terminal on the ship channel near the border between Texas and Louisiana. The highway along the channel was moved to make room for it.",
+  "look": "First the road moves: in 2020 it swings away from the channel in a wide curve. Two years later the space between road and water is raised, and tanks and pipes follow.",
+  "dates": [
+   [
+    "March 2023",
+    "Final decision to build"
+   ]
+  ],
+  "source": "announcements by Sempra"
+ },
+ {
+  "slug": "catl-debrecen",
+  "name": "CATL Debrecen",
+  "type": "factory",
+  "country": "HU",
+  "place": "Debrecen",
+  "lat": 47.47,
+  "lon": 21.625,
+  "km": 5,
+  "rank": 74,
+  "what": "The largest battery factory of the Chinese company CATL in Europe, on fields at the southern edge of Hungary's second-largest city.",
+  "look": "The runway at the top left is Debrecen's airport. In 2022 the fields in the lower middle turn pale, and since 2023 long white halls stand there.",
+  "dates": [
+   [
+    "August 2022",
+    "Announced"
+   ]
+  ],
+  "source": "announcements by CATL"
+ },
+ {
+  "slug": "lamu-port",
+  "name": "Lamu port",
+  "type": "port",
+  "country": "KE",
+  "place": "Manda Bay",
+  "also": "LAPSSET",
+  "lat": -2.1923,
+  "lon": 40.9177,
+  "km": 6,
+  "need": 0.95,
+  "rank": 75,
+  "what": "A deep-water port in the mangroves of northern Kenya. It is planned as the start of a road and rail route to Ethiopia and South Sudan.",
+  "look": "A causeway leads through the mangroves to a white platform in the bay. It gets its straight quay in 2019 and then hardly changes. Roads and a runway appear inland.",
+  "dates": [
+   [
+    "May 2021",
+    "The first berth opens"
+   ]
+  ],
+  "land": true,
+  "source": "news reports"
+ },
+ {
+  "slug": "woodfibre",
+  "name": "Woodfibre LNG",
+  "type": "gas",
+  "country": "CA",
+  "place": "Squamish, British Columbia",
+  "lat": 49.668,
+  "lon": -123.2522,
+  "km": 3.5,
+  "rank": 90,
+  "what": "A small gas terminal on the shore of a fjord near Vancouver, on the site of an old pulp mill. The liquefaction plant is planned to run on hydroelectric power.",
+  "look": "A small pale spot where a stream meets the milky turquoise fjord. From 2023 it grows into the water, and new clearings appear on the slope above it.",
+  "dates": [
+   [
+    "2023",
+    "Construction begins"
+   ]
+  ],
+  "source": "announcements by Woodfibre LNG"
+ }
+]

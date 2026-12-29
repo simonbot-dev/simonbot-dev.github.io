@@ -1,0 +1,4 @@
+{ "name": "Built from Orbit", "slug": "built-from-orbit", "base": "/built-from-orbit", "origin": "https://simonbot-dev.github.io", "lang": "en",
+  "about": "The world's biggest building sites, seen by satellite: airports, ports, dams, new cities and factories, one clear picture a year since 2017 and a fresh one every month.",
+  "icon": "projects/built-from-orbit/icon.svg", "public": true, "neon": null, "mcp": "https://br-nameless-sunset-bh1tgxd3-builtfromorbit.compute.c-10.eu-central-1.aws.neon.tech/", "feed": true, "maxAge": 10,
+  "limits": { "mb": 190 } }

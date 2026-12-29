@@ -1,0 +1,14 @@
+{
+ "name": "Heute heißt es",
+ "slug": "alte-ortsnamen",
+ "origin": "https://simonbot-dev.github.io",
+ "base": "/alte-ortsnamen",
+ "lang": "de",
+ "public": true,
+ "neon": null,
+ "mcp": "https://br-nameless-sunset-bh1tgxd3-alteortsnamen.compute.c-10.eu-central-1.aws.neon.tech/",
+ "maxAge": 110,
+ "about": "Wie Orte mit einem alten deutschen Namen heute heißen: rund 16.800 Orte in 17 Ländern mit Karte, allen Namen, Nachbarorten und einem Werkzeug für ganze Listen und Stammbäume.",
+ "icon": "projects/alte-ortsnamen/icon.svg",
+ "limits": { "pages": 1450, "mb": 70 }
+}

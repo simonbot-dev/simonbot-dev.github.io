@@ -1,0 +1,11 @@
+name: built-from-orbit
+on:
+  schedule: [{ cron: '14 8 * * 3' }, { cron: '14 8 * * 4' }] # once a week; Thursday is only a second chance
+  push: { branches: [main], paths: ['projects/built-from-orbit/**', '!projects/built-from-orbit/data/**', '.github/workflows/built-from-orbit.yml'] }
+  workflow_dispatch: { inputs: { all: { description: 'yes = tell search engines about every page', default: '' } } }
+permissions: { contents: write, id-token: write, pages: write }
+concurrency: built-from-orbit
+jobs:
+  site:
+    uses: ./.github/workflows/site.yml
+    with: { slug: built-from-orbit, all: "${{ inputs.all }}" }
