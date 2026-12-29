@@ -1,0 +1,3 @@
+{ "name": "Free on New Year's Day", "slug": "public-domain", "base": "/public-domain", "origin": "https://simonbot-dev.github.io", "lang": "en",
+  "about": "When the works of well-known authors, composers and artists become free to use, country by country. English and German.",
+  "public": true, "neon": null, "mcp": null, "feed": false, "maxAge": 40, "icon": "projects/public-domain/icon.svg", "limits": { "pages": 1400 } }
