@@ -70,7 +70,7 @@ export function verdict(pkg, id, maj) {
   const meant = (s, d) => s === 'yes' || (s === 'open' && d >= maj.day);
   const edge = (test) => { let i = n; while (i > 0 && test(st[i - 1].s)) i--; return i; };
   if (ok(now.s)) { const i = edge(ok), first = (k) => { let x = null; for (const r of runs.slice(k)) { const [v, d] = r[6]?.e || r; if (!x || d < x[1]) x = [v, d, r[6]?.g]; } return x; }; // the first one in time; a fix to an older line can have a lower number and a later day
-    const f = first(i); o.since = f.slice(0, 2); if (f[2]) o.instead = f[2]; if (compare(runs[i][0], f[0]) < 0) o.low = [runs[i][0], runs[i][1]]; o.always = i === 0;
+    const f = first(i); o.since = f.slice(0, 2); if (f[2]) o.instead = f[2]; if (compare(runs[i][0], f[0]) < 0) o.low = [runs[i][0], runs[i][1]]; o.always = i === 0; if (i > 0 && st[i - 1].s === 'silent') o.mute = true; if (i > 0 && st[i - 1].s !== 'silent' && !st.slice(0, i).some((x) => ok(x.s))) o.fresh = true;
     const j = edge((s) => s === 'yes'); if (now.s === 'yes' && j !== i) { const g = first(j); if (g[0] !== f[0]) { o.named = g.slice(0, 2); delete o.instead; if (g[2]) o.instead = g[2]; } }
     // older lines that got it too: the end of an older major that allows it although later versions in between did not
     const lead = major(runs[i][0]); o.older = pkg.tops.filter(([v]) => major(v) < lead && major(v) > 0).map(([v, d]) => { let k = 0; while (k < n && compare(runs[k + 1][0], v) <= 0) k++; if (!meant(st[k].s, d)) return null; let b = k; while (b > 0 && ok(st[b - 1].s) && major(runs[b - 1][0]) === major(v)) b--; return major(runs[b][0]) === major(v) ? [runs[b][0], runs[b][1]] : [`${major(v)}.0.0`, null]; }).filter(Boolean);

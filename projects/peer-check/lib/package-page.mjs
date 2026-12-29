@@ -22,6 +22,7 @@ export function packagePage(p, F, ctx) {
     answer = v.always && !nm ? `Yes. Every version of ${name} allows ${P}, and the range in the newest one, ${h(p.v)}, was written with an upper end that includes it.`
       : `Yes, since version <b>${h(s[0])}</b>, released on ${D(s[1])}, ${after(n)} ${who}.`;
     if (nm) answer += ` Before that its range had no upper end, so ${v.always ? 'every earlier version' : `everything from ${h(v.since[0])} on`} passes too.`;
+    if (v.mute && !nm) answer += ` The versions right before it don't mention ${L} at all.`;
     if (v.instead) answer += ` That very version was later withdrawn by its authors, so take ${h(v.instead)} or newer.`;
     if (v.from) answer += ` It needs at least ${L} ${h(v.from)}.`;
   } else if (v.state === 'open') {

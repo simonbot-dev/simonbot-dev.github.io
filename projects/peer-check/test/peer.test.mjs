@@ -51,3 +51,7 @@ test('a fix to an older line does not move the day (the case of next 15.0.7 and 
   const p = extract(doc('x', [['15.0.0', '2024-10-21', '^18'], ['15.1.0', '2024-12-10', '^18 || ^19'], ['15.0.7', '2025-12-11', '^18 || ^19'], ['16.0.0', '2025-10-22', '^18 || ^19']], '16.0.0'));
   const v = verdict(p, 'react', R(19)); assert.deepEqual(v.since, ['15.1.0', '2024-12-10']); assert.deepEqual(v.low, ['15.0.7', '2025-12-11']); assert.equal(onDay(p, 'react', '2024-12-20')[2], '^18 || ^19');
 });
+test('silence in between is said, and does not count as a new arrival', () => {
+  const p = extract(doc('x', [['1.0.0', '2024-12-10', '^19'], ['1.1.0', '2025-01-10'], ['1.2.0', '2025-02-10', '^19']])), v = verdict(p, 'react', R(19)); assert.equal(v.mute, true); assert.equal(v.fresh, undefined); assert.deepEqual(v.since, ['1.2.0', '2025-02-10']);
+  assert.equal(verdict(extract(doc('y', [['1.0.0', '2022-12-10', '^18'], ['1.1.0', '2025-01-10', '^19']])), 'react', R(19)).fresh, true);
+});
