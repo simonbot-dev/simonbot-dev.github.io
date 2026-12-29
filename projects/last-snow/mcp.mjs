@@ -8,7 +8,8 @@ export function find(cities, city, state) {
   const own = cities.filter((r) => n(r.city) === c && fits(r)); if (own.length) return own;
   return cities.filter((r) => r.also_for.some((a) => n(a) === c || n(a).split(',')[0] === c) && (!st || fits(r)));
 }
-const pick = (keys) => (r, asked) => ({ ...(norm(r.city) !== norm(asked) ? { note: `No station of its own for ${asked}, this is the nearest one we follow: ${r.city}` } : {}), ...Object.fromEntries(['city', 'state', 'country', ...keys, 'record_since', 'readings_through', 'page'].map((k) => [k, r[k]])) });
+const plain = (s) => norm(s).replace(/\./g, '').replace(/ß/g, 'ss').replace(/,.*/, '').trim(), own = (city, asked) => plain(city) === (ALIAS[plain(asked)] || plain(asked));
+const pick = (keys) => (r, asked) => ({ ...(!own(r.city, asked) ? { note: `No station of its own for ${asked}, this is the nearest one we follow: ${r.city}` } : {}), ...Object.fromEntries(['city', 'state', 'country', ...keys, 'record_since', 'readings_through', 'page'].map((k) => [k, r[k]])) });
 const input = { city: { type: 'string', description: 'City in the United States or Germany, e.g. "Houston" or "Köln"' }, state: { type: 'string', description: 'Optional: two-letter US state or German Bundesland, when the name is not unique' } };
 const tool = (name, title, description, keys, rule) => ({ name, title, description, input, required: ['city'], run: async ({ city, state }, load) => {
   const d = await load('cities.json'), l = find(d.cities, city, state); if (!l.length) throw new Error(`No station page for "${city}". Covered are ${d.cities.length} cities in the United States and Germany, see ${site}/`);
