@@ -84,7 +84,7 @@ for (const j of all.filter((x) => x.slug).sort((a, b) => (b.paid?.n || 0) - (a.p
   }
   // where it stands
   const where = [];
-  if (j.usd) { let lo = 0; for (const x of usdSorted) if (x < j.usd) lo++; where.push(`${pct(lo / usdSorted.length)} of the ${n0(usdSorted.length)} journals with a comparable list price ask less than ${name}.`); }
+  if (j.usd) { let lo = 0; for (const x of usdSorted) if (x < j.usd) lo++; const m = usdSorted.length, more = m - lo; where.push(`${more / m < 0.01 ? `Only ${n0(more)} of the ${n0(m)} journals with a comparable list price, this one included, ask as much or more.` : lo / m < 0.01 ? `Hardly any of the ${n0(m)} journals with a comparable list price ask less than ${name}.` : `${pct(lo / m)} of the ${n0(m)} journals with a comparable list price ask less than ${name}.`}`); }
   const sub = j.subjects.filter((x) => subject.has(x)).sort((a, b) => bySubject.get(a).length - bySubject.get(b).length)[0];
   if (sub) { const l = bySubject.get(sub), f = l.filter((k) => k.usd).map((k) => k.usd); where.push(`In ${subLink(sub)}, ${n0(l.filter((k) => k.fee === '0').length)} of ${n0(l.length)} listed journals charge no fee; among the others the typical list price is US$${n0(Math.round(median(f)))}.`); }
   const alt = cheaper(j, bySubject), peers = !alt && j.paid && y ? all.filter((k) => k !== j && k.slug && k.paid?.publisher === j.paid.publisher && k.paid.years[y] && k.paid.years[y][1] < p[1] * 0.85).sort((a, b) => b.paid.n - a.paid.n).slice(0, 3) : [];

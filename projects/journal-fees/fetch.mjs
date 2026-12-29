@@ -36,3 +36,7 @@ console.log(`diary up to date, ${changed} fees changed since the last list`);
 
 mkdirSync('dist/journal-fees', { recursive: true });
 writeFileSync('dist/journal-fees/in.json', JSON.stringify({ day, checked: today(), journals, paid, money }));
+
+// A question to our own access for assistants, only for the log.
+const cfg = JSON.parse(readFileSync(`${here}site.json`, 'utf8'));
+if (cfg.mcp) try { const r = await fetch(cfg.mcp, { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json, text/event-stream' }, signal: AbortSignal.timeout(40000), body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'journal_fee', arguments: { journal: '1932-6203' } } }) }), x = (await r.json()).result?.structuredContent?.journals?.[0]; console.log(x ? `assistants are told: ${x.journal}, ${x.list_price}, median paid ${x.median_paid_eur} EUR in ${x.paid_year}` : '::warning::access for assistants gave no answer'); } catch (e) { console.log(`::warning::access for assistants: ${e.name}`); }
