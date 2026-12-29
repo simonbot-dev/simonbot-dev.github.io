@@ -1,0 +1,36 @@
+{
+ "2.9": {
+  "cu126": "Maxwell, Pascal, Volta, Turing, Ampere, Hopper",
+  "cu128": "Volta, Turing, Ampere, Hopper, Blackwell",
+  "cu130": "Turing, Ampere, Hopper, Blackwell"
+ },
+ "2.10": {
+  "cu126": "Maxwell, Pascal, Volta, Turing, Ampere, Hopper",
+  "cu128": "Volta, Turing, Ampere, Hopper, Blackwell",
+  "cu130": "Turing, Ampere, Hopper, Blackwell"
+ },
+ "2.12": {
+  "cu126": "Maxwell, Pascal, Volta, Turing, Ampere, Hopper",
+  "cu130": "Turing, Ampere, Hopper, Blackwell",
+  "cu132": "Turing, Ampere, Hopper, Blackwell"
+ },
+ "2.13": {
+  "cu126": "Maxwell, Pascal, Volta, Turing, Ampere, Hopper",
+  "cu130": "Turing, Ampere, Hopper, Blackwell",
+  "cu132": "Turing, Ampere, Hopper, Blackwell"
+ },
+ "2.14": {
+  "cu126": "Maxwell, Pascal, Volta, Turing, Ampere, Hopper",
+  "cu130": "Turing, Ampere, Hopper, Blackwell",
+  "cu132": "Turing, Ampere, Hopper, Blackwell"
+ },
+ "2.15": {
+  "cu132": "Turing, Ampere, Hopper, Blackwell",
+  "cu134": "Turing, Ampere, Hopper, Blackwell"
+ },
+ "2.16": {
+  "cu132": "Turing, Ampere, Hopper, Blackwell",
+  "cu134": "Turing, Ampere, Hopper, Blackwell",
+  "cu135": "Turing, Ampere, Hopper, Blackwell"
+ }
+}
