@@ -75,7 +75,7 @@ export function verdict(pkg, id, maj) {
     // a package that pins its partner (~19.2) allowed the major long before it allowed the newest release of it: since = the major, full = today's newest release
     if (i > 0 && st[i - 1].s === 'part' && !o.named) { const g = first(edge((s) => ok(s) || s === 'part')); if (g[0] !== f[0]) { o.full = f[2] ? [f[2], f[1]] : (o.low || o.since); o.since = g.slice(0, 2); delete o.low; delete o.instead; if (g[2]) o.instead = g[2]; } }
     // older lines that got it too: the end of an older major that allows it although later versions in between did not
-    const lead = major(runs[i][0]); o.older = pkg.tops.filter(([v]) => major(v) < lead && major(v) > 0).map(([v, d]) => { let k = 0; while (k < n && compare(runs[k + 1][0], v) <= 0) k++; if (!meant(st[k].s, d)) return null; let b = k; while (b > 0 && ok(st[b - 1].s) && major(runs[b - 1][0]) === major(v)) b--; return major(runs[b][0]) === major(v) ? [runs[b][0], runs[b][1]] : [`${major(v)}.0.0`, null]; }).filter(Boolean);
+    const lead = major(o.full ? o.since[0] : runs[i][0]); o.older = pkg.tops.filter(([v]) => major(v) < lead && major(v) > 0).map(([v, d]) => { let k = 0; while (k < n && compare(runs[k + 1][0], v) <= 0) k++; if (!meant(st[k].s, d)) return null; let b = k; while (b > 0 && ok(st[b - 1].s) && major(runs[b - 1][0]) === major(v)) b--; return major(runs[b][0]) === major(v) ? [runs[b][0], runs[b][1]] : [`${major(v)}.0.0`, null]; }).filter(Boolean);
     if (!o.older.length) delete o.older;
   } else { // the last version that did allow it, if anybody can have meant it: a range without an end from before that major existed is no advice
     let i = n - 1; while (i >= 0 && !(ok(st[i].s) && meant(st[i].s, runs[i + 1][5] || runs[i][1]))) i--;
