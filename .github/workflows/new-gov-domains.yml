@@ -1,0 +1,12 @@
+name: new-gov-domains
+on:
+  # Pick a minute no other site uses: grep -h cron .github/workflows/*.yml
+  schedule: [{ cron: '26 16 * * *' }, { cron: '26 20 * * *' }] # the second is only a second chance
+  push: { branches: [main], paths: ['projects/new-gov-domains/**', '!projects/new-gov-domains/data/**', '.github/workflows/new-gov-domains.yml'] }
+  workflow_dispatch: { inputs: { all: { description: 'yes = tell search engines about every page', default: '' } } }
+permissions: { contents: write, id-token: write, pages: write }
+concurrency: new-gov-domains
+jobs:
+  site:
+    uses: ./.github/workflows/site.yml
+    with: { slug: new-gov-domains, all: "${{ inputs.all }}" }

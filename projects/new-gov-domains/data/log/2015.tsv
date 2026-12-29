@@ -1,0 +1,438 @@
+2015-03-15	@	5376
+2015-03-15	+	algoodtn.gov	C			Algood	TN
+2015-03-15	+	andover-nh.gov	C			Andover	NH
+2015-03-15	+	annettatx.gov	C			Aledo	TX
+2015-03-15	+	bellairetx.gov	C			Bellaire	TX
+2015-03-15	+	bisbeeaz.gov	C			Bisbee	AZ
+2015-03-15	+	borgertx.gov	C			Borger	TX
+2015-03-15	+	bullheadcityaz.gov	C			Bullhead City	AZ
+2015-03-15	+	cavespringsar.gov	C			Cave Springs	AR
+2015-03-15	+	cityofbowmanga.gov	C			Bowman	GA
+2015-03-15	+	cityofdoveridaho.gov	C			Dover	ID
+2015-03-15	+	cityofmillenga.gov	C			Millen	GA
+2015-03-15	+	coalrunky.gov	C			Pikeville	KY
+2015-03-15	+	corralesnm.gov	C			Corales	NM
+2015-03-15	+	cubaassessoril.gov	C			Barrington	IL
+2015-03-15	+	cubatwpil.gov	C			Barrington	IL
+2015-03-15	+	dandridgetn.gov	C			Dandridge	TN
+2015-03-15	+	eloyaz.gov	C			Eloy	AZ
+2015-03-15	+	eurekaspringsar.gov	C			Eureka Springs	AR
+2015-03-15	+	forestparkok.gov	C			Forest Park	OK
+2015-03-15	+	freeholdboroughnj.gov	C			Freehold	NJ
+2015-03-15	+	georgetowntx.gov	C			Georgetown	TX
+2015-03-15	+	hahiraga.gov	C			Hahira	GA
+2015-03-15	+	headoftheharborny.gov	C			Saint James	NY
+2015-03-15	+	hendersonvillenc.gov	C			Hendersonville	NC
+2015-03-15	+	hvlnc.gov	C			Hendersonville	NC
+2015-03-15	+	jacksontownshippa.gov	C			Jackson Township	PA
+2015-03-15	+	libertymissouri.gov	C			Liberty	MO
+2015-03-15	+	libertymo.gov	C			Liberty	MO
+2015-03-15	+	lincolnca.gov	C			Lincoln	CA
+2015-03-15	+	maplewoodmn.gov	C			Maplewood	MN
+2015-03-15	+	milanohio.gov	C			Milan	OH
+2015-03-15	+	newauburnmn.gov	C			New Auburn	MN
+2015-03-15	+	newhavenct.gov	C			New Haven	CT
+2015-03-15	+	ninnekahok.gov	C			NINNEKAH	OK
+2015-03-15	+	oaklandca.gov	C			Oakland	CA
+2015-03-15	+	pecostx.gov	C			Pecos	TX
+2015-03-15	+	peterboroughnh.gov	C			Peterborough	NH
+2015-03-15	+	santaclaritaca.gov	C			Santa Clarita	CA
+2015-03-15	+	saultstemarie-mi.gov	C			Sault Ste Marie	MI
+2015-03-15	+	staffordtx.gov	C			stafford	TX
+2015-03-15	+	veronawi.gov	C			Verona	WI
+2015-03-15	+	villageofnewholland-oh.gov	C			New Holland	OH
+2015-03-15	+	waterfordmi.gov	C			Waterford	MI
+2015-03-15	+	bastropcountytexas.gov	O			Bastrop	TX
+2015-03-15	+	greenecountync.gov	O			Snow Hill	NC
+2015-03-15	+	hancockcounty-il.gov	O			Carthage	IL
+2015-03-15	+	oglethorpecountyga.gov	O			Lexington	GA
+2015-03-15	+	sanmiguelcountyco.gov	O			TELLURIDE	CO
+2015-03-15	+	summitcountyco.gov	O			Breckenridge	CO
+2015-03-15	+	wilsoncountytn.gov	O			Lebanon	TN
+2015-03-15	+	wilsoncountytx.gov	O			Floresville	TX
+2015-03-15	+	windhamcountyvt.gov	O			Newfane	VT
+2015-03-15	+	smartcheck.gov	X	Commodity Futures Trading Commission		Washington	DC
+2015-03-15	+	financialresearch.gov	X	Department of the Treasury		Washington	DC
+2015-03-15	+	myra.gov	X	Department of the Treasury		Washington	DC
+2015-03-15	+	pix.gov	X	Director of National Intelligence		Washington	DC
+2015-03-15	+	learnperformance.gov	X	General Services Administration		Washington	DC
+2015-03-15	+	worldwar1centennial.gov	X	The United States World War One Centennial Commission		Washington	DC
+2015-03-15	+	peacecorpsoig.gov	X	U.S. Postal Service, Office of Inspector General		Washington	DC
+2015-03-15	+	cit-nsn.gov	T	Indian Affairs		Havasu Lake	CA
+2015-03-15	+	arcourts.gov	S			Little Rock	AR
+2015-03-15	+	athomeillinois.gov	S			Chicago	IL
+2015-03-15	+	avon-ma.gov	S			Avon	MA
+2015-03-15	+	coloradopost.gov	S			Denver	CO
+2015-03-15	+	healthcarehelpmass.gov	S			Boston	MA
+2015-03-15	+	illinoistreasurer.gov	S			Springfield	IL
+2015-03-15	+	iowanext.gov	S			Des Moines	IA
+2015-03-15	+	ncstate.gov	S			Raleigh	NC
+2015-03-15	+	njhmfa.gov	S			Trenton	NJ
+2015-03-15	+	njshc.gov	S			Trenton	NJ
+2015-03-15	+	ohiocheckbook.gov	S			Columbus	OH
+2015-03-15	+	oklahomaworks.gov	S			Oklahoma City	OK
+2015-03-15	+	paauditor.gov	S			Harrisburg	PA
+2015-03-15	+	philipsburgmt.gov	S			Philipsburg	MT
+2015-03-15	+	rioranchonm.gov	S			Rio Rancho	NM
+2015-03-15	+	tennesseereconnect.gov	S			Smyrna	TN
+2015-03-15	+	tnreconnect.gov	S			Smyrna	TN
+2015-03-15	+	vacourts.gov	S			Richmond	VA
+2015-03-15	+	washingtoncountyny.gov	S			Fort Edward	NY
+2015-03-15	+	workfornc.gov	S			Raleigh	NC
+2015-03-15	-	millville-nj.gov
+2015-03-15	-	dupagecounty-il.gov
+2015-03-15	-	uschinacerc.gov
+2015-03-15	-	fedvte-fsi.gov
+2015-03-15	-	takepride.gov
+2015-03-15	-	labs21century.gov
+2015-03-15	-	caoc.gov
+2015-03-15	-	cfoc.gov
+2015-03-15	-	cioc.gov
+2015-03-15	-	ideas.gov
+2015-03-15	-	pacouncil.gov
+2015-03-15	-	glin.gov
+2015-03-15	-	fedsgetfit.gov
+2015-03-15	-	healthierfeds.gov
+2015-03-15	-	usajobsassess.gov
+2015-03-15	-	ncrecovery.gov
+2015-03-15	-	tnrecovery.gov
+2015-03-15	=	christophercolumbusfoundation.gov	X	Christopher Columbus Fellowship Foundation		Washington	DC
+2015-03-15	=	aff.gov	X	Department of Agriculture		Boise	ID
+2015-03-15	=	wildfire.gov	X	Department of Agriculture		Boise	ID
+2015-03-15	=	iprcenter.gov	X	Department of Justice		Washington	DC
+2015-03-15	=	arcticgas.gov	X	National Science Foundation		Washington	DC
+2015-03-15	=	cfa.gov	X	U.S. Commission of Fine Arts		Washington	DC
+2015-11-03	@	5509
+2015-11-03	+	albemarlenc.gov	C			Albemarle	NC
+2015-11-03	+	aleknagikak.gov	C			Aleknagik	AK
+2015-11-03	+	anchorageak.gov	C			Anchorage	AK
+2015-11-03	+	barlingar.gov	C			Barling	AR
+2015-11-03	+	bellavistaar.gov	C			Bella Vista	AR
+2015-11-03	+	blainemn.gov	C			Blaine	MN
+2015-11-03	+	bothellwa.gov	C			Bothell	WA
+2015-11-03	+	brentwoodtn.gov	C			Brentwood	TN
+2015-11-03	+	bulverdetx.gov	C			Bulverde	TX
+2015-11-03	+	californiacity-ca.gov	C			California City	CA
+2015-11-03	+	capecoralfl.gov	C			Cape Coral	FL
+2015-11-03	+	carverma.gov	C			Carver	MA
+2015-11-03	+	chesapeakebeachmd.gov	C			Chesapeake Beach	MD
+2015-11-03	+	chicago-il.gov	C			Chicago	IL
+2015-11-03	+	cityofgroveok.gov	C			Grove	OK
+2015-11-03	+	cityofwoodburyga.gov	C			Woodbury	GA
+2015-11-03	+	clarksvillear.gov	C			Clarksville	AR
+2015-11-03	+	clevelandohio.gov	C			Cleveland	OH
+2015-11-03	+	cliftonaz.gov	C			Clifton	AZ
+2015-11-03	+	columbiaheightsmn.gov	C			Columbia Heights	MN
+2015-11-03	+	como.gov	C			Columbia	MO
+2015-11-03	+	comstockmi.gov	C			Kalamazoo	MI
+2015-11-03	+	cosmopoliswa.gov	C			Cosmopolis	WA
+2015-11-03	+	crevecoeurmo.gov	C			Creve Coeur	MO
+2015-11-03	+	danversma.gov	C			Danvers	MA
+2015-11-03	+	decaturtx.gov	C			Decatur	TX
+2015-11-03	+	denverco.gov	C			Denver	CO
+2015-11-03	+	discoverwaukesha-wi.gov	C			Waukesha	WI
+2015-11-03	+	dunmorepa.gov	C			Dunmore	PA
+2015-11-03	+	easttroywi.gov	C			East Troy	WI
+2015-11-03	+	ehalertct.gov	C			East Hartford	CT
+2015-11-03	+	elkocitynv.gov	C			Elko	NV
+2015-11-03	+	enon-oh.gov	C			Enon	OH
+2015-11-03	+	estero-fl.gov	C			Estero	FL
+2015-11-03	+	fallonnevada.gov	C			Fallon	NV
+2015-11-03	+	farragut-tn.gov	C			Farragut	TN
+2015-11-03	+	flatoniatx.gov	C			Flatonia	TX
+2015-11-03	+	forsyth-il.gov	C			Forsyth	IL
+2015-11-03	+	fortcollins-co.gov	C			Fort Collins	CO
+2015-11-03	+	galenaohio.gov	C			Galena	OH
+2015-11-03	+	garrettparkmd.gov	C			Garrett Park	MD
+2015-11-03	+	glennheightstx.gov	C			Glenn Heights	TX
+2015-11-03	+	glenwoodspringsco.gov	C			Glenwood Springs	CO
+2015-11-03	+	grotonma.gov	C			Groton	MA
+2015-11-03	+	guntersvilleal.gov	C			Guntersville	AL
+2015-11-03	+	gwsco.gov	C			Glenwood Springs	CO
+2015-11-03	+	hanksvilleutah.gov	C			Hanksville	UT
+2015-11-03	+	haverhillma.gov	C			Haverhill	MA
+2015-11-03	+	hazardky.gov	C			Hazard	KY
+2015-11-03	+	hazlehurstga.gov	C			Hazlehurst	GA
+2015-11-03	+	hendersontn.gov	C			Henderson	TN
+2015-11-03	+	hillsboroughnc.gov	C			Hillsborough	NC
+2015-11-03	+	hollandtownshipnj.gov	C			Milford	NJ
+2015-11-03	+	islipny.gov	C			Islip	NY
+2015-11-03	+	jemezsprings-nm.gov	C			Jemez Springs	NM
+2015-11-03	+	keansburgnj.gov	C			Keansburg	NJ
+2015-11-03	+	kissimmeefl.gov	C			Kissimmee	FL
+2015-11-03	+	kittyhawknc.gov	C			Kitty Hawk	NC
+2015-11-03	+	kunaid.gov	C			Kuna	ID
+2015-11-03	+	lagrangeny.gov	C			Lagrangeville	NY
+2015-11-03	+	lenoircitytn.gov	C			Lenoir City	TN
+2015-11-03	+	mctx.gov	C			Missouri City	TX
+2015-11-03	+	middleburgva.gov	C			Middleburg	VA
+2015-11-03	+	millswy.gov	C			Mills	WY
+2015-11-03	+	mountkiscony.gov	C			Mount Kisco	NY
+2015-11-03	+	mountpleasanttn.gov	C			Mount Pleasant	TN
+2015-11-03	+	narberthpa.gov	C			Narberth	PA
+2015-11-03	+	newarkde.gov	C			Newark	DE
+2015-11-03	+	norfolkne.gov	C			Norfolk	NE
+2015-11-03	+	northandoverma.gov	C			North Andover	MA
+2015-11-03	+	northbrookil.gov	C			Northbrook	IL
+2015-11-03	+	nowataok.gov	C			Nowata	OK
+2015-11-03	+	oak-brook-il.gov	C			OAK BROOK	IL
+2015-11-03	+	ontarioca.gov	C			Ontario	CA
+2015-11-03	+	pinevillenc.gov	C			Pineville	NC
+2015-11-03	+	radfordva.gov	C			Radford	VA
+2015-11-03	+	rangelyco.gov	C			Rangely	CO
+2015-11-03	+	readywestlinnor.gov	C			West Linn	OR
+2015-11-03	+	rhinebeckny.gov	C			Rhinebeck	NY
+2015-11-03	+	robinsonpa.gov	C			McDonald	PA
+2015-11-03	+	rrnm.gov	C			Rio Rancho	NM
+2015-11-03	+	secaucusnj.gov	C			Secaucus	NJ
+2015-11-03	+	simontontexas.gov	C			simonton	TX
+2015-11-03	+	slipperyrockboroughpa.gov	C			Slippery Rock	PA
+2015-11-03	+	somertonaz.gov	C			Somerton	AZ
+2015-11-03	+	somervilletn.gov	C			Town of Somerville	TN
+2015-11-03	+	southabingtonpa.gov	C			Chinchilla	PA
+2015-11-03	+	springfieldohio.gov	C			Springfield	OH
+2015-11-03	+	sterlingheightsmi.gov	C			Sterling Heights	MI
+2015-11-03	+	stjohnsaz.gov	C			St. Johns	AZ
+2015-11-03	+	sumnerwa.gov	C			Sumner	WA
+2015-11-03	+	tobyhannatwppa.gov	C			Pocono Pines	PA
+2015-11-03	+	townofblowingrocknc.gov	C			Blowing Rock	NC
+2015-11-03	+	townofhaydenaz.gov	C			Hayden	AZ
+2015-11-03	+	trentonga.gov	C			trenton	GA
+2015-11-03	+	tricountyconservancy-in.gov	C			Plainfield	IN
+2015-11-03	+	troutmannc.gov	C			Troutman	NC
+2015-11-03	+	uniongapwa.gov	C			Union Gap	WA
+2015-11-03	+	venetaoregon.gov	C			Veneta	OR
+2015-11-03	+	victorygardensnj.gov	C			Victory Gardens	NJ
+2015-11-03	+	villageofmisenheimernc.gov	C			Misenheimer	NC
+2015-11-03	+	washington-warrenairport-nc.gov	C			WASHINGTON	NC
+2015-11-03	+	waukesha-wi.gov	C			Waukesha	WI
+2015-11-03	+	wellingtoncolorado.gov	C			Wellington	CO
+2015-11-03	+	willardnm.gov	C			Willard	NM
+2015-11-03	+	wiltonnh.gov	C			Wilton	NH
+2015-11-03	+	windhamnh.gov	C			Windham	NH
+2015-11-03	+	woodburymn.gov	C			Woodbury	MN
+2015-11-03	+	youngstownohio.gov	C			Youngstown	OH
+2015-11-03	+	icatco.gov	O	General Services Administration		Newton	NC
+2015-11-03	+	bradleycountytn.gov	O			Cleveland	TN
+2015-11-03	+	brazoriacountytx.gov	O			Angleton	TX
+2015-11-03	+	cherokeecountysc.gov	O			Gaffney	SC
+2015-11-03	+	darecountync.gov	O			Manteo	NC
+2015-11-03	+	greenecountymo.gov	O			Springfield	MO
+2015-11-03	+	howardcountyin.gov	O			Kokomo	IN
+2015-11-03	+	knoxcountytexas.gov	O			Benjamin	TX
+2015-11-03	+	madisoncountytn.gov	O			Jackson	TN
+2015-11-03	+	marshallcountyia.gov	O			Marshalltown	IA
+2015-11-03	+	nwcleanairwa.gov	O			Mount Vernon	WA
+2015-11-03	+	orangecountyvt.gov	O			Chelsea	VT
+2015-11-03	+	pulaskicountyil.gov	O			Ullin	IL
+2015-11-03	+	rockbridgecountyva.gov	O			Lexington	VA
+2015-11-03	+	scottcountymn.gov	O			Shakopee	MN
+2015-11-03	+	summerscountywv.gov	O			Hinton	WV
+2015-11-03	+	washingtoncountyks.gov	O			Washington	KS
+2015-11-03	+	webercountyutah.gov	O			Ogden	UT
+2015-11-03	+	woodburycountyiowa.gov	O			Sioux City	IA
+2015-11-03	+	yorkcountymaine.gov	O			Alfred	ME
+2015-11-03	+	anchorit.gov	X	Consumer Product Safety Commission		Bethesda	MD
+2015-11-03	+	fea.gov	X	Denali Commission		Anchorage	AK
+2015-11-03	+	mgi.gov	X	Department of Commerce		Gaithersburg	MD
+2015-11-03	+	ctoc.gov	X	Department of Defense		Starke	FL
+2015-11-03	+	aging.gov	X	Department of Health And Human Services		Washington	DC
+2015-11-03	+	brainhealth.gov	X	Department of Health And Human Services		Washington	DC
+2015-11-03	+	donaciondeorganos.gov	X	Department of Health And Human Services		Rockville	MD
+2015-11-03	+	freshempire.gov	X	Department of Health And Human Services		Washington	DC
+2015-11-03	+	idealab.gov	X	Department of Health And Human Services		Washington	DC
+2015-11-03	+	knowthefactsfirst.gov	X	Department of Health And Human Services		Washington	DC
+2015-11-03	+	youth.gov	X	Department of Health And Human Services		Washington	DC
+2015-11-03	+	huduser.gov	X	Department of Housing And Urban Development		Washington	DC
+2015-11-03	+	fpi.gov	X	Department of Justice		Washington	DC
+2015-11-03	+	vote.gov	X	Department of Justice		Washington	DC
+2015-11-03	+	everykid.gov	X	Department of the Interior		Washington DC	DC
+2015-11-03	+	nativeonestop.gov	X	Department of the Interior		Reston	VA
+2015-11-03	+	federalspending.gov	X	Department of the Treasury		Washington	DC
+2015-11-03	+	fedspending.gov	X	Department of the Treasury		Washington	DC
+2015-11-03	+	vets.gov	X	Department of Veterans Affairs		Washington	DC
+2015-11-03	+	ncsc.gov	X	Director of National Intelligence		Bethesda	MD
+2015-11-03	+	qart.gov	X	Director of National Intelligence		Washington	DC
+2015-11-03	+	aidrefugees.gov	X	Executive Office of the President		Washington	DC
+2015-11-03	+	uscurrency.gov	X	Federal Reserve System		Washington	DC
+2015-11-03	+	robodeidentidad.gov	X	Federal Trade Commission		Washington	DC
+2015-11-03	+	18f.gov	X	General Services Administration		Washington	DC
+2015-11-03	+	cfoc.gov	X	General Services Administration		Washington	DC
+2015-11-03	+	cloud.gov	X	General Services Administration		Washington	DC
+2015-11-03	+	everykidinapark.gov	X	General Services Administration		Washington DC	DC
+2015-11-03	+	pif.gov	X	General Services Administration		Washington	DC
+2015-11-03	+	presidentialinnovationfellows.gov	X	General Services Administration		Washington	DC
+2015-11-03	+	sbst.gov	X	General Services Administration		Washington	DC
+2015-11-03	+	intelligencecareers.gov	X	National Security Agency		Ft. Meade	MD
+2015-11-03	+	changeofaddress.gov	X	U. S. Postal Service		Washington	DC
+2015-11-03	+	letgirlslearn.gov	X	U.S. Agency for International Development		Washington	DC
+2015-11-03	+	aha-nsn.gov	T	Indian Affairs		Hogansburg	NY
+2015-11-03	+	hpultribe-nsn.gov	T	Indian Affairs		Upper Lake	CA
+2015-11-03	+	nfriha-nsn.gov	T	Indian Affairs		North Fork	CA
+2015-11-03	+	abletn.gov	S			Nashville	TN
+2015-11-03	+	alabamadementia.gov	S			Montgomery	AL
+2015-11-03	+	alappeals.gov	S			Montgomery	AL
+2015-11-03	+	alexandrianj.gov	S			Milford	NJ
+2015-11-03	+	arkansased.gov	S			Little Rock	AR
+2015-11-03	+	azcaaa.gov	S			Phoenix	AZ
+2015-11-03	+	csimt.gov	S			Helena	MT
+2015-11-03	+	debtreportingiowa.gov	S			Des Moines	IA
+2015-11-03	+	doseofrealitywi.gov	S			Madison	WI
+2015-11-03	+	drivenc.gov	S			Raleigh	NC
+2015-11-03	+	dunellen-nj.gov	S			Dunellen	NJ
+2015-11-03	+	eriecountypa.gov	S			Erie	PA
+2015-11-03	+	firstnetme.gov	S			Augusta	ME
+2015-11-03	+	flhealthcomplaint.gov	S			Tallahassee	FL
+2015-11-03	+	futurereadyiowa.gov	S			Des Moines	IA
+2015-11-03	+	getreadyhawaii.gov	S			Honolulu	HI
+2015-11-03	+	gis10servicemt.gov	S			Helena	MT
+2015-11-03	+	gisservicemt.gov	S			Helena	MT
+2015-11-03	+	gistestservicemt.gov	S			Helena	MT
+2015-11-03	+	graysoncountyva.gov	S			Independence	VA
+2015-11-03	+	greatiowatreasurehunt.gov	S			Des Moines	IA
+2015-11-03	+	harmartownship-pa.gov	S			Freeport	PA
+2015-11-03	+	harrisontwp-pa.gov	S			Natrona Heights	PA
+2015-11-03	+	ilattorneygeneral.gov	S			Chicago	IL
+2015-11-03	+	illinoiscomptroller.gov	S			Springfield	IL
+2015-11-03	+	incourts.gov	S			Indianapolis	IN
+2015-11-03	+	investiniowa.gov	S			Des Moines	IA
+2015-11-03	+	iowalift.gov	S			Des Moines	IA
+2015-11-03	+	iowalmi.gov	S			Des Moines	IA
+2015-11-03	+	iowaworkforce.gov	S			Des Moines	IA
+2015-11-03	+	judnj.gov	S			Trenton	NJ
+2015-11-03	+	kansasmoney.gov	S			Topeka	KS
+2015-11-03	+	lagunahillsca.gov	S			Laguna Hills	CA
+2015-11-03	+	miamiaz.gov	S			Miami	AZ
+2015-11-03	+	michiganidc.gov	S			Lansing	MI
+2015-11-03	+	nazarethboroughpa.gov	S			Nazareth	PA
+2015-11-03	+	newengland511.gov	S			Montpelier	VT
+2015-11-03	+	njcourts.gov	S			Trenton	NJ
+2015-11-03	+	njjud.gov	S			Trenton	NJ
+2015-11-03	+	ohiowomenvets.gov	S			Columbus	OH
+2015-11-03	+	okbenefits.gov	S			Oklahoma City	OK
+2015-11-03	+	oklahomabenefits.gov	S			Oklahoma City	OK
+2015-11-03	+	oregonmotorvoter.gov	S			Salem	OR
+2015-11-03	+	pa529.gov	S			Harrisburg	PA
+2015-11-03	+	pa529able.gov	S			Harrisburg	PA
+2015-11-03	+	paable.gov	S			Harrisburg	PA
+2015-11-03	+	payiowa.gov	S			Des Moines	IA
+2015-11-03	+	reportittn.gov	S			Nashville	TN
+2015-11-03	+	retirereadytn.gov	S			Nashville	TN
+2015-11-03	+	ripsga.gov	S			North Scituate	RI
+2015-11-03	+	risp.gov	S			North Scituate	RI
+2015-11-03	+	sandpointidaho.gov	S			Sandpoint	ID
+2015-11-03	+	saomt.gov	S			Helena	MT
+2015-11-03	+	scnewhire.gov	S			Columbia	SC
+2015-11-03	+	teamtn.gov	S			Nashville	TN
+2015-11-03	+	tennesseecollegeadviser.gov	S			Smyrna	TN
+2015-11-03	+	tennesseecollegeadvisor.gov	S			Smyrna	TN
+2015-11-03	+	tncollegeadviser.gov	S			Smyrna	TN
+2015-11-03	+	tncollegeadvisor.gov	S			Smyrna	TN
+2015-11-03	+	tnready.gov	S			Nashville	TN
+2015-11-03	+	townofkeeneny.gov	S			Keene	NY
+2015-11-03	+	villageofdunlap-il.gov	S			Dunlap	IL
+2015-11-03	+	wisconsinfreightplan.gov	S			Madison	WI
+2015-11-03	+	penndot.gov	S	Pennsylvania Department of Transportation.		Harrisburg	PA
+2015-11-03	-	ceresco-ne.gov
+2015-11-03	-	cityoflincoln-il.gov
+2015-11-03	-	kingfield-me.gov
+2015-11-03	-	louisville-ky.gov
+2015-11-03	-	townofryeny.gov
+2015-11-03	-	foardcountytx.gov
+2015-11-03	-	dcpsa.gov
+2015-11-03	-	fswg.gov
+2015-11-03	-	e3.gov
+2015-11-03	-	noaawatch.gov
+2015-11-03	-	iscience.gov
+2015-11-03	-	paperworkreduction.gov
+2015-11-03	-	fero.gov
+2015-11-03	-	c3.gov
+2015-11-03	-	conservation.gov
+2015-11-03	-	frcc.gov
+2015-11-03	-	niftt.gov
+2015-11-03	-	dottrcc.gov
+2015-11-03	-	fdr.gov
+2015-11-03	-	fmip.gov
+2015-11-03	-	transportationresearch.gov
+2015-11-03	-	lasegundacosa.gov
+2015-11-03	-	thesecondthing.gov
+2015-11-03	-	vet-biz.gov
+2015-11-03	-	vetsuccess.gov
+2015-11-03	-	bto.gov
+2015-11-03	-	counterwmd.gov
+2015-11-03	-	aqi.gov
+2015-11-03	-	epa-echo.gov
+2015-11-03	-	epa-otis.gov
+2015-11-03	-	apps.gov
+2015-11-03	-	efaca.gov
+2015-11-03	-	eforms.gov
+2015-11-03	-	espanol.gov
+2015-11-03	-	fedforms.gov
+2015-11-03	-	fedrealestate.gov
+2015-11-03	-	nonprofit.gov
+2015-11-03	-	seniors.gov
+2015-11-03	-	disastercontractingassistance.gov
+2015-11-03	-	smallbusiness.gov
+2015-11-03	-	socialsecurityadvisoryboard.gov
+2015-11-03	-	access-board-members.gov
+2015-11-03	-	jmc.gov
+2015-11-03	-	oti.gov
+2015-11-03	-	volunteersforprosperity.gov
+2015-11-03	-	tda.gov
+2015-11-03	-	bigvalleyrancheria-nsn.gov
+2015-11-03	-	cheyenneriversiouxtribe-nsn.gov
+2015-11-03	-	cst-nsn.gov
+2015-11-03	-	ftbelknap-nsn.gov
+2015-11-03	-	gilariverindiancommunity-nsn.gov
+2015-11-03	-	nwbshoshone-nsn.gov
+2015-11-03	-	oneidaindiannation-nsn.gov
+2015-11-03	-	oneidanation-nsn.gov
+2015-11-03	-	sauk-suiattle-nsn.gov
+2015-11-03	-	shinnecock-nsn.gov
+2015-11-03	-	tolc-nsn.gov
+2015-11-03	-	upperskagit-nsn.gov
+2015-11-03	-	alachuacountyfl.gov
+2015-11-03	-	arizonatreasures.gov
+2015-11-03	-	azcentennial.gov
+2015-11-03	-	azecalc.gov
+2015-11-03	-	azhcg.gov
+2015-11-03	-	azsoschild.gov
+2015-11-03	-	blaine-mn.gov
+2015-11-03	-	carthage-mo.gov
+2015-11-03	-	decaturbridge-al.gov
+2015-11-03	-	earlylearningohio.gov
+2015-11-03	-	fbciohio.gov
+2015-11-03	-	hcgaz.gov
+2015-11-03	-	healthfinderla.gov
+2015-11-03	-	investinohio.gov
+2015-11-03	-	investsmartiowa.gov
+2015-11-03	-	invitationtobid-ohio.gov
+2015-11-03	-	invitationtobidohio.gov
+2015-11-03	-	lawrenceburg-in.gov
+2015-11-03	-	legalnotice-ohio.gov
+2015-11-03	-	mainerecovery.gov
+2015-11-03	-	mchenry-il.gov
+2015-11-03	-	ncsta.gov
+2015-11-03	-	nysdhcr.gov
+2015-11-03	-	ohioambassador.gov
+2015-11-03	-	ohiobonds.gov
+2015-11-03	-	ohiolivestockcarestandards.gov
+2015-11-03	-	ohiolivestockcarestandardsboard.gov
+2015-11-03	-	ohiotalentready.gov
+2015-11-03	-	ohiotaxamnesty.gov
+2015-11-03	-	ohiotrails.gov
+2015-11-03	-	performanceohio.gov
+2015-11-03	-	publicnotice-ohio.gov
+2015-11-03	-	randolphmaine.gov
+2015-11-03	-	talentreadyohio.gov
+2015-11-03	-	thinkgreenvt.gov
+2015-11-03	-	tninvestco.gov
+2015-11-03	-	wadnr.gov
+2015-11-03	-	wisconsinrail.gov
+2015-11-03	-	wvbti.gov
+2015-11-03	=	transparency.gov	X	Department of the Treasury		Washington	DC
+2015-11-03	=	restorethegulf.gov	X	Gulf Coast Ecosystem Restoration Council (GCERC)		Silver Spring	MD
+2015-11-03	=	azcorrections.gov	S			Phoenix	AZ
+2015-11-03	=	mcac-md.gov	S			Calverton	MD
+2015-11-03	=	okcommerce.gov	S			Oklahoma city	OK
+2015-11-03	=	okgeosurvey1.gov	S			Norman	OK
