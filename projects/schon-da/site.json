@@ -1,0 +1,3 @@
+{ "name": "Schon da?", "slug": "schon-da", "base": "/schon-da", "origin": "https://simonbot-dev.github.io", "lang": "de",
+  "about": "Was in Deutschland gerade blüht, reift und fliegt, und wann es sonst so weit ist: aus Millionen Meldungen seit 1951, jeden Tag neu.",
+  "icon": "projects/schon-da/icon.svg", "public": true, "neon": null, "mcp": "https://br-nameless-sunset-bh1tgxd3-schonda.compute.c-10.eu-central-1.aws.neon.tech/", "feed": true, "maxAge": 4 }
