@@ -1,0 +1,17 @@
+# Tests everything when the shared kit changes. Sites use the new kit on their next run.
+name: kit
+on:
+  push: { branches: [main], paths: ['kit/**', 'package*.json', '.github/workflows/kit.yml', '.github/workflows/site.yml'] }
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}", TEST_DATABASE_URL: 'postgres://t:t@localhost/a', TEST_BOOT_URL: 'postgres://t:t@localhost/b' }
+    steps:
+      - run: git init -q . && git fetch -q --depth 1 "https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}" "$GITHUB_SHA" && git checkout -q FETCH_HEAD && npm ci --no-audit --no-fund
+      - run: |
+          sudo systemctl start postgresql
+          sudo -u postgres psql -qc "create role t superuser login password 't'" -c "create database a owner t" -c "create database b owner t"
+          node --version && npm test

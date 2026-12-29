@@ -1,0 +1,49 @@
+# The one recipe all sites share: fetch the night's data, build, keep the data in git, replace the site's own folder, check its health.
+# Called by <slug>.yml. If a source or Neon is down, or the build is not fit to be seen, the site stays as it was.
+# No third-party actions and no secrets, so nothing here expires.
+name: Site (called by the others)
+on:
+  workflow_call:
+    inputs:
+      slug: { type: string, required: true }
+      all: { type: string, default: '' }
+jobs:
+  site:
+    # Copies of this repository run nothing on a schedule.
+    if: github.event_name != 'schedule' || github.repository == 'simonbot-dev/simonbot-dev.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      SLUG: ${{ inputs.slug }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check out
+        run: |
+          git init -q -b main . && git remote add origin "https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}"
+          git fetch -q --depth 1 origin main && git reset -q --hard FETCH_HEAD
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          npm ci --no-audit --no-fund --silent
+      - name: Test
+        run: if ls projects/$SLUG/test/*.test.mjs >/dev/null 2>&1; then node --import ./kit/sql-loader.mjs --test projects/$SLUG/test/*.test.mjs; fi
+      - name: Bring the collector on Neon up to date
+        if: github.ref == 'refs/heads/main'
+        run: if [ -f projects/$SLUG/app.mjs ]; then node kit/bundle.mjs $SLUG app && node kit/neon.mjs $SLUG ship; fi
+        continue-on-error: true # the old collector keeps running, today's site does not depend on this
+      - name: Fetch the data
+        run: |
+          if [ -f projects/$SLUG/fetch.mjs ]; then node --import ./kit/sql-loader.mjs projects/$SLUG/fetch.mjs || echo "::warning::A source did not answer, see above"; fi
+          node kit/neon.mjs $SLUG export
+      - name: Build
+        run: node projects/$SLUG/build.mjs
+      - name: Keep the data in git
+        run: |
+          mkdir -p projects/$SLUG/data && git add projects/$SLUG/data && git diff --cached --quiet && echo "nothing new" && exit 0
+          git commit -qm "Data: $SLUG $(date -u +%F)"
+          for i in 1 2 3 4 5 6; do git push -q origin HEAD:main && exit 0; sleep $((RANDOM % 8 + i)); git pull -q --rebase --depth 50 origin main; done; exit 1
+      - name: Publish
+        run: node kit/publish.mjs $SLUG
+        env:
+          ALL: ${{ inputs.all }}
+      - name: Health (red only when something has been stuck for days)
+        if: always()
+        run: node kit/health.mjs $SLUG

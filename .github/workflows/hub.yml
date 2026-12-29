@@ -1,0 +1,15 @@
+name: hub
+on:
+  push: { branches: [main], paths: ['hub/**', 'projects/*/site.json', '.github/workflows/hub.yml'] }
+  workflow_dispatch:
+permissions: { contents: write, pages: write }
+concurrency: hub
+jobs:
+  hub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - run: git init -q . && git fetch -q --depth 1 "https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}" main && git checkout -q FETCH_HEAD
+      - run: node hub/build.mjs
+      - run: node kit/publish.mjs hub

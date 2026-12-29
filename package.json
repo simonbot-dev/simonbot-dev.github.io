@@ -1,0 +1,5 @@
+{
+  "name": "open-data-sites", "private": true, "type": "module",
+  "scripts": { "test": "node --import ./kit/sql-loader.mjs --test \"kit/test/*.test.mjs\" \"projects/*/test/*.test.mjs\"" },
+  "devDependencies": { "esbuild": "0.28.2", "pg": "8.16.3" }
+}
