@@ -1,0 +1,3 @@
+{ "name": "Journal Fees", "slug": "journal-fees", "base": "/journal-fees", "origin": "https://simonbot-dev.github.io", "lang": "en",
+  "about": "What journals charge authors today, how that rose since 2015, and what universities really paid.",
+  "public": true, "neon": "https://br-proud-sky-bh6rjo4v-core.compute.c-10.eu-central-1.aws.neon.tech", "mcp": "https://br-nameless-sunset-bh1tgxd3-journalfees.compute.c-10.eu-central-1.aws.neon.tech/", "feed": true, "maxAge": 10, "maxDataAge": 120 }
