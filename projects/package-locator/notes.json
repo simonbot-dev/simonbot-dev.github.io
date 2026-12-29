@@ -1,0 +1,10 @@
+{
+ "python3-distutils": ["Python 3.12 removed distutils from the standard library. The setuptools package still carries a copy of it.", "https://docs.python.org/3/whatsnew/3.12.html", "What's New In Python 3.12"],
+ "isc-dhcp-server": ["Its makers, ISC, ended maintenance of ISC DHCP at the end of 2022 and point to their newer server, Kea.", "https://www.isc.org/dhcp/", "ISC"],
+ "isc-dhcp-client": ["Its makers, ISC, ended maintenance of ISC DHCP, the client included, at the end of 2022.", "https://www.isc.org/dhcp/", "ISC"],
+ "libssl1.1": ["OpenSSL 1.1.1, which this library belongs to, has had no public security fixes since 11 September 2023.", "https://openssl-library.org/post/2023-03-28-1.1.1-eol/", "OpenSSL"],
+ "docker": ["This name never meant Docker Engine, the container software. Ubuntu and Debian carry that as `docker.io`, and Docker's own repository has it as `docker-ce`.", "repo/docker/", "which releases Docker serves"],
+ "firefox": ["Debian's stable releases carry the long-term version of Firefox instead. Its package is `firefox-esr`.", "repo/mozilla/", "Mozilla's own repository"],
+ "libpcre3-dev": ["Despite its number this is the older library: PCRE 8.45 is the last release, and its makers point new projects to PCRE2. A program written for the old one has to be adapted, it does not build with `libpcre2-dev` as it is.", "https://www.pcre.org/", "PCRE", 1],
+ "libpcre3": ["Despite its number this is the older library: PCRE 8.45 is the last release, and its makers point new projects to PCRE2.", "https://www.pcre.org/", "PCRE", 1]
+}
