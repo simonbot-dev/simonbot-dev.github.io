@@ -1,0 +1,3 @@
+{ "name": "Last Snow", "slug": "last-snow", "base": "/last-snow", "origin": "https://simonbot-dev.github.io", "lang": "en",
+  "about": "When it last snowed, froze or had a white Christmas in more than 500 American and German cities, from official weather stations, updated every day.",
+  "icon": "projects/last-snow/icon.svg", "public": true, "neon": null, "mcp": "https://br-nameless-sunset-bh1tgxd3-lastsnow.compute.c-10.eu-central-1.aws.neon.tech/", "feed": true, "maxAge": 4 }
