@@ -12,7 +12,7 @@ function words(r) {
     : r.level === 'stop' ? [`The newest version, ${r.newest}, ${r.state === 'part' ? `allows ${P} only up to ${r.upTo}` : r.state === 'odd' ? 'has a range that can\'t be read' : `does not allow ${P}`}. It asks for `, code(r.asks), '.', r.last ? ` Version ${r.last} still allowed it.` : '', r.prerelease ? ` The pre-release ${r.prerelease} does allow it.` : '']
     : r.level === 'raise' ? [`Your range `, code(r.wanted), ` ends at ${r.have}, which does not allow ${P}. Go to ${r.to} or later.`]
     : r.level === 'open' ? [`Asks for `, code(r.asks), `, so ${P} passes without being named.`]
-    : [r.since ? `Allows ${P} since ${r.since[0]}.` : `Allows ${P}.`];
+    : [r.since ? `Allows ${P} since ${r.since[0]}${r.currentSince ? `, and its newest release since ${r.currentSince[0]}` : ''}.` : `Allows ${P}.`];
   if (r.needs && r.level !== 'stop') out.push(` Needs at least ${r.needs}.`); if (r.optional) out.push(' Optional partner.'); if (r.deprecated) out.push(` Deprecated by its authors: "${r.deprecated}"`); return out;
 }
 function show(input) {

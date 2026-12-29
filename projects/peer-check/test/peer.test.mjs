@@ -55,3 +55,7 @@ test('silence in between is said, and does not count as a new arrival', () => {
   const p = extract(doc('x', [['1.0.0', '2024-12-10', '^19'], ['1.1.0', '2025-01-10'], ['1.2.0', '2025-02-10', '^19']])), v = verdict(p, 'react', R(19)); assert.equal(v.mute, true); assert.equal(v.fresh, undefined); assert.deepEqual(v.since, ['1.2.0', '2025-02-10']);
   assert.equal(verdict(extract(doc('y', [['1.0.0', '2022-12-10', '^18'], ['1.1.0', '2025-01-10', '^19']])), 'react', R(19)).fresh, true);
 });
+test('a pinned partner: since the major, and since its newest release', () => {
+  const R19 = { m: 19, last: '19.3.1', day: '2024-12-05', all: ['19.0.0', '19.2.0', '19.3.0', '19.3.1'] }, v = verdict(extract(doc('x', [['8.0.0', '2024-01-10', '^18'], ['9.0.0', '2025-02-19', '>=19 <19.3'], ['9.8.0', '2026-12-10', '^19']])), 'react', R19);
+  assert.deepEqual(v.since, ['9.0.0', '2025-02-19']); assert.deepEqual(v.full, ['9.8.0', '2026-12-10']); assert.equal(v.fresh, undefined);
+});

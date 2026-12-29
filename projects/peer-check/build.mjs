@@ -1,5 +1,6 @@
 // data/ in, finished site out. Usage: node projects/peer-check/build.mjs [out folder]
 import { readFileSync, writeFileSync, existsSync, mkdirSync, copyFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { buildSync } from 'esbuild';
 import { site, h, csv, implausible, searchScript } from '../../kit/site.mjs';
 import { ALL, LABEL, NAMES, facts, ok, days } from './lib/facts.mjs';
@@ -67,3 +68,7 @@ s.write('data.csv', csv([['package', 'newest_version', 'released', 'downloads_a_
 s.feed(`${cfg.name}: packages that arrived`, calm.slice(0, 60).map((a) => ({ id: `${a.p.n}-${a.id}-${a.M.m}`, day: a.at[1], title: `${a.p.n} allows ${LABEL[a.id]} ${a.M.m} since ${a.at[0]}`, path: chosen.has(a.p.n) ? pathOf(a.p.n) : `${a.id}-${a.M.m}/`, text: `${span(days(a.M.day, a.at[1]))} after the release of ${LABEL[a.id]} ${a.M.m}. Range: ${a.p.on[a.id].at(-1).range}` })));
 s.finish({ meta: { file: metaFile, counts }, llms: `# ${cfg.name}\n\nSince which version does an npm package allow React ${F.top.react.m}, Next ${F.top.next.m}, ESLint ${F.top.eslint.m} and so on, by its own metadata. ${F.list.length} packages, read from the public npm registry on ${day}.\n"named" = the range was written for that major. "open range" = no upper end, so it passes without anybody having vouched for it. Neither means tested.\n\n- [All answers as CSV](${s.root}/data.csv)\n- [Complete history of ranges as JSON](${s.root}/check.json)\n- [How it is read](${s.root}/about/)\n${cfg.mcp ? `- MCP server for assistants, read-only, no sign-in: ${cfg.mcp}\n` : ''}${ready.map(({ id, M }) => `- [${LABEL[id]} ${M.m}](${s.root}/${id}-${M.m}/)`).join('\n')}\n` });
 writeFileSync(pagesFile, [...chosen].sort().join('\n') + '\n');
+// What counts as "changed" for the sitemap and for search engines: what a page says about its package, not the date of our look, download figures or how many others there are.
+{ const root = `${out.replace(/\/$/, '')}/`, f = `${root}pages.json`, marks = JSON.parse(readFileSync(f, 'utf8'));
+  for (const k of Object.keys(marks)) { const t = readFileSync(`${root}${k}index.html`, 'utf8'); marks[k][0] = createHash('sha256').update(t.slice(t.indexOf('<body'), t.lastIndexOf('<footer')).replace(/<h2>How it compares<\/h2><p>[\s\S]*?<\/p>/, '').replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/about [\d,]+ downloads a week/g, '')).digest('hex').slice(0, 12); }
+  writeFileSync(f, JSON.stringify(marks)); }

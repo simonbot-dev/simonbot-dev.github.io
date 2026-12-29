@@ -32,10 +32,10 @@ export function one(data, name, range, id, m) {
   let have = null; if (range) { try { new Range(range); have = pick(pkg, range); } catch { /* not a version range */ } }
   const at = have && have !== pkg.v ? asksAt(pkg, id, have) : null, now = at ? (at[2] === null ? 'silent' : allows(at[2], maj).s) : have ? v.state : null;
   const out = { package: name, partner: id, major: m, newest: pkg.v, asks: v.range, state: v.state, optional: v.how === 'o' };
-  if (pkg.gone) out.deprecated = pkg.gone; if (v.since) out.since = v.always ? null : v.since; if (v.last) out.last = v.last[0]; if (v.ahead) out.prerelease = v.ahead[1]; if (v.to) out.upTo = v.to; if (v.from) out.needs = v.from; if (v.older) out.olderLines = v.older.map((x) => x[0]);
+  if (pkg.gone) out.deprecated = pkg.gone; if (v.since) out.since = v.always ? null : v.since; if (v.full) out.currentSince = v.full; if (v.last) out.last = v.last[0]; if (v.ahead) out.prerelease = v.ahead[1]; if (v.to) out.upTo = v.to; if (v.from) out.needs = v.from; if (v.older) out.olderLines = v.older.map((x) => x[0]);
   if (range) out.wanted = range; if (have) { out.have = have; out.haveState = now; }
   out.level = !ok(v.state) ? 'stop' : now && !ok(now) && now !== 'silent' ? 'raise' : (now || v.state) === 'open' ? 'open' : 'fine';
-  if (out.level === 'raise') { const line = (v.older || []).find(([a]) => { try { return new Range(range).test(a) || major(a) === major(have); } catch { return false; } }); out.to = line ? line[0] : v.instead || (v.low || v.since)[0]; }
+  if (out.level === 'raise') { const line = (v.older || []).find(([a]) => { try { return new Range(range).test(a) || major(a) === major(have); } catch { return false; } }); out.to = line ? line[0] : v.full?.[0] || v.instead || (v.low || v.since)[0]; }
   return out;
 }
 /** target: {react: 19, next: 16}. Returns {results, unknown, quiet}. */
