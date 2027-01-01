@@ -45,6 +45,7 @@
 @atlaskit/ds-lib
 @atlaskit/interaction-context
 @atlaskit/portal
+@atlaskit/react-ufo
 @atlaskit/tokens
 @auth0/auth0-react
 @auth0/nextjs-auth0
@@ -115,6 +116,7 @@
 @effect/vitest
 @element-plus/icons-vue
 @embedpdf/engines
+@embedpdf/plugin-interaction-manager
 @embedpdf/plugin-scroll
 @embedpdf/plugin-zoom
 @emoji-mart/react
@@ -436,6 +438,7 @@
 @statsig/react-bindings
 @stitches/react
 @storybook/addon-designs
+@storybook/addon-knobs
 @storybook/addon-links
 @storybook/addon-storyshots
 @storybook/addon-styling
@@ -493,9 +496,6 @@
 @tailwindcss/vite
 @tailwindcss/webpack
 @takumi-rs/helpers
-@tanstack/ai-persistence
-@tanstack/ai-sandbox
-@tanstack/ai-skills
 @tanstack/charts
 @tanstack/db
 @tanstack/db-ivm
