@@ -1,0 +1,10 @@
+# Free on New Year's Day
+
+When the works of well-known authors, composers and artists enter the public domain, for 17 countries and, in the USA, work by work. Calculated from Wikidata (CC0) and national law. English and German.
+
+- [All people with dates per country](https://simonbot-dev.github.io/public-domain/authors.csv)
+- MCP server, read-only: https://br-nameless-sunset-bh1tgxd3-publicdomain.compute.c-10.eu-central-1.aws.neon.tech/
+- [Rules by country](https://simonbot-dev.github.io/public-domain/country/)
+- [Next New Year's Day](https://simonbot-dev.github.io/public-domain/year/2027/)
+- [Table by year of death](https://simonbot-dev.github.io/public-domain/any-author/)
+- [Method and limits](https://simonbot-dev.github.io/public-domain/about/)

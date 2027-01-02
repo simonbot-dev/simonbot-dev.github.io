@@ -1,0 +1,36 @@
+// Runs in the browser: the search on the start pages and the converter for lists. Nothing is sent anywhere.
+import { finder, lines } from './match.js?db193a84';
+import { LAND, REGION } from './laender.js?db193a84';
+import { WAY, easy } from './model.js?db193a84';
+const e = document.documentElement.lang === 'en' ? 1 : 0, T = (a, b) => (e ? b : a), base = new URL('../', import.meta.url).pathname, h = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+let ready; const load = () => (ready ||= fetch(`${base}orte.json`).then((r) => r.json()).then((d) => { const list = d.places.map(([n, today, region, district, lat, lon, pop, slug, wiki, near]) => ({ names: n.split('|'), today, cc: region.split('.')[0], region, district, lat, lon, pop, slug, wiki: wiki === 1 ? today : wiki, near: near ? `${near[1]} km ${WAY[near[2]][e]} ${T('von', 'of')} ${d.towns[near[0]]}` : '' })); return { list, find: finder(list) }; }));
+const reg = (p) => { const [c, a] = p.region.split('.'); return [REGION[c]?.[a]?.[e], LAND[c][e]].filter((x, i, l) => x && l.indexOf(x) === i).join(', '); };
+const osm = (p) => `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=12/${p.lat}/${p.lon}`;
+
+const box = document.querySelector('[data-find] input');
+if (box) {
+  const out = document.querySelector('#r'); let t, last = 0;
+  const show = async () => {
+    const q = box.value.trim(), me = ++last; if (q.length < 2) { out.innerHTML = ''; return; } const { list, find } = await load(); if (me !== last) return;
+    let { hits, total, how, name } = find(q, 8);
+    if (!hits.length || (how === 'similar' && q.length < 9)) { const k = easy(q), more = k.length > 1 ? list.filter((p) => p.names.some((n) => easy(n).startsWith(k))).sort((a, b) => b.pop - a.pop) : []; if (more.length) { hits = more.slice(0, 8); total = more.length; how = 'start'; } }
+    out.innerHTML = hits.length ? (how === 'similar' ? `<li><p>${T('Genau so geschrieben gibt es keinen Eintrag. Ähnlich:', 'No entry with exactly this spelling. Similar:')}</p></li>` : '') + hits.map((p) => { const k = easy(name), n = p.names.find((x) => easy(x) === k) || p.names.find((x) => easy(x).startsWith(k)) || p.names[0], page = p.slug ? `${base}${p.slug}/` : '';
+      return `<li><b>${page ? `<a href="${page}">${h(n)}</a>` : h(n)}</b> ${T('heißt heute', 'is now')} <span class="now">${h(p.today)}</span><p>${h(reg(p))}${p.near ? `, ${h(p.near)}` : ''}. <a href="${osm(p)}" rel="noopener">${T('Karte', 'Map')}</a>${p.wiki ? `, <a href="https://de.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replace(/ /g, '_'))}" rel="noopener">Wikipedia</a>` : ''}</p></li>`; }).join('') + (total > hits.length ? `<li><p>${T(`${total - hits.length} weitere Treffer. Schreib den Kreis dazu, etwa „${h(name)}, Kreis Oppeln“.`, `${total - hits.length} more matches. Add the county, for example “${h(name)}, Kreis Oppeln”.`)}</p></li>` : '')
+      : `<li><p>${T('Nicht in der Sammlung. Vielleicht heißt der Ort heute noch genauso. Sonst versuch es ohne Zusatz oder mit einer anderen Schreibweise.', 'Not in the collection. The place may still have this name today. Otherwise try it without additions or with another spelling.')}</p></li>`;
+  };
+  box.addEventListener('focus', load, { once: true }); box.addEventListener('input', () => { clearTimeout(t); t = setTimeout(show, 120); });
+  const q = new URLSearchParams(location.search).get('q'); if (q) { box.value = q; show(); }
+}
+
+const tool = document.querySelector('[data-tool]');
+if (tool) {
+  const [text, go, file, save, sum, out] = ['in', 'go', 'file', 'save', 'sum', 'out'].map((i) => document.getElementById(i)); let rows = [];
+  const name = (p) => `${p.today}, ${reg(p)}`, draw = () => { const sure = rows.filter((r) => r.sure).length, none = rows.filter((r) => !r.hits.length).length;
+    sum.textContent = T(`${rows.length} Orte: ${sure} eindeutig, ${rows.length - sure - none} bitte prüfen, ${none} nicht gefunden`, `${rows.length} places: ${sure} clear, ${rows.length - sure - none} to check, ${none} not found`); save.hidden = !rows.length;
+    out.innerHTML = rows.length ? `<table><thead><tr><th>${T('Aus deiner Liste', 'From your list')}</th><th>${T('Heute', 'Now')}</th><th>${T('Lage', 'Location')}</th><th>${T('Koordinaten', 'Coordinates')}</th></tr></thead><tbody>${rows.slice(0, 2000).map((r, i) => { const p = r.hits[r.pick]; return `<tr><td class="old">${h(r.text)}${r.n > 1 ? ` <span class="m">${r.n}×</span>` : ''}</td>${p ? `<td class="now"><span class="${r.sure ? 'yes' : 'maybe'}"></span>${h(p.today)}</td><td>${r.hits.length > 1 && !r.sure ? `<select data-i="${i}" aria-label="${T('Welcher Ort?', 'Which place?')}">${r.hits.map((x, k) => `<option value="${k}"${k === r.pick ? ' selected' : ''}>${h(name(x))}${x.near ? `, ${h(x.near)}` : ''}</option>`).join('')}</select>${r.total > r.hits.length ? `<br><span class="m">${T(`${r.total} Orte hießen so`, `${r.total} places had this name`)}</span>` : ''}` : `${h(reg(p))}${p.near ? `<br><span class="m">${h(p.near)}</span>` : ''}`}</td><td><a href="${osm(p)}" rel="noopener">${p.lat.toFixed(3)}, ${p.lon.toFixed(3)}</a></td>` : `<td class="no" colspan="3">${T('nicht gefunden', 'not found')}</td>`}</tr>`; }).join('')}</tbody></table>${rows.length > 2000 ? `<p class="m">${T('Gezeigt werden die ersten 2.000. Die gespeicherte Tabelle enthält alle.', 'The first 2,000 are shown. The saved table has all of them.')}</p>` : ''}` : ''; };
+  const run = async () => { const l = lines(text.value).slice(0, 20000); if (!l.length) { text.focus(); return; } sum.textContent = T('Einen Moment', 'One moment'); const { find } = await load(); rows = []; for (let i = 0; i < l.length; i++) { const r = find(l[i].text, 12); rows.push({ ...l[i], ...r, pick: 0 }); if (i % 200 === 199) { sum.textContent = `${i + 1} / ${l.length}`; await new Promise((r2) => setTimeout(r2)); } } draw(); };
+  go.addEventListener('click', run); text.addEventListener('focus', load, { once: true });
+  file.addEventListener('change', async () => { const f = file.files[0]; if (!f) return; const b = await f.arrayBuffer(); let s; try { s = new TextDecoder('utf-8', { fatal: true }).decode(b); } catch { s = new TextDecoder('windows-1252').decode(b); } const l = lines(s); text.value = l.map((x) => x.text).join('\n'); run(); });
+  out.addEventListener('change', (x) => { const i = x.target.dataset.i; if (i) { rows[i].pick = Number(x.target.value); draw(); } });
+  save.addEventListener('click', () => { const c = (v) => { const s = String(v ?? ''); return /[";\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; }, t = [[T('Alter Ort', 'Old place'), T('Heute', 'Now'), T('Region und Land', 'Region and country'), T('Lage', 'Location'), T('Breite', 'Latitude'), T('Länge', 'Longitude'), T('Sicherheit', 'Certainty')], ...rows.map((r) => { const p = r.hits[r.pick]; return p ? [r.text, p.today, reg(p), p.near, p.lat, p.lon, r.sure ? T('eindeutig', 'clear') : T(`prüfen (${r.total})`, `check (${r.total})`)] : [r.text, '', '', '', '', '', T('nicht gefunden', 'not found')]; })].map((r) => r.map(c).join(';')).join('\r\n'), a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff', t], { type: 'text/csv' })); a.download = T('ortsnamen-heute.csv', 'place-names-today.csv'); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); });
+}

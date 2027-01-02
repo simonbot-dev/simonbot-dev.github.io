@@ -1,0 +1,14 @@
+# Journal Fees
+
+> What 8,946 journals charge authors (list prices from DOAJ, 2026-11-28, with history since 2015) and, separately, what universities paid per article (OpenAPC, median by journal and year). List prices and payments are different measures: never mix or subtract them.
+
+- [Journals without a fee by subject](https://simonbot-dev.github.io/journal-fees/subjects/)
+- [Steepest rises since 2018](https://simonbot-dev.github.io/journal-fees/rises/)
+- [Most expensive](https://simonbot-dev.github.io/journal-fees/most-expensive/)
+- [Latest changes](https://simonbot-dev.github.io/journal-fees/changes/)
+- [Sources and limits](https://simonbot-dev.github.io/journal-fees/about/)
+- [List prices today, CSV, CC0](https://simonbot-dev.github.io/journal-fees/data/list-prices.csv)
+- [List price history, CSV, CC0](https://simonbot-dev.github.io/journal-fees/data/list-price-history.csv)
+- [Payments by journal and year, CSV, ODbL 1.0, credit OpenAPC](https://simonbot-dev.github.io/journal-fees/data/paid-by-journal-and-year.csv)
+- One page per journal: https://simonbot-dev.github.io/journal-fees/journal/<name>/, e.g. https://simonbot-dev.github.io/journal-fees/journal/scientific-reports/
+- MCP server (read-only, no key): https://br-nameless-sunset-bh1tgxd3-journalfees.compute.c-10.eu-central-1.aws.neon.tech/

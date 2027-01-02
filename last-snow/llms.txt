@@ -1,0 +1,11 @@
+# Last Snow
+
+> When it last snowed, froze or had a white Christmas in 282 American and 222 German cities, worked out every day from official station readings (NOAA GHCN-Daily, National Weather Service, Deutscher Wetterdienst).
+
+US dates are days with at least 0.1 inch of new snow. German dates are mornings with at least 1 cm of snow on the ground. White Christmas: US at least 1 inch on the ground on December 25, Germany at least 1 cm on the mornings of December 24, 25 and 26.
+
+- [All cities as JSON](https://simonbot-dev.github.io/last-snow/cities.json): one object per city with last_snow, amount, last_flakes, last_white_christmas, last_freeze, usual_first_snow, record_since, readings_through
+- [US table (CSV)](https://simonbot-dev.github.io/last-snow/last-snow-us.csv)
+- [German table (CSV)](https://simonbot-dev.github.io/last-snow/last-snow-de.csv)
+- [How we count](https://simonbot-dev.github.io/last-snow/about/)
+- City pages: https://simonbot-dev.github.io/last-snow/houston-tx/ , https://simonbot-dev.github.io/last-snow/de/koeln/

@@ -1,0 +1,22 @@
+# Peer Check
+
+Since which version does an npm package allow React 19, Next 16, ESLint 10 and so on, by its own metadata. 5551 packages, read from the public npm registry on 2027-01-02.
+"named" = the range was written for that major. "open range" = no upper end, so it passes without anybody having vouched for it. Neither means tested.
+
+- [All answers as CSV](https://simonbot-dev.github.io/peer-check/data.csv)
+- [Complete history of ranges as JSON](https://simonbot-dev.github.io/peer-check/check.json)
+- [How it is read](https://simonbot-dev.github.io/peer-check/about/)
+- MCP server for assistants, read-only, no sign-in: https://br-nameless-sunset-bh1tgxd3-peercheck.compute.c-10.eu-central-1.aws.neon.tech/
+- [React 19](https://simonbot-dev.github.io/peer-check/react-19/)
+- [TypeScript 7](https://simonbot-dev.github.io/peer-check/typescript-7/)
+- [ESLint 10](https://simonbot-dev.github.io/peer-check/eslint-10/)
+- [Vue 3](https://simonbot-dev.github.io/peer-check/vue-3/)
+- [Babel 8](https://simonbot-dev.github.io/peer-check/babel-8/)
+- [Vite 8](https://simonbot-dev.github.io/peer-check/vite-8/)
+- [webpack 5](https://simonbot-dev.github.io/peer-check/webpack-5/)
+- [Angular 22](https://simonbot-dev.github.io/peer-check/angular-22/)
+- [Svelte 5](https://simonbot-dev.github.io/peer-check/svelte-5/)
+- [Next 16](https://simonbot-dev.github.io/peer-check/next-16/)
+- [Rollup 5](https://simonbot-dev.github.io/peer-check/rollup-5/)
+- [Vitest 5](https://simonbot-dev.github.io/peer-check/vitest-5/)
+- [Tailwind CSS 4](https://simonbot-dev.github.io/peer-check/tailwindcss-4/)

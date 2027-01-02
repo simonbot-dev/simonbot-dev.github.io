@@ -1,0 +1,796 @@
+package,ubuntu_releases,debian_releases,instead_on_ubuntu_26.04,instead_on_debian_13,removed_from_debian,reason,page
+libxml2,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12 13,,,,,https://simonbot-dev.github.io/package-locator/apt/libxml2/
+python3.13,24.10 25.04 25.10,13,python3,,2026-11-23,ROM; superseded by python3.14,https://simonbot-dev.github.io/package-locator/apt/python3.13/
+isc-dhcp-client,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2026-08-05,ROM; EOL'ed upstream; not supported in trixie; alternatives exist,https://simonbot-dev.github.io/package-locator/apt/isc-dhcp-client/
+firefox-esr,,9 10 11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/firefox-esr/
+libx264-164,22.10 23.04 23.10 24.04 24.10 25.04 25.10,12 13,,,2026-01-16,[auto-cruft] NBS (no longer built by x264),https://simonbot-dev.github.io/package-locator/apt/libx264-164/
+libicu76,25.04 25.10,13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libicu76/
+libgusb2,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,libgusb2a,,2026-01-24,"[auto-cruft] NBS (no longer built by libgusb, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libgusb2/
+libssl3t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libssl3t64/
+openssl-provider-legacy,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/openssl-provider-legacy/
+libpng16-16t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libpng16-16t64/
+libglib2.0-0t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libglib2.0-0t64/
+libcurl4t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libcurl4t64/
+libvpx9,24.04 24.10 25.04 25.10,13,,,2026-01-16,[auto-cruft] NBS (no longer built by libvpx),https://simonbot-dev.github.io/package-locator/apt/libvpx9/
+libavcodec61,24.10 25.04 25.10,13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libavcodec61/
+libpcre3,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12,,,2025-02-04,ROM; Long obsolete,https://simonbot-dev.github.io/package-locator/apt/libpcre3/
+libcups2t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libcups2t64/
+libunistring2,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11 12,,,2023-10-08,"[auto-cruft] NBS (no longer built by libunistring, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libunistring2/
+libasound2t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libasound2t64/
+libatk1.0-0t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libatk1.0-0t64/
+libatk-bridge2.0-0t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libatk-bridge2.0-0t64/
+libgtk-3-0t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libgtk-3-0t64/
+libfuse2,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libfuse2t64,libfuse2t64,2024-04-25,[auto-cruft] NBS (no longer built by fuse - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libfuse2/
+software-properties-common,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/software-properties-common/
+libmagic1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libmagic1t64,libmagic1t64,2024-04-27,[auto-cruft] NBS (no longer built by file - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libmagic1/
+libdb5.3,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libdb5.3t64,libdb5.3t64,2024-04-29,[auto-cruft] NBS (no longer built by db5.3 - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libdb5.3/
+libelf1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libelf1t64,libelf1t64,2024-12-29,[auto-cruft] NBS (no longer built by elfutils),https://simonbot-dev.github.io/package-locator/apt/libelf1/
+libglib2.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libglib2.0-0t64,libglib2.0-0t64,2026-01-16,[auto-cruft] NBS (no longer built by glib2.0 - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libglib2.0-0/
+libgnutls30,16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libgnutls30t64,libgnutls30t64,2024-12-29,[auto-cruft] NBS (no longer built by gnutls28),https://simonbot-dev.github.io/package-locator/apt/libgnutls30/
+gcc-14,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gcc-14/
+g++-14,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/g++-14/
+libcurl4,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11 12,libcurl4t64,libcurl4t64,2024-12-29,[auto-cruft] NBS (no longer built by curl),https://simonbot-dev.github.io/package-locator/apt/libcurl4/
+libreadline8,19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,11 12,libreadline8t64,libreadline8t64,2024-09-15,[auto-cruft] NBS (no longer built by readline - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libreadline8/
+wireless-tools,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,9 10 11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/wireless-tools/
+libicu72,23.04 23.10,12,,,2025-10-09,"[auto-cruft] NBS (no longer built by icu, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libicu72/
+libcups2,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libcups2t64,libcups2t64,2024-12-29,[auto-cruft] NBS (no longer built by cups),https://simonbot-dev.github.io/package-locator/apt/libcups2/
+libx265-199,22.04 22.10 23.04 23.10 24.04,12,,,2024-06-18,[auto-cruft] NBS (no longer built by x265),https://simonbot-dev.github.io/package-locator/apt/libx265-199/
+p7zip-full,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,7zip,,2025-09-08,RoQA; replaced by 7zip,https://simonbot-dev.github.io/package-locator/apt/p7zip-full/
+python3.11,22.04 22.10 23.04 23.10,12,python3,python3,2024-08-25,ROM; superseded by python3.12,https://simonbot-dev.github.io/package-locator/apt/python3.11/
+libaio1t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libaio1t64/
+libssl3,22.04 22.10 23.04 23.10,12,libssl3t64,libssl3t64,2024-12-29,[auto-cruft] NBS (no longer built by openssl),https://simonbot-dev.github.io/package-locator/apt/libssl3/
+python3.13-dev,24.10 25.04 25.10,13,python3-dev,,2026-11-23,ROM; superseded by python3.14,https://simonbot-dev.github.io/package-locator/apt/python3.13-dev/
+libldap-2.5-0,21.10 22.04 22.10,12,,,2026-01-16,[auto-cruft] NBS (no longer built by openldap),https://simonbot-dev.github.io/package-locator/apt/libldap-2.5-0/
+gnome-browser-connector,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gnome-browser-connector/
+p7zip,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,7zip,,2025-09-08,RoQA; replaced by 7zip,https://simonbot-dev.github.io/package-locator/apt/p7zip/
+python3.13-venv,24.10 25.04 25.10,13,python3-venv,,2026-11-23,ROM; superseded by python3.14,https://simonbot-dev.github.io/package-locator/apt/python3.13-venv/
+libgpgme11,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,,libgpgme11t64,2024-04-26,[auto-cruft] NBS (no longer built by gpgme1.0 - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libgpgme11/
+libasound2,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libasound2t64,libasound2t64,2024-11-24,[auto-cruft] NBS (no longer built by alsa-lib),https://simonbot-dev.github.io/package-locator/apt/libasound2/
+software-properties-gtk,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/software-properties-gtk/
+chromium,,9 10 11 12 13 testing unstable,chromium-browser,,,,https://simonbot-dev.github.io/package-locator/apt/chromium/
+libatk1.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libatk1.0-0t64,libatk1.0-0t64,2024-12-29,[auto-cruft] NBS (no longer built by at-spi2-core),https://simonbot-dev.github.io/package-locator/apt/libatk1.0-0/
+libaio1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libaio1t64,libaio1t64,2024-04-23,[auto-cruft] NBS (no longer built by libaio - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libaio1/
+python3-lib2to3,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,10 11 12,,,2026-03-02,RoM; taken over by python3-defaults,https://simonbot-dev.github.io/package-locator/apt/python3-lib2to3/
+libevent-2.1-7,20.04 20.10 21.04 21.10 22.04 23.04 23.10,11 12,libevent-2.1-7t64,libevent-2.1-7t64,2024-06-19,[auto-cruft] NBS (no longer built by libevent),https://simonbot-dev.github.io/package-locator/apt/libevent-2.1-7/
+dnsutils,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,bind9-dnsutils,bind9-dnsutils,,Recall after briney release.,https://simonbot-dev.github.io/package-locator/apt/dnsutils/
+libarchive13,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libarchive13t64,libarchive13t64,2024-04-23,[auto-cruft] NBS (no longer built by libarchive - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libarchive13/
+libatk-bridge2.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libatk-bridge2.0-0t64,libatk-bridge2.0-0t64,2024-12-29,[auto-cruft] NBS (no longer built by at-spi2-core),https://simonbot-dev.github.io/package-locator/apt/libatk-bridge2.0-0/
+libvpx7,22.04 22.10 23.04 23.10,12,,,2023-12-15,[auto-cruft] NBS (no longer built by libvpx - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libvpx7/
+milou,15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2026-07-14,"[auto-cruft] NBS (no longer built by milou, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/milou/
+libgtk2.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libgtk2.0-0t64,libgtk2.0-0t64,2024-04-28,[auto-cruft] NBS (no longer built by gtk+2.0),https://simonbot-dev.github.io/package-locator/apt/libgtk2.0-0/
+policykit-1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,9 10 11 12,pkexec,pkexec,2024-08-04,[auto-cruft] NBS (no longer built by policykit-1),https://simonbot-dev.github.io/package-locator/apt/policykit-1/
+libgtk-3-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libgtk-3-0t64,libgtk-3-0t64,2024-12-29,[auto-cruft] NBS (no longer built by gtk+3.0),https://simonbot-dev.github.io/package-locator/apt/libgtk-3-0/
+libfuse2t64,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libfuse2t64/
+openjdk-17-jre,18.04 20.04 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,11 12 unstable,,openjdk-25-jre,,,https://simonbot-dev.github.io/package-locator/apt/openjdk-17-jre/
+cheese,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,,,2025-11-23,"ROM; unmaintained, depends on clutter",https://simonbot-dev.github.io/package-locator/apt/cheese/
+libsoup2.4-1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libsoup-2.4-1,libsoup-2.4-1,2025-12-12,ROM; unmaintained library,https://simonbot-dev.github.io/package-locator/apt/libsoup2.4-1/
+policykit-1-gnome,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12,,,2025-01-24,"ROM; dead upstream, no rdeps",https://simonbot-dev.github.io/package-locator/apt/policykit-1-gnome/
+python3-distutils,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11 12,,,2026-03-02,RoM; taken over by python3-defaults,https://simonbot-dev.github.io/package-locator/apt/python3-distutils/
+libssl1.1,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,9 10 11,,,2022-12-31,[auto-cruft] NBS (no longer built by openssl),https://simonbot-dev.github.io/package-locator/apt/libssl1.1/
+libgdk-pixbuf2.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,libgdk-pixbuf-2.0-0,libgdk-pixbuf-2.0-0,2024-11-21,"[auto-cruft] NBS (no longer built by gdk-pixbuf-xlib, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libgdk-pixbuf2.0-0/
+php8.4-cli,25.04 25.10,13,php-cli,,,"superseded by php8.5, LP: #2143547",https://simonbot-dev.github.io/package-locator/apt/php8.4-cli/
+python2.7,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,9 10 11,,,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python2.7/
+libffi7,20.04 21.04 21.10 22.04,11,,,2022-12-31,[auto-cruft] NBS (no longer built by libffi),https://simonbot-dev.github.io/package-locator/apt/libffi7/
+libjavascriptcoregtk-4.0-18,15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,,,2024-05-01,[auto-cruft] NBS (no longer built by webkit2gtk),https://simonbot-dev.github.io/package-locator/apt/libjavascriptcoregtk-4.0-18/
+libidn11,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,9 10 11,,,2021-12-25,[auto-cruft] NBS (no longer built by libidn),https://simonbot-dev.github.io/package-locator/apt/libidn11/
+libwebkit2gtk-4.0-37,15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,,,2024-05-01,[auto-cruft] NBS (no longer built by webkit2gtk),https://simonbot-dev.github.io/package-locator/apt/libwebkit2gtk-4.0-37/
+tzdata-legacy,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/tzdata-legacy/
+ntp,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,ntpsec,ntpsec,2025-04-25,[auto-cruft] NBS (no longer built by ntpsec - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/ntp/
+gcc-10,20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,11,gcc,gcc,2024-07-28,"ROM: gcc-10-*, superseded by newer versions",https://simonbot-dev.github.io/package-locator/apt/gcc-10/
+libtiff5,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,9 10 11,,,2023-02-09,[auto-cruft] NBS (no longer built by tiff),https://simonbot-dev.github.io/package-locator/apt/libtiff5/
+criu,14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/criu/
+libtinfo5,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,,,2023-08-08,[auto-cruft] NBS (no longer built by ncurses - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libtinfo5/
+libncurses5,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,,,2023-08-08,[auto-cruft] NBS (no longer built by ncurses - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libncurses5/
+libldap-2.4-2,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04,9 10 11,,,2022-12-27,[auto-cruft] NBS (no longer built by openldap),https://simonbot-dev.github.io/package-locator/apt/libldap-2.4-2/
+libwebp6,16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,9 10 11,,,2022-03-21,"[auto-cruft] NBS (no longer built by libwebp, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libwebp6/
+php8.4-xml,25.04 25.10,13,php-xml,,,"superseded by php8.5, LP: #2143547",https://simonbot-dev.github.io/package-locator/apt/php8.4-xml/
+libncursesw5,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,,,2023-08-08,[auto-cruft] NBS (no longer built by ncurses - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libncursesw5/
+php8.4-mbstring,25.04 25.10,13,php-mbstring,,,"superseded by php8.5, LP: #2143547",https://simonbot-dev.github.io/package-locator/apt/php8.4-mbstring/
+chrome-gnome-shell,14.04 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,9 10 11 12,gnome-browser-connector,gnome-browser-connector,2022-12-29,[auto-cruft] obsolete source package,https://simonbot-dev.github.io/package-locator/apt/chrome-gnome-shell/
+python3.11-dev,22.04 22.10 23.04 23.10,12,python3-dev,python3-dev,2024-08-25,ROM; superseded by python3.12,https://simonbot-dev.github.io/package-locator/apt/python3.11-dev/
+ntpdate,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,ntpsec-ntpdate,ntpsec-ntpdate,2025-04-25,[auto-cruft] NBS (no longer built by ntpsec - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/ntpdate/
+php8.4-curl,25.04 25.10,13,php-curl,,,"superseded by php8.5, LP: #2143547",https://simonbot-dev.github.io/package-locator/apt/php8.4-curl/
+docker-compose,15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12 13 testing unstable,docker-compose-v2,,,LP: #2120652 - conflicts with docker-compose-v2,https://simonbot-dev.github.io/package-locator/apt/docker-compose/
+php8.4-mysql,25.04 25.10,13,php-mysql,,,"superseded by php8.5, LP: #2143547",https://simonbot-dev.github.io/package-locator/apt/php8.4-mysql/
+postgresql-client-17,25.04 25.10,13,postgresql-client,,2026-01-18,ROM; Superseded by postgresql-18,https://simonbot-dev.github.io/package-locator/apt/postgresql-client-17/
+usrmerge,16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11 12 13 testing unstable,,,,"usrmerge transition in Ubuntu is done, this package is counterproductive; LP: #2051528",https://simonbot-dev.github.io/package-locator/apt/usrmerge/
+pinentry-gtk2,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2026-04-06,"[auto-cruft] NBS (no longer built by pinentry, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/pinentry-gtk2/
+openjdk-11-jre,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,10 11 unstable,,openjdk-25-jre,,,https://simonbot-dev.github.io/package-locator/apt/openjdk-11-jre/
+mlocate,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,plocate,plocate,2023-07-05,NBS; transitional package,https://simonbot-dev.github.io/package-locator/apt/mlocate/
+libgcc1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9 10,libgcc-s1,libgcc-s1,2024-07-28,"ROM: gcc-10-*, superseded by newer versions",https://simonbot-dev.github.io/package-locator/apt/libgcc1/
+libicu67,20.10 21.04 21.10,11,,,2022-12-14,[auto-cruft] NBS (no longer built by icu),https://simonbot-dev.github.io/package-locator/apt/libicu67/
+mlock,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12,,,2025-09-30,"RoQA; rc-buggy, upstream vanished, not in trixie",https://simonbot-dev.github.io/package-locator/apt/mlock/
+php8.4,25.04 25.10,13,php,,,"superseded by php8.5, LP: #2143547",https://simonbot-dev.github.io/package-locator/apt/php8.4/
+fastfetch,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/fastfetch/
+libqt5webkit5,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,9 10 11 12,,,2025-09-04,RoQA; age-old and insecure package,https://simonbot-dev.github.io/package-locator/apt/libqt5webkit5/
+php8.2-cli,23.10,12,php-cli,php-cli,2025-03-17,ROM; replaced with php8.4,https://simonbot-dev.github.io/package-locator/apt/php8.2-cli/
+php8.4-fpm,25.04 25.10,13,php-fpm,,,"superseded by php8.5, LP: #2143547",https://simonbot-dev.github.io/package-locator/apt/php8.4-fpm/
+g++-10,20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,11,g++,g++,2024-07-28,"ROM: gcc-10-*, superseded by newer versions",https://simonbot-dev.github.io/package-locator/apt/g++-10/
+postgresql-17,25.04 25.10,13,postgresql,,2026-01-18,ROM; Superseded by postgresql-18,https://simonbot-dev.github.io/package-locator/apt/postgresql-17/
+libavcodec58,18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04,10 11,,,2022-12-30,[auto-cruft] NBS (no longer built by ffmpeg),https://simonbot-dev.github.io/package-locator/apt/libavcodec58/
+python2,18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,10 11,,,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python2/
+python3.9,20.04 20.10 21.04 21.10,11,python3,python3,2023-01-10,ROM; Obsoleted by python3.10 and python3.11,https://simonbot-dev.github.io/package-locator/apt/python3.9/
+libpython2.7,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,9 10 11,,,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/libpython2.7/
+libgl1-mesa-glx,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,libgl1,libgl1,2024-04-29,[auto-cruft] NBS (no longer built by mesa),https://simonbot-dev.github.io/package-locator/apt/libgl1-mesa-glx/
+libpcre3-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12,,,2025-02-04,ROM; Long obsolete,https://simonbot-dev.github.io/package-locator/apt/libpcre3-dev/
+python3.11-venv,22.04 22.10 23.04 23.10,12,python3-venv,python3-venv,2024-08-25,ROM; superseded by python3.12,https://simonbot-dev.github.io/package-locator/apt/python3.11-venv/
+virt-install,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/virt-install/
+clang-19,24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13,,,,,https://simonbot-dev.github.io/package-locator/apt/clang-19/
+speedtest-cli,14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2026-05-13,ROM; Superceded upstream,https://simonbot-dev.github.io/package-locator/apt/speedtest-cli/
+openjdk-17-jdk,18.04 20.04 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,11 12 unstable,,openjdk-25-jdk,,,https://simonbot-dev.github.io/package-locator/apt/openjdk-17-jdk/
+libffi6,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2022-12-31,[auto-cruft] NBS (no longer built by libffi),https://simonbot-dev.github.io/package-locator/apt/libffi6/
+firefox,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/firefox/
+vino,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12,,,2025-02-27,ROM; unmaintained remote desktop server,https://simonbot-dev.github.io/package-locator/apt/vino/
+zabbix-agent,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/zabbix-agent/
+libre2-9,21.04 21.10 22.04 22.10,11 12,,,2024-04-23,[auto-cruft] NBS (no longer built by re2 - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libre2-9/
+libboost1.83-dev,24.04 24.10 25.04 25.10 26.04,13,,,2026-06-12,ROM; Superseded by boost1.90,https://simonbot-dev.github.io/package-locator/apt/libboost1.83-dev/
+mysql-client,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 unstable,,default-mysql-client,,,https://simonbot-dev.github.io/package-locator/apt/mysql-client/
+texinfo-lib,23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/texinfo-lib/
+mysql-server,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 unstable,,default-mysql-server,,,https://simonbot-dev.github.io/package-locator/apt/mysql-server/
+systemd-resolved,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/systemd-resolved/
+cpufrequtils,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12,,,2024-06-16,RoQA; obsolete and replaced,https://simonbot-dev.github.io/package-locator/apt/cpufrequtils/
+neofetch,17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,fastfetch,fastfetch,2025-01-24,"ROM; dead upstream, up-to-date",https://simonbot-dev.github.io/package-locator/apt/neofetch/
+virtiofsd,23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/virtiofsd/
+php8.2-mysql,23.10,12,php-mysql,php-mysql,2025-03-17,ROM; replaced with php8.4,https://simonbot-dev.github.io/package-locator/apt/php8.2-mysql/
+libegl1-mesa,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,libegl1,libegl1,2024-04-29,[auto-cruft] NBS (no longer built by mesa),https://simonbot-dev.github.io/package-locator/apt/libegl1-mesa/
+llvm-14,22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,12,llvm,llvm,2026-05-26,ROM; Too many version of llvm,https://simonbot-dev.github.io/package-locator/apt/llvm-14/
+libvpx6,19.10 20.04 20.10 21.04 21.10,11,,,2021-12-08,[auto-cruft] NBS (no longer built by libvpx),https://simonbot-dev.github.io/package-locator/apt/libvpx6/
+zabbix-agent2,22.10 23.04 23.10 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/zabbix-agent2/
+isc-dhcp-server,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2026-08-05,ROM; EOL'ed upstream; not supported in trixie; alternatives exist,https://simonbot-dev.github.io/package-locator/apt/isc-dhcp-server/
+unoconv,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12,,,2026-09-18,RoQA; rc-buggy,https://simonbot-dev.github.io/package-locator/apt/unoconv/
+php8.2,23.10,12,php,php,2025-03-17,ROM; replaced with php8.4,https://simonbot-dev.github.io/package-locator/apt/php8.2/
+libboost1.74-dev,21.04 21.10 22.04 22.10 23.04 23.10 24.04,11 12,libboost-dev,libboost-dev,2024-12-15,ROM; superseded by boost1.83,https://simonbot-dev.github.io/package-locator/apt/libboost1.74-dev/
+reiserfsprogs,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,,,2026-01-09,"ROM; dead upstream, not supported in Linux >= 6.13",https://simonbot-dev.github.io/package-locator/apt/reiserfsprogs/
+python3-pyside2.qtwidgets,18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,10 11 12 13,python3-pyside6.qtwidgets,,2026-05-20,ROM; leaf pkg; successor available,https://simonbot-dev.github.io/package-locator/apt/python3-pyside2.qtwidgets/
+python3.14,25.10 26.04 26.10 27.04,testing unstable,,python3,,,https://simonbot-dev.github.io/package-locator/apt/python3.14/
+libgconf-2-4,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,,,2023-08-05,"ROM; obsolete, no rdeps left",https://simonbot-dev.github.io/package-locator/apt/libgconf-2-4/
+resolvconf,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04,9 10 11 12 13 testing unstable,systemd-resolved,,,"Conflicts with systemd-resolved, which is now the preferred implementation as of kinetic; LP: #1990743",https://simonbot-dev.github.io/package-locator/apt/resolvconf/
+python-minimal,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,python-is-python3,python-is-python3,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python-minimal/
+python,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,python-is-python3,python-is-python3,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python/
+openjdk-8-jre-headless,14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 unstable,,openjdk-25-jre-headless,,,https://simonbot-dev.github.io/package-locator/apt/openjdk-8-jre-headless/
+libjpeg8,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/libjpeg8/
+clang-14,22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,12,clang,clang,2026-05-26,ROM; Too many version of llvm,https://simonbot-dev.github.io/package-locator/apt/clang-14/
+libncurses5-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,libncurses-dev,libncurses-dev,2023-07-28,"NBS; uninstallable, superseded by libncurses-dev",https://simonbot-dev.github.io/package-locator/apt/libncurses5-dev/
+postgresql-15,23.04 23.10,12,postgresql,postgresql,2023-11-29,ROM; Superseded by postgresql-16,https://simonbot-dev.github.io/package-locator/apt/postgresql-15/
+thunderbird-l10n-de,,9 10 11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/thunderbird-l10n-de/
+gcc-16,26.04 26.10 27.04,testing unstable,,gcc,,,https://simonbot-dev.github.io/package-locator/apt/gcc-16/
+multiarch-support,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04,9 10,libc6,libc6,2019-09-09,"[auto-cruft] NBS (no longer built by glibc, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/multiarch-support/
+python-setuptools,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,9 10 11,,,2022-11-30,RoQA; py2 leftover,https://simonbot-dev.github.io/package-locator/apt/python-setuptools/
+vinagre,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,9 10 11 12,,,2024-09-12,RoM; unmaintained,https://simonbot-dev.github.io/package-locator/apt/vinagre/
+gconf2,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,,,2023-08-05,"ROM; obsolete, no rdeps left",https://simonbot-dev.github.io/package-locator/apt/gconf2/
+freecad,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.10 25.04 25.10 26.10 27.04,9 10 11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/freecad/
+deborphan,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,9 10 11 12,,,2024-04-16,"ROM; missing too many dpkg features, thus broken and unreliable",https://simonbot-dev.github.io/package-locator/apt/deborphan/
+bind9utils,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,bind9-utils,bind9-utils,,Recall after briney release.,https://simonbot-dev.github.io/package-locator/apt/bind9utils/
+golang-1.24,22.04 24.04 25.04 25.10 26.04,13,,,2026-04-24,"ROM; EOL, superseded by golang-1.25 and golang-1.26",https://simonbot-dev.github.io/package-locator/apt/golang-1.24/
+php8.2-fpm,23.10,12,php-fpm,php-fpm,2025-03-17,ROM; replaced with php8.4,https://simonbot-dev.github.io/package-locator/apt/php8.2-fpm/
+openjdk-8-jre,14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 unstable,,openjdk-25-jre,,,https://simonbot-dev.github.io/package-locator/apt/openjdk-8-jre/
+plasma-workspace-wayland,15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,9 10 11 12,plasma-workspace,plasma-workspace,2024-12-29,[auto-cruft] NBS (no longer built by plasma-workspace),https://simonbot-dev.github.io/package-locator/apt/plasma-workspace-wayland/
+gcc-11,21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 unstable,,gcc,,,https://simonbot-dev.github.io/package-locator/apt/gcc-11/
+gcc-15,25.04 25.10 26.04 26.10 27.04,testing unstable,,gcc,,,https://simonbot-dev.github.io/package-locator/apt/gcc-15/
+libgtkglext1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,,,2025-08-16,"RoQA; obsolete, long-dead upstream, not in trixie",https://simonbot-dev.github.io/package-locator/apt/libgtkglext1/
+libreadline7,16.10 17.04 17.10 18.04 18.10,9 10,,,2019-12-17,[auto-cruft] NBS (no longer built by readline - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libreadline7/
+apt-xapian-index,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 26.04 26.10 27.04,9 10 11 12 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/apt-xapian-index/
+kubectl,,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kubectl/
+gcc-13,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gcc-13/
+libindicator3-7,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10,,,2021-09-14,"RoQA; deprecated, no longer used",https://simonbot-dev.github.io/package-locator/apt/libindicator3-7/
+openjdk-11-jdk,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,10 11 unstable,,openjdk-25-jdk,,,https://simonbot-dev.github.io/package-locator/apt/openjdk-11-jdk/
+pdftk,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,pdftk-java,pdftk-java,2023-07-28,RoM; replaced by pdftk-java,https://simonbot-dev.github.io/package-locator/apt/pdftk/
+libicu63,19.04 19.10,10,,,2021-12-21,[auto-cruft] NBS (no longer built by icu),https://simonbot-dev.github.io/package-locator/apt/libicu63/
+libprotobuf23,20.10 21.04 21.10 22.04 22.10,11,,,2022-12-30,[auto-cruft] NBS (no longer built by protobuf),https://simonbot-dev.github.io/package-locator/apt/libprotobuf23/
+python3.14-dev,25.10 26.04 26.10 27.04,testing unstable,,python3-dev,,,https://simonbot-dev.github.io/package-locator/apt/python3.14-dev/
+php8.3-cli,24.04 24.10,,php-cli,php-cli,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3-cli/
+crda,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,9 10 11,,,2022-01-18,ROM; obsolete due to kernel changes,https://simonbot-dev.github.io/package-locator/apt/crda/
+hddtemp,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,9 10 11,,,2021-12-23,"ROM; dead upstream, better alternatives",https://simonbot-dev.github.io/package-locator/apt/hddtemp/
+youtube-dl,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,yt-dlp,yt-dlp,2023-09-26,RoQA; dead upstream; transitional package,https://simonbot-dev.github.io/package-locator/apt/youtube-dl/
+python3.14-venv,25.10 26.04 26.10 27.04,testing unstable,,python3-venv,,,https://simonbot-dev.github.io/package-locator/apt/python3.14-venv/
+chromium-driver,,9 10 11 12 13 testing unstable,chromium-chromedriver,,,,https://simonbot-dev.github.io/package-locator/apt/chromium-driver/
+php8.3-xml,24.04 24.10,,php-xml,php-xml,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3-xml/
+preload,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 11 12 13,,,2026-05-18,"ROM; no longer maintained, diminishing use",https://simonbot-dev.github.io/package-locator/apt/preload/
+papers,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/papers/
+gcc-8,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,10,gcc,gcc,2021-02-13,ROM; superseded by gcc-9,https://simonbot-dev.github.io/package-locator/apt/gcc-8/
+php8.3-mbstring,24.04 24.10,,php-mbstring,php-mbstring,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3-mbstring/
+php7.4-cli,20.04 20.10 21.04,11,php-cli,php-cli,2022-01-26,ROM; obsoleted by src:php8.1,https://simonbot-dev.github.io/package-locator/apt/php7.4-cli/
+exfat-utils,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,9 10 11,,,2021-12-30,ROM; superseded by exfatprogs,https://simonbot-dev.github.io/package-locator/apt/exfat-utils/
+libcanberra-gtk-module,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,9 10 11 12,,,2023-10-26,"[auto-cruft] NBS (no longer built by libcanberra, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libcanberra-gtk-module/
+nvidia-container-toolkit,26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/nvidia-container-toolkit/
+docker,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,wmdocker,wmdocker,2023-07-05,[auto-cruft] NBS (no longer built by docker - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/docker/
+libapache2-mod-php7.4,20.04 20.10 21.04 22.04 22.10 23.04,11,libapache2-mod-php8.5,libapache2-mod-php8.4,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/libapache2-mod-php7.4/
+dstat,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,pcp,pcp,2025-10-16,RoQA; rc-buggy,https://simonbot-dev.github.io/package-locator/apt/dstat/
+python3.7,17.10 18.04 18.10 19.04 19.10,10,python3,python3,2020-06-03,python3.7 superseded by python3.8,https://simonbot-dev.github.io/package-locator/apt/python3.7/
+php8.3-curl,24.04 24.10,,php-curl,php-curl,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3-curl/
+wine-stable,16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,,wine,wine,,"transitional package, no longer needed, LP: #2132621",https://simonbot-dev.github.io/package-locator/apt/wine-stable/
+php8.3-gd,24.04 24.10,,php-gd,php-gd,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3-gd/
+php8.3-mysql,24.04 24.10,,php-mysql,php-mysql,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3-mysql/
+php8.3-zip,24.04 24.10,,php-zip,php-zip,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3-zip/
+podman-compose,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/podman-compose/
+python3.9-dev,20.04 20.10 21.04 21.10,11,python3-dev,python3-dev,2023-01-10,ROM; Obsoleted by python3.10 and python3.11,https://simonbot-dev.github.io/package-locator/apt/python3.9-dev/
+php7.4-xml,20.04 20.10 21.04,11,php-xml,php-xml,2022-01-26,ROM; obsoleted by src:php8.1,https://simonbot-dev.github.io/package-locator/apt/php7.4-xml/
+caddy,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/caddy/
+php8.5-cli,26.04 26.10 27.04,,,php-cli,,,https://simonbot-dev.github.io/package-locator/apt/php8.5-cli/
+hardinfo2,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/hardinfo2/
+g++-8,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,10,g++,g++,2021-02-13,ROM; superseded by gcc-9,https://simonbot-dev.github.io/package-locator/apt/g++-8/
+php-mcrypt,16.04 16.10 17.04 17.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/php-mcrypt/
+g++-15,25.04 25.10 26.04 26.10 27.04,testing unstable,,g++,,,https://simonbot-dev.github.io/package-locator/apt/g++-15/
+ptyxis,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/ptyxis/
+g++-13,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/g++-13/
+g++-11,21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 unstable,,g++,,,https://simonbot-dev.github.io/package-locator/apt/g++-11/
+libssl1.0.0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10,,,,2019-03-02,RoQA; Obsoleted by OpenSSL 1.1,https://simonbot-dev.github.io/package-locator/apt/libssl1.0.0/
+php7.4-mbstring,20.04 20.10 21.04,11,php-mbstring,php-mbstring,2022-01-26,ROM; obsoleted by src:php8.1,https://simonbot-dev.github.io/package-locator/apt/php7.4-mbstring/
+php8.3-fpm,24.04 24.10,,php-fpm,php-fpm,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3-fpm/
+alacritty,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/alacritty/
+postgresql-18,26.04 26.10 27.04,unstable,,postgresql,,,https://simonbot-dev.github.io/package-locator/apt/postgresql-18/
+php7.4-mysql,20.04 20.10 21.04,11,php-mysql,php-mysql,2022-01-26,ROM; obsoleted by src:php8.1,https://simonbot-dev.github.io/package-locator/apt/php7.4-mysql/
+php8.3-intl,24.04 24.10,,php-intl,php-intl,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3-intl/
+libevent-2.1-6,17.10 18.04 18.10 19.04 19.10,10,,,2021-12-29,[auto-cruft] NBS (no longer built by libevent),https://simonbot-dev.github.io/package-locator/apt/libevent-2.1-6/
+p7zip-rar,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,7zip-rar,,2025-09-08,RoQA; replaced by 7zip-rar,https://simonbot-dev.github.io/package-locator/apt/p7zip-rar/
+eza,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/eza/
+wireshark-qt,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,wireshark,wireshark,2023-11-27,"[auto-cruft] NBS (no longer built by wireshark, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/wireshark-qt/
+netcat,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04,9 10 11,netcat-openbsd,netcat-openbsd,2021-12-25,[auto-cruft] NBS (no longer built by netcat - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/netcat/
+clang-21,25.10 26.04 26.10 27.04,testing unstable,,clang,,,https://simonbot-dev.github.io/package-locator/apt/clang-21/
+php7.4-curl,20.04 20.10 21.04,11,php-curl,php-curl,2022-01-26,ROM; obsoleted by src:php8.1,https://simonbot-dev.github.io/package-locator/apt/php7.4-curl/
+php8.3,24.04 24.10,,php,php,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/php8.3/
+qemu-user-static,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12 13,qemu-user,,2026-01-20,NBS; transitional package is swallowed by qemu-user-binfmt,https://simonbot-dev.github.io/package-locator/apt/qemu-user-static/
+libgdk-pixbuf2.0-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,libgdk-pixbuf-2.0-dev,libgdk-pixbuf-2.0-dev,2024-11-21,"[auto-cruft] NBS (no longer built by gdk-pixbuf-xlib, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libgdk-pixbuf2.0-dev/
+python3-nose,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12,,,2025-02-28,"ROM; obsolete for 10 years, hard to maintain, needs a 2to3 fork",https://simonbot-dev.github.io/package-locator/apt/python3-nose/
+rpi-imager,22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/rpi-imager/
+gstreamer1.0-vaapi,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2026-02-02,"ROM; Not maintained upstream, replaced by newer implementation",https://simonbot-dev.github.io/package-locator/apt/gstreamer1.0-vaapi/
+gcc-6,16.10 17.04 17.10 18.04 18.10 19.04,9,gcc,gcc,2019-02-07,RoQA; old gcc version,https://simonbot-dev.github.io/package-locator/apt/gcc-6/
+mono-complete,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,mono-devel,,2025-11-19,"[auto-cruft] NBS (no longer built by mono, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/mono-complete/
+libavcodec60,23.10 24.04,,,,2024-12-29,[auto-cruft] NBS (no longer built by ffmpeg),https://simonbot-dev.github.io/package-locator/apt/libavcodec60/
+libindicator7,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10,,,2021-09-14,"RoQA; deprecated, no longer used",https://simonbot-dev.github.io/package-locator/apt/libindicator7/
+libjpeg62,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,unstable,,libjpeg62-turbo,,,https://simonbot-dev.github.io/package-locator/apt/libjpeg62/
+php7.4,20.04 20.10 21.04,11,php,php,2022-01-26,ROM; obsoleted by src:php8.1,https://simonbot-dev.github.io/package-locator/apt/php7.4/
+awscli,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/awscli/
+dotnet-runtime-8.0,22.04 23.10 24.04 24.10 25.04 25.10,,,,,Ubuntu LTS series should only include LTS dotnet versions (lp: #2131028),https://simonbot-dev.github.io/package-locator/apt/dotnet-runtime-8.0/
+ruby2.7,20.04 20.10 21.04 21.10,11,ruby,ruby,2022-08-15,"ROM; obsolete, superseded by ruby3.0",https://simonbot-dev.github.io/package-locator/apt/ruby2.7/
+python2-dev,18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,10 11,,,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python2-dev/
+virtualbox,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/virtualbox/
+libappindicator3-1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10,,libayatana-appindicator3-1,2021-09-14,"RoQA; deprecated, no longer used",https://simonbot-dev.github.io/package-locator/apt/libappindicator3-1/
+postgresql-client-16,24.04 24.10,,postgresql-client,postgresql-client,2024-12-28,ROM; Superseded by postgresql-17,https://simonbot-dev.github.io/package-locator/apt/postgresql-client-16/
+php8.1-cli,22.04 22.10 23.04,,php-cli,php-cli,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/php8.1-cli/
+libncursesw5-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,libncurses-dev,libncurses-dev,2023-07-28,"NBS; uninstallable, superseded by libncurses-dev",https://simonbot-dev.github.io/package-locator/apt/libncursesw5-dev/
+aspnetcore-runtime-8.0,22.04 23.10 24.04 24.10 25.04 25.10,,,,,Ubuntu LTS series should only include LTS dotnet versions (lp: #2131028),https://simonbot-dev.github.io/package-locator/apt/aspnetcore-runtime-8.0/
+easyeffects,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/easyeffects/
+virtualbox-qt,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/virtualbox-qt/
+clang-18,20.04 24.04 24.10 25.04 25.10 26.04 26.10,13,,,,,https://simonbot-dev.github.io/package-locator/apt/clang-18/
+rocm-smi,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/rocm-smi/
+yq,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/yq/
+llvm-18,20.04 24.04 24.10 25.04 25.10 26.04 26.10,13,,,,,https://simonbot-dev.github.io/package-locator/apt/llvm-18/
+python-requests,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2020-04-07,[auto-cruft] NBS (no longer built by requests - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/python-requests/
+php8.1-xml,22.04 22.10 23.04,,php-xml,php-xml,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/php8.1-xml/
+zabbix-server-mysql,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/zabbix-server-mysql/
+keepassx,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,keepassxc,,2025-09-30,RoQA; replaced by keepassxc,https://simonbot-dev.github.io/package-locator/apt/keepassx/
+postgresql-13,21.04 21.10,11,postgresql,postgresql,2021-11-28,ROM; Superseded by postgresql-14,https://simonbot-dev.github.io/package-locator/apt/postgresql-13/
+libx264-155,19.04 19.10 20.04,10,,,2020-10-31,[auto-cruft] NBS (no longer built by x264),https://simonbot-dev.github.io/package-locator/apt/libx264-155/
+libreadline6,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,,,,2017-11-19,ROM; obsolete version of readline,https://simonbot-dev.github.io/package-locator/apt/libreadline6/
+playonlinux,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12 13,,,2025-08-13,"ROM; dead upstream for years, accumulating bugs",https://simonbot-dev.github.io/package-locator/apt/playonlinux/
+libstdc++5,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,9 10 11 12,,,2024-06-16,RoQA; orphaned; leaf pkg; build-depends on autoconf2.13,https://simonbot-dev.github.io/package-locator/apt/libstdc++5/
+php7.4-fpm,20.04 20.10 21.04,11,php-fpm,php-fpm,2022-01-26,ROM; obsoleted by src:php8.1,https://simonbot-dev.github.io/package-locator/apt/php7.4-fpm/
+telegraf,20.10 21.04 21.10 22.04 22.10 23.04 23.10,,,,,"Unmaintained in Ubuntu, not in Debian, snap alternative (LP: #2062013)",https://simonbot-dev.github.io/package-locator/apt/telegraf/
+python-is-python2,20.04 20.10 21.04 21.10,11,python-is-python3,python-is-python3,2021-12-05,[auto-cruft] NBS (no longer built by what-is-python - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/python-is-python2/
+php8.1-mbstring,22.04 22.10 23.04,,php-mbstring,php-mbstring,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/php8.1-mbstring/
+telegram-desktop,17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,10 11 12 testing unstable,,,,Package inappropriately transitions to a third-party snap; LP: #2008258,https://simonbot-dev.github.io/package-locator/apt/telegram-desktop/
+dotnet-sdk-8.0,22.04 23.10 24.04 24.10 25.04 25.10,,,,,Ubuntu LTS series should only include LTS dotnet versions (lp: #2131028),https://simonbot-dev.github.io/package-locator/apt/dotnet-sdk-8.0/
+7zip-rar,23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/7zip-rar/
+python-pip,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 22.04 22.10,9 10,python3-pip,python3-pip,2022-11-16,ROM; py2 leftover; no rdeps,https://simonbot-dev.github.io/package-locator/apt/python-pip/
+openjdk-8-jdk,14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 unstable,,openjdk-25-jdk,,,https://simonbot-dev.github.io/package-locator/apt/openjdk-8-jdk/
+ifupdown2,16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10 11 12 13 testing unstable,,,,"Incompatible with Ubuntu base system, not integrated; LP: #1919395",https://simonbot-dev.github.io/package-locator/apt/ifupdown2/
+php8.1-curl,22.04 22.10 23.04,,php-curl,php-curl,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/php8.1-curl/
+libapache2-mod-php8.3,24.04 24.10,,libapache2-mod-php8.5,libapache2-mod-php8.4,,LP: #2101155 php8.4 has taken over - remove php8.3 itself,https://simonbot-dev.github.io/package-locator/apt/libapache2-mod-php8.3/
+waydroid,26.10 27.04,testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/waydroid/
+php8.1-gd,22.04 22.10 23.04,,php-gd,php-gd,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/php8.1-gd/
+dotnet-sdk-10.0,24.04 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/dotnet-sdk-10.0/
+python-numpy,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9 10,,,2020-10-19,ROM; python2-only; superseeded by src:numpy; no rdeps,https://simonbot-dev.github.io/package-locator/apt/python-numpy/
+php8.1-mysql,22.04 22.10 23.04,,php-mysql,php-mysql,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/php8.1-mysql/
+postgresql-16,24.04 24.10,,postgresql,postgresql,2024-12-28,ROM; Superseded by postgresql-17,https://simonbot-dev.github.io/package-locator/apt/postgresql-16/
+bzr,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,brz,,2025-09-08,RoQA; transitional package,https://simonbot-dev.github.io/package-locator/apt/bzr/
+rustup,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/rustup/
+gimp-plugin-registry,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 27.04,9 10 11 12 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gimp-plugin-registry/
+host,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,9,bind9-host,bind9-host,2018-01-21,"RoQA; NBS; obsolete transitional package, provided by bind9-host",https://simonbot-dev.github.io/package-locator/apt/host/
+scrcpy,20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,11 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/scrcpy/
+php8.1-zip,22.04 22.10 23.04,,php-zip,php-zip,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/php8.1-zip/
+python-tk,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,9 10 11,,,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python-tk/
+glow,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/glow/
+libcurl3,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04,9,libcurl4t64,libcurl4t64,2019-02-02,[auto-cruft] NBS (no longer built by curl),https://simonbot-dev.github.io/package-locator/apt/libcurl3/
+php8.5-fpm,26.04 26.10 27.04,,,php-fpm,,,https://simonbot-dev.github.io/package-locator/apt/php8.5-fpm/
+libvpx5,18.04 18.10 19.04,10,,,2019-10-28,[auto-cruft] NBS (no longer built by libvpx),https://simonbot-dev.github.io/package-locator/apt/libvpx5/
+php8.1-fpm,22.04 22.10 23.04,,php-fpm,php-fpm,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/php8.1-fpm/
+clang-15,22.04 22.10 23.04 23.10 24.04 24.10 25.04,12,clang,clang,2024-09-17,ROM; too many llvm version,https://simonbot-dev.github.io/package-locator/apt/clang-15/
+php8.1,22.04 22.10 23.04,,php,php,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/php8.1/
+lazygit,25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/lazygit/
+llvm-15,22.04 22.10 23.04 23.10 24.04 24.10 25.04,12,llvm,llvm,2024-09-17,ROM; too many llvm version,https://simonbot-dev.github.io/package-locator/apt/llvm-15/
+lsd,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/lsd/
+wkhtmltopdf,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,9 10 11 12,,,2025-02-04,RoQA; upstream dead; depends on qtwebkit,https://simonbot-dev.github.io/package-locator/apt/wkhtmltopdf/
+tldr,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,10 11 12,,,2025-05-09,ROM; obsolete,https://simonbot-dev.github.io/package-locator/apt/tldr/
+clang-16,23.04 23.10 24.04 24.10,11 12,clang,clang,2024-12-06,ROM; too many llvm version,https://simonbot-dev.github.io/package-locator/apt/clang-16/
+acpi-support,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04,9 10 11 12 13 testing unstable,,,,Obsoleted by systemd; LP: #1970464,https://simonbot-dev.github.io/package-locator/apt/acpi-support/
+python-gtk2,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2020-04-03,"RoQA; Obsolete, dead upstream, depends on Python 2",https://simonbot-dev.github.io/package-locator/apt/python-gtk2/
+libappindicator1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10,,,2021-09-14,"RoQA; deprecated, no longer used",https://simonbot-dev.github.io/package-locator/apt/libappindicator1/
+grub-customizer,19.04 19.10 20.04 20.10 21.04 21.10,10 11 12 13 testing unstable,,,,Is basically broken on Ubuntu. More rationale on LP: #1969793,https://simonbot-dev.github.io/package-locator/apt/grub-customizer/
+clang-11,20.04 20.10 21.04 21.10 22.04 22.10,10 11,clang,clang,2022-11-19,ROM; Limit the number of llvm versions,https://simonbot-dev.github.io/package-locator/apt/clang-11/
+clang-format-14,22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,12,clang-format,clang-format,2026-05-26,ROM; Too many version of llvm,https://simonbot-dev.github.io/package-locator/apt/clang-format-14/
+starship,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/starship/
+vagrant,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12 13 unstable,,,,no longer supportable and blocks ruby; LP: #2054608,https://simonbot-dev.github.io/package-locator/apt/vagrant/
+gcc-9,19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,11,gcc,gcc,2024-07-28,"ROM: gcc-9-*, superseded by newer versions",https://simonbot-dev.github.io/package-locator/apt/gcc-9/
+zenmap,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/zenmap/
+ghostty,26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/ghostty/
+mariadb-server-10.3,19.04 19.10 20.04 20.10,10,mariadb-server,mariadb-server,2020-12-14,RoM; obsoleted by mariadb-10.5,https://simonbot-dev.github.io/package-locator/apt/mariadb-server-10.3/
+python3.12,23.10 24.04 24.10,,python3,python3,2025-07-30,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python3.12/
+python-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,python-dev-is-python3,python-dev-is-python3,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python-dev/
+systemd-boot,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/systemd-boot/
+tealdeer,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/tealdeer/
+stacer,20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,11 12 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/stacer/
+gnome-tweak-tool,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04,9 10 11,gnome-tweaks,gnome-tweaks,2021-12-05,[auto-cruft] NBS (no longer built by gnome-tweaks - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/gnome-tweak-tool/
+iproute,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,9,iproute2,iproute2,2018-01-25,"[auto-cruft] no longer built from source, no reverse dependencies",https://simonbot-dev.github.io/package-locator/apt/iproute/
+dotnet-sdk-9.0,24.10 25.04 25.10,,,,,Ubuntu LTS series should only include LTS dotnet versions (lp: #2131027),https://simonbot-dev.github.io/package-locator/apt/dotnet-sdk-9.0/
+libhdf5-103,19.04 19.10 20.04 21.10 22.04 22.10 23.04 23.10,10 11 12,,,2023-08-19,"[auto-cruft] NBS (no longer built by hdf5, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libhdf5-103/
+virtualbox-ext-pack,15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/virtualbox-ext-pack/
+cura,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 25.04 25.10 26.04 26.10 27.04,10 11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/cura/
+php8.5,26.04 26.10 27.04,,,php,,,https://simonbot-dev.github.io/package-locator/apt/php8.5/
+qemu,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04,9 10 11,,,2022-04-30,"[auto-cruft] NBS (no longer built by qemu, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/qemu/
+python3.9-venv,20.04 20.10 21.04 21.10,11,python3-venv,python3-venv,2023-01-10,ROM; Obsoleted by python3.10 and python3.11,https://simonbot-dev.github.io/package-locator/apt/python3.9-venv/
+glab,23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/glab/
+ttf-dejavu,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9 10,,,2020-10-31,[auto-cruft] NBS (no longer built by fonts-dejavu - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/ttf-dejavu/
+python-yaml,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9 10,,,2020-05-17,[auto-cruft] NBS (no longer built by pyyaml),https://simonbot-dev.github.io/package-locator/apt/python-yaml/
+exa,19.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11 12,eza,eza,2023-12-04,ROM; replace by eza,https://simonbot-dev.github.io/package-locator/apt/exa/
+libavcodec57,16.10 17.04 17.10 18.04,9,,,2018-12-31,NBS; no longer built by ffmpeg,https://simonbot-dev.github.io/package-locator/apt/libavcodec57/
+libapache2-mod-php8.1,22.04 22.10 23.04,,libapache2-mod-php8.5,libapache2-mod-php8.4,2023-01-23,ROM; replaced by src:php8.2,https://simonbot-dev.github.io/package-locator/apt/libapache2-mod-php8.1/
+virtualbox-guest-utils,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/virtualbox-guest-utils/
+raspi-config,21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/raspi-config/
+cuda-toolkit,26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/cuda-toolkit/
+nitrogen,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,,,2025-12-09,"RoQA; unmaintained, depends on GTK2",https://simonbot-dev.github.io/package-locator/apt/nitrogen/
+kubernetes-client,,11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kubernetes-client/
+postgresql-client-14,22.04 22.10,,postgresql-client,postgresql-client,2022-11-06,ROM; superseded by postgresql-15,https://simonbot-dev.github.io/package-locator/apt/postgresql-client-14/
+just,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/just/
+gitlab-runner,18.04 18.10 19.04 19.10 20.04,,,,2026-01-18,RoQA; rc-buggy,https://simonbot-dev.github.io/package-locator/apt/gitlab-runner/
+module-init-tools,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04,,kmod,kmod,2016-05-15,[auto-cruft] no longer built from source,https://simonbot-dev.github.io/package-locator/apt/module-init-tools/
+php8.0-fpm,21.10,,php-fpm,php-fpm,2021-11-29,ROM; Superseded by php8.1,https://simonbot-dev.github.io/package-locator/apt/php8.0-fpm/
+ruby2.5,18.04 18.10 19.04 19.10,10,ruby,ruby,2020-05-02,"Obsolete, replaced by ruby2.7",https://simonbot-dev.github.io/package-locator/apt/ruby2.5/
+hx,26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/hx/
+php8.0,21.10,,php,php,2021-11-29,ROM; Superseded by php8.1,https://simonbot-dev.github.io/package-locator/apt/php8.0/
+du-dust,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/du-dust/
+initscripts,14.04 14.10 15.04 15.10 16.04,9 10 11 12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/initscripts/
+postgresql-14,22.04 22.10,,postgresql,postgresql,2022-11-06,ROM; superseded by postgresql-15,https://simonbot-dev.github.io/package-locator/apt/postgresql-14/
+gcc-4.9,14.10 15.04 15.10 16.04 16.10 17.04,,gcc,gcc,2016-09-20,RoQA; obsolete GCC version,https://simonbot-dev.github.io/package-locator/apt/gcc-4.9/
+vim-gtk,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04,9 10 11,vim-gtk3,vim-gtk3,2022-04-06,[auto-cruft] NBS (no longer built by vim - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/vim-gtk/
+python3.12-venv,23.10 24.04 24.10,,python3-venv,python3-venv,2025-07-30,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python3.12-venv/
+hyfetch,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/hyfetch/
+hyprland,24.10 25.04 25.10 26.04 26.10 27.04,testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/hyprland/
+libjavascriptcoregtk-4.0-dev,15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libjavascriptcoregtk-4.1-dev,libjavascriptcoregtk-4.1-dev,2024-05-01,[auto-cruft] NBS (no longer built by webkit2gtk),https://simonbot-dev.github.io/package-locator/apt/libjavascriptcoregtk-4.0-dev/
+jupyterlab,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/jupyterlab/
+dotnet-runtime-6.0,22.04 22.10 23.04 23.10,,,,,"Will not be supported in the LTS, removed in favor of dotnet8; LP: #2044511",https://simonbot-dev.github.io/package-locator/apt/dotnet-runtime-6.0/
+libwebkit2gtk-4.0-dev,15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libwebkit2gtk-4.1-dev,libwebkit2gtk-4.1-dev,2024-05-01,[auto-cruft] NBS (no longer built by webkit2gtk),https://simonbot-dev.github.io/package-locator/apt/libwebkit2gtk-4.0-dev/
+pulseeffects,19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,11 12 13,,,2026-03-13,"RoQA; replaced by easyeffects, orphaned, RC buggy",https://simonbot-dev.github.io/package-locator/apt/pulseeffects/
+python-certbot-apache,16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,python3-certbot-apache,python3-certbot-apache,2026-03-31,ROM; obsolete source package,https://simonbot-dev.github.io/package-locator/apt/python-certbot-apache/
+azure-cli,17.04 17.10 20.04 20.10 21.04,11 12 13 testing unstable,,,,RM: not supported upstream; LP: #1946649,https://simonbot-dev.github.io/package-locator/apt/azure-cli/
+libre2-5,19.04 19.10 20.04,10,,,2020-04-02,"[auto-cruft] NBS (no longer built by re2, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libre2-5/
+aspnetcore-runtime-6.0,22.04 22.10 23.04 23.10,,,,,"Will not be supported in the LTS, removed in favor of dotnet8; LP: #2044511",https://simonbot-dev.github.io/package-locator/apt/aspnetcore-runtime-6.0/
+python3.12-dev,23.10 24.04 24.10,,python3-dev,python3-dev,2025-07-30,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/python3.12-dev/
+tomcat9,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11,tomcat11,tomcat11,2023-12-21,NBS; only one Tomcat version is supported,https://simonbot-dev.github.io/package-locator/apt/tomcat9/
+rsh-client,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,openssh-client,openssh-client,2024-01-31,"RoQA; obsolete, dead upstream, open security issues",https://simonbot-dev.github.io/package-locator/apt/rsh-client/
+qemu-kvm,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10,9 10,qemu-system-x86,qemu-system-x86,2022-04-30,"[auto-cruft] NBS (no longer built by qemu, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/qemu-kvm/
+gcc-4.8,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10,,gcc,gcc,2016-04-18,ROM; obsolete GCC version,https://simonbot-dev.github.io/package-locator/apt/gcc-4.8/
+valkey-server,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/valkey-server/
+libgconf2-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,,,2023-08-05,"ROM; obsolete, no rdeps left",https://simonbot-dev.github.io/package-locator/apt/libgconf2-dev/
+python-mysqldb,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2020-01-07,"[auto-cruft] NBS (no longer built by python-mysqldb, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/python-mysqldb/
+openshot,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,9 10 11,openshot-qt,openshot-qt,2021-12-05,[auto-cruft] NBS (no longer built by openshot-qt - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/openshot/
+libpng12-0,14.04 14.10 15.04 15.10 16.04,,,,2016-05-13,RoQA; superseded by libpng1.6,https://simonbot-dev.github.io/package-locator/apt/libpng12-0/
+libwebkitgtk-3.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10,9,,,2018-12-01,"RoM; RoQA; unmaintained, over 100 CVEs that won't be fixed",https://simonbot-dev.github.io/package-locator/apt/libwebkitgtk-3.0-0/
+g++-9,19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,11,g++,g++,2024-07-28,"ROM: gcc-9-*, superseded by newer versions",https://simonbot-dev.github.io/package-locator/apt/g++-9/
+dotnet-sdk-6.0,22.04 22.10 23.04 23.10,,,,,"Will not be supported in the LTS, removed in favor of dotnet8; LP: #2044511",https://simonbot-dev.github.io/package-locator/apt/dotnet-sdk-6.0/
+libqt5webkit5-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,9 10 11 12,,,2025-09-04,RoQA; age-old and insecure package,https://simonbot-dev.github.io/package-locator/apt/libqt5webkit5-dev/
+libgconf2-4,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10,9,,,2023-08-05,"ROM; obsolete, no rdeps left",https://simonbot-dev.github.io/package-locator/apt/libgconf2-4/
+python-virtualenv,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2020-05-22,[auto-cruft] NBS (no longer built by python-virtualenv - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/python-virtualenv/
+wireguard-dkms,16.04 17.04 18.04 19.10 20.04 20.10 21.04 21.10 22.04,11,,,2022-08-20,"ROM; As noted in #991768, useless in bullseye, in mainline kernel since linux 5.6",https://simonbot-dev.github.io/package-locator/apt/wireguard-dkms/
+python3.10,21.04 21.10 22.04 22.10,,python3,python3,2024-04-05,3.12,https://simonbot-dev.github.io/package-locator/apt/python3.10/
+gksu,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,9,,,2018-03-21,RoM; RoQA; unmaintained,https://simonbot-dev.github.io/package-locator/apt/gksu/
+packer,16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,,,2023-08-21,ROM; license is changed to BUSL-1.1 (non-free),https://simonbot-dev.github.io/package-locator/apt/packer/
+php7.2-fpm,18.04 18.10 19.04,,php-fpm,php-fpm,2018-10-31,ROM; Obsoleted by PHP 7.3,https://simonbot-dev.github.io/package-locator/apt/php7.2-fpm/
+libpython3.10,21.04 21.10 22.04 22.10,,,,2024-04-05,3.12,https://simonbot-dev.github.io/package-locator/apt/libpython3.10/
+uv,26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/uv/
+libmysqlclient21,19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,,,,2026-07-23,"ROM; EOL upstream, superseded by mysql-9.7",https://simonbot-dev.github.io/package-locator/apt/libmysqlclient21/
+php7.2,18.04 18.10 19.04,,php,php,2018-10-31,ROM; Obsoleted by PHP 7.3,https://simonbot-dev.github.io/package-locator/apt/php7.2/
+grafana,16.04 16.10 17.04,,,,2018-10-09,RoQA; orphaned; outdated; RC-buggy,https://simonbot-dev.github.io/package-locator/apt/grafana/
+chromium-browser,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/chromium-browser/
+rocm,26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/rocm/
+libwebkitgtk-1.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10,9,,,2018-12-01,"RoM; RoQA; unmaintained, over 100 CVEs that won't be fixed",https://simonbot-dev.github.io/package-locator/apt/libwebkitgtk-1.0-0/
+tomcat10,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13,,,,,https://simonbot-dev.github.io/package-locator/apt/tomcat10/
+dotnet-sdk-7.0,22.04 22.10 23.04 23.10,,,,,"Will not be supported in the LTS, removed in favor of dotnet8; LP: #2044513",https://simonbot-dev.github.io/package-locator/apt/dotnet-sdk-7.0/
+php7.0-mbstring,16.04 16.10 17.04,9,php-mbstring,php-mbstring,2018-10-08,RoM; obsolete php version,https://simonbot-dev.github.io/package-locator/apt/php7.0-mbstring/
+postgresql-12,20.04 20.10,,postgresql,postgresql,2020-12-14,ROM; superseded by postgresql-13,https://simonbot-dev.github.io/package-locator/apt/postgresql-12/
+qt4-qmake,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2020-03-07,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/qt4-qmake/
+mongodb-clients,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9,,,2020-02-23,RoQA; rc-buggy; un-upgreadable due to license issues; not part of stable; preventing some py2rm work,https://simonbot-dev.github.io/package-locator/apt/mongodb-clients/
+golang-1.23,22.04 24.04 24.10 25.04 25.10 26.04,,,golang,2025-10-16,"RoST; eol upstream, not in trixie, security issues",https://simonbot-dev.github.io/package-locator/apt/golang-1.23/
+mongodb-server,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9,,,2020-02-23,RoQA; rc-buggy; un-upgreadable due to license issues; not part of stable; preventing some py2rm work,https://simonbot-dev.github.io/package-locator/apt/mongodb-server/
+php7.0,16.04 16.10 17.04,9,php,php,2018-10-08,RoM; obsolete php version,https://simonbot-dev.github.io/package-locator/apt/php7.0/
+python-qt4,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2019-12-23,"ROM; uses Qt 4, replaced with pyqt5",https://simonbot-dev.github.io/package-locator/apt/python-qt4/
+tomcat11,25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/tomcat11/
+perl-modules,14.04 14.10 15.04 15.10,,perl-modules-5.40,perl-modules-5.40,2016-01-18,RoQA; NBS,https://simonbot-dev.github.io/package-locator/apt/perl-modules/
+zig,25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/zig/
+sagemath,17.04 18.04 18.10 19.04 20.04 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12 testing unstable,,,,"Debian #1055732, ftbfs, removed in testing, remove rdeps brial and sagemath",https://simonbot-dev.github.io/package-locator/apt/sagemath/
+procs,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/procs/
+prelink,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10,,,2021-02-13,"ROM, dead upstream",https://simonbot-dev.github.io/package-locator/apt/prelink/
+heirloom-mailx,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,9,s-nail,s-nail,2017-10-01,"[auto-cruft] no longer built from source, no reverse dependencies",https://simonbot-dev.github.io/package-locator/apt/heirloom-mailx/
+letsencrypt,16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,certbot,certbot,2019-10-02,[auto-cruft] NBS (no longer built by python-certbot),https://simonbot-dev.github.io/package-locator/apt/letsencrypt/
+pgadmin3,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9 10,,,2020-05-17,ROM; obsolete and unmaintained,https://simonbot-dev.github.io/package-locator/apt/pgadmin3/
+python-certbot-nginx,17.04 17.10 18.04 18.10 19.04 19.10,9 10,python3-certbot-nginx,python3-certbot-nginx,2026-03-31,ROM; obsolete source package,https://simonbot-dev.github.io/package-locator/apt/python-certbot-nginx/
+perl-modules-5.30,20.04 20.10,,perl-modules-5.40,perl-modules-5.40,2021-12-21,[auto-cruft] NBS (no longer built by perl - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/perl-modules-5.30/
+ttf-liberation,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,9,fonts-liberation,fonts-liberation,2017-10-17,"[auto-cruft] no longer built from source, no reverse dependencies",https://simonbot-dev.github.io/package-locator/apt/ttf-liberation/
+squid3,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,squid,squid,2020-02-11,[auto-cruft] NBS (no longer built by squid - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/squid3/
+elasticsearch,15.04 15.10 16.04 16.10 17.04 17.10,,,,2018-03-11,ROM; NPOASR; unmaintained since ~2 years; security issues,https://simonbot-dev.github.io/package-locator/apt/elasticsearch/
+php5-cli,14.04 14.10 15.04 15.10,,php-cli,php-cli,2017-01-13,ROM; obsoleted by src:php7.0,https://simonbot-dev.github.io/package-locator/apt/php5-cli/
+mariadb-server-10.6,22.04 22.10 23.04,,mariadb-server,mariadb-server,2023-03-26,RoM; obsoleted by mariadb (10.11),https://simonbot-dev.github.io/package-locator/apt/mariadb-server-10.6/
+mysql-client-8.0,19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,,mysql-client,mariadb-client,2026-07-23,"ROM; EOL upstream, superseded by mysql-9.7",https://simonbot-dev.github.io/package-locator/apt/mysql-client-8.0/
+libmysqlclient18,14.04 14.10 15.04 15.10,,,,2017-01-31,ROM; Superseded by mysql-5.7,https://simonbot-dev.github.io/package-locator/apt/libmysqlclient18/
+android-tools-adb,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9 10,adb,adb,2022-11-01,ROM; replaced by android-platform-tools,https://simonbot-dev.github.io/package-locator/apt/android-tools-adb/
+golang-1.22-go,20.04 22.04 23.10 24.04 24.10,,golang-go,golang-go,2025-02-27,ROM; EOL; superseded by golang-1.23 & golang-1.24,https://simonbot-dev.github.io/package-locator/apt/golang-1.22-go/
+python3.10-dev,21.04 21.10 22.04 22.10,,python3-dev,python3-dev,2024-04-05,3.12,https://simonbot-dev.github.io/package-locator/apt/python3.10-dev/
+btrfs-tools,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04,9,btrfs-progs,btrfs-progs,2018-05-15,"[auto-cruft] NBS (no longer built by btrfs-progs, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/btrfs-tools/
+backintime-qt4,16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,9 10 11,backintime-qt,backintime-qt,2023-01-21,[auto-cruft] NBS (no longer built by backintime - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/backintime-qt4/
+libx264-163,22.04,,,,2022-07-07,"[auto-cruft] NBS (no longer built by x264, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libx264-163/
+php7.0-fpm,16.04 16.10 17.04,9,php-fpm,php-fpm,2018-10-08,RoM; obsolete php version,https://simonbot-dev.github.io/package-locator/apt/php7.0-fpm/
+libav-tools,14.04 14.10 15.04 16.04 16.10 17.04 17.10,9,ffmpeg,ffmpeg,2018-04-22,[auto-cruft] no longer built from source,https://simonbot-dev.github.io/package-locator/apt/libav-tools/
+python-software-properties,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,,,,2016-03-13,"[auto-cruft] no longer built from source, no reverse dependencies",https://simonbot-dev.github.io/package-locator/apt/python-software-properties/
+wireshark-gtk,14.04 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,,,2023-07-15,"[auto-cruft] NBS (no longer built by wireshark, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/wireshark-gtk/
+libqt4-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2020-03-07,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/libqt4-dev/
+php5-gd,14.04 14.10 15.04 15.10,,php-gd,php-gd,2017-01-13,ROM; obsoleted by src:php7.0,https://simonbot-dev.github.io/package-locator/apt/php5-gd/
+php5-mysql,14.04 14.10 15.04 15.10,,php-mysql,php-mysql,2017-01-13,ROM; obsoleted by src:php7.0,https://simonbot-dev.github.io/package-locator/apt/php5-mysql/
+libpoppler118,22.04,,,,2022-10-11,[auto-cruft] NBS (no longer built by poppler - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libpoppler118/
+libpython3.8,18.04 19.04 19.10 20.04 20.10,,,,2021-02-01,ROM; superseded by python3.9,https://simonbot-dev.github.io/package-locator/apt/libpython3.8/
+python3.8,18.04 19.04 19.10 20.04 20.10,,python3,python3,2021-02-01,ROM; superseded by python3.9,https://simonbot-dev.github.io/package-locator/apt/python3.8/
+mysql-workbench,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.10 21.10,9,,,2025-08-13,RoQA; rc-buggy,https://simonbot-dev.github.io/package-locator/apt/mysql-workbench/
+gcc-5,15.10 16.04 16.10 17.04 17.10 18.04 18.10,,gcc,gcc,2019-01-23,RoQA; old gcc version,https://simonbot-dev.github.io/package-locator/apt/gcc-5/
+lib32ncurses5,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04,9,,,2018-05-04,[auto-cruft] NBS (no longer built by ncurses),https://simonbot-dev.github.io/package-locator/apt/lib32ncurses5/
+qt5-default,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10,9 10,,,2020-10-29,"[auto-cruft] NBS (no longer built by qtbase-opensource-src, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/qt5-default/
+php5,14.04 14.10 15.04 15.10,,php,php,2017-01-13,ROM; obsoleted by src:php7.0,https://simonbot-dev.github.io/package-locator/apt/php5/
+python3-pyqt4,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2019-12-23,"ROM; uses Qt 4, replaced with pyqt5",https://simonbot-dev.github.io/package-locator/apt/python3-pyqt4/
+android-tools-fastboot,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9 10,fastboot,fastboot,2022-11-01,ROM; replaced by android-platform-tools,https://simonbot-dev.github.io/package-locator/apt/android-tools-fastboot/
+libreadline-gplv2-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10,9 10,,,2021-02-01,"RoQA; Unmaintained, orphaned, alternatives available",https://simonbot-dev.github.io/package-locator/apt/libreadline-gplv2-dev/
+ttf-ubuntu-font-family,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,10 11,fonts-ubuntu,fonts-ubuntu,2022-02-20,[auto-cruft] NBS (no longer built by fonts-ubuntu - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/ttf-ubuntu-font-family/
+php5-mcrypt,14.04 14.10 15.04 15.10,,php-mcrypt,php-mcrypt,2018-10-24,"[auto-cruft] no longer built from source, no reverse dependencies",https://simonbot-dev.github.io/package-locator/apt/php5-mcrypt/
+libicu60,18.04 18.10,,,,2019-02-02,[auto-cruft] NBS (no longer built by icu),https://simonbot-dev.github.io/package-locator/apt/libicu60/
+php5-curl,14.04 14.10 15.04 15.10,,php-curl,php-curl,2017-01-13,ROM; obsoleted by src:php7.0,https://simonbot-dev.github.io/package-locator/apt/php5-curl/
+postgresql-10,18.04 18.10,,postgresql,postgresql,2018-11-18,ROM; superseded by postgresql-11,https://simonbot-dev.github.io/package-locator/apt/postgresql-10/
+mongodb,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04,9,,,2020-02-23,RoQA; rc-buggy; un-upgreadable due to license issues; not part of stable; preventing some py2rm work,https://simonbot-dev.github.io/package-locator/apt/mongodb/
+tomcat8,14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10,9,tomcat11,tomcat11,2019-04-06,ROM; Replaced by tomcat9,https://simonbot-dev.github.io/package-locator/apt/tomcat8/
+libpng12-dev,14.04 14.10 15.04 15.10 16.04,,,,2016-05-13,RoQA; superseded by libpng1.6,https://simonbot-dev.github.io/package-locator/apt/libpng12-dev/
+rcconf,14.04 14.10 15.04 15.10 16.04,9 10 11 12,,,2025-05-24,"RoQA; RC buggy, unmaintained",https://simonbot-dev.github.io/package-locator/apt/rcconf/
+vim-gnome,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04,9,vim-gtk3,vim-gtk3,2019-08-23,[auto-cruft] NBS (no longer built by vim),https://simonbot-dev.github.io/package-locator/apt/vim-gnome/
+qt4-dev-tools,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2020-03-07,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/qt4-dev-tools/
+kdesudo,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,9,,,2017-09-10,ROM; Deprecated upstream and superseded by kdesu,https://simonbot-dev.github.io/package-locator/apt/kdesudo/
+sysv-rc-conf,14.04 14.10 15.04 15.10 16.04,9 10 11 12 13 testing unstable,,,,only useful for SysV init which is not supported,https://simonbot-dev.github.io/package-locator/apt/sysv-rc-conf/
+libssl1.0-dev,17.04 17.10 18.04 18.10,9,,,2019-03-02,RoQA; Obsoleted by OpenSSL 1.1,https://simonbot-dev.github.io/package-locator/apt/libssl1.0-dev/
+openjdk-7-jre,14.04 14.10 15.04 15.10,,openjdk-26-jre,openjdk-25-jre,2016-04-15,RoQA; superseded by openjdk-8; will maintained in experimental only,https://simonbot-dev.github.io/package-locator/apt/openjdk-7-jre/
+python3.6,16.10 17.04 17.10 18.04 18.10,,python3,python3,2019-03-30,superseded by python3.7,https://simonbot-dev.github.io/package-locator/apt/python3.6/
+apache2-mpm-prefork,14.04 14.10 15.04,,apache2,apache2,2015-07-05,[auto-cruft] NBS (no longer built by apache2),https://simonbot-dev.github.io/package-locator/apt/apache2-mpm-prefork/
+nagios3,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04,,nagios4,nagios4,2016-11-26,"ROM; unfixed security uploads, no maintainer upload since 2 years",https://simonbot-dev.github.io/package-locator/apt/nagios3/
+libgcrypt11,14.04 14.10,,,,2015-03-14,ROM; Superceded by libgcrypt20,https://simonbot-dev.github.io/package-locator/apt/libgcrypt11/
+php5-fpm,14.04 14.10 15.04 15.10,,php-fpm,php-fpm,2017-01-13,ROM; obsoleted by src:php7.0,https://simonbot-dev.github.io/package-locator/apt/php5-fpm/
+libicu55,15.10 16.04,,,,2017-01-26,[auto-cruft] NBS (no longer built by icu),https://simonbot-dev.github.io/package-locator/apt/libicu55/
+openjdk-7-jdk,14.04 14.10 15.04 15.10,,openjdk-26-jdk,openjdk-25-jdk,2016-04-15,RoQA; superseded by openjdk-8; will maintained in experimental only,https://simonbot-dev.github.io/package-locator/apt/openjdk-7-jdk/
+tomcat7,14.04 14.10 15.04 15.10 16.04 16.10,,tomcat11,tomcat11,2018-11-27,ROM; No longer used,https://simonbot-dev.github.io/package-locator/apt/tomcat7/
+openjdk-6-jdk,14.04 14.10 15.04 15.10,,openjdk-26-jdk,openjdk-25-jdk,2015-08-19,RoQA; only updated in experimental,https://simonbot-dev.github.io/package-locator/apt/openjdk-6-jdk/
+chromium-chromedriver,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/chromium-chromedriver/
+docker-compose-v2,20.04 22.04 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/docker-compose-v2/
+indicator-multiload,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/indicator-multiload/
+kubuntu-desktop,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/kubuntu-desktop/
+language-pack-de,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/language-pack-de/
+language-pack-en,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/language-pack-en/
+linux-headers-generic,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,linux-headers-amd64,,,https://simonbot-dev.github.io/package-locator/apt/linux-headers-generic/
+linux-tools-generic,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/linux-tools-generic/
+lubuntu-desktop,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/lubuntu-desktop/
+nvidia-driver-535,20.04 22.04 22.10 23.04 23.10 24.04 24.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-535/
+nvidia-driver-570,20.04 22.04 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-570/
+nvidia-driver-580,22.04 24.04 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-580/
+nvidia-prime,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/nvidia-prime/
+ubuntu-desktop,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/ubuntu-desktop/
+ubuntu-gnome-desktop,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/ubuntu-gnome-desktop/
+ubuntu-restricted-addons,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/ubuntu-restricted-addons/
+ubuntu-restricted-extras,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/ubuntu-restricted-extras/
+unity-tweak-tool,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/unity-tweak-tool/
+usb-creator-gtk,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/usb-creator-gtk/
+wiringpi,19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/wiringpi/
+xubuntu-desktop,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/xubuntu-desktop/
+zram-config,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/zram-config/
+auto-cpufreq,27.04,testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/auto-cpufreq/
+zellij,27.04,testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/zellij/
+golang-1.25,22.04 24.04 25.10 26.04,,,golang,2026-09-11,ROM; superseeded by golang-1.26 and golang-1.27,https://simonbot-dev.github.io/package-locator/apt/golang-1.25/
+indicator-cpufreq,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,,,,,"Unmaintained, Ubuntu specific, depends on deprecated cpufreq (lp: #2166676)",https://simonbot-dev.github.io/package-locator/apt/indicator-cpufreq/
+nvidia-driver-550,22.04 23.10 24.04 24.10 25.04 25.10 26.04,,,,,obsolete,https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-550/
+nvidia-driver-560,24.10 25.04 25.10 26.04,,,,,obsolete,https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-560/
+nvidia-driver-590,22.04 24.04 25.10 26.04,,,,,obsolete,https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-590/
+dotnet8,22.04 23.10 24.04 24.10 25.04 25.10,,dotnet10,,,Ubuntu LTS series should only include LTS dotnet versions (lp: #2131028),https://simonbot-dev.github.io/package-locator/apt/dotnet8/
+openjdk-24-jdk,24.10 25.04,,openjdk-26-jdk,openjdk-25-jdk,2025-10-23,RoQA; End of Life upstream,https://simonbot-dev.github.io/package-locator/apt/openjdk-24-jdk/
+cargo-1.80,20.04 22.04 24.04 24.10,,cargo,cargo,,"blocks libgit2 transition, see LP: #2095369",https://simonbot-dev.github.io/package-locator/apt/cargo-1.80/
+golang-1.22,20.04 22.04 23.10 24.04 24.10,,golang,golang,2025-02-27,ROM; EOL; superseded by golang-1.23 & golang-1.24,https://simonbot-dev.github.io/package-locator/apt/golang-1.22/
+libicu74,24.04 24.10,,,,,,https://simonbot-dev.github.io/package-locator/apt/libicu74/
+mysql-server-8.0,19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,,mysql-server,mariadb-server,2026-07-23,"ROM; EOL upstream, superseded by mysql-9.7",https://simonbot-dev.github.io/package-locator/apt/mysql-server-8.0/
+rustc-1.80,20.04 22.04 24.04 24.10,,rustc,rustc,,"blocks libgit2 transition, see LP: #2095369",https://simonbot-dev.github.io/package-locator/apt/rustc-1.80/
+golang-1.21,20.04 22.04 23.04 23.10 24.04,,golang,golang,2024-09-09,ROM; EOL; superseded by golang-1.22 & golang-1.23,https://simonbot-dev.github.io/package-locator/apt/golang-1.21/
+nvidia-driver-470,18.04 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,,nvidia-driver-595,,,lp#2080624,https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-470/
+nvidia-driver-510,18.04 20.04 21.10 22.04 22.10 23.04 23.10 24.04,,nvidia-driver-535,,,"already migrated in noble, see lp:#2049635",https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-510/
+nvidia-driver-515,18.04 20.04 21.10 22.04 22.10 23.04 23.10 24.04,,nvidia-driver-535,,,"already migrated in noble, see lp:#2049635",https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-515/
+nvidia-driver-525,18.04 20.04 22.04 22.10 23.04 23.10 24.04,,nvidia-driver-535,,,"already migrated in noble, see lp:#2049635",https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-525/
+ruby3.2,24.04,,ruby,ruby,2025-02-01,RoM,https://simonbot-dev.github.io/package-locator/apt/ruby3.2/
+clang-20,24.04 25.04 25.10 26.04 26.10 27.04,,,clang,,,https://simonbot-dev.github.io/package-locator/apt/clang-20/
+swiftlang,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/swiftlang/
+zig0.14,25.10 26.04 26.10,,,,,,https://simonbot-dev.github.io/package-locator/apt/zig0.14/
+golang-1.20,20.04 22.04 23.04 23.10,,golang,golang,2024-03-04,ROM; EOL; superseded by golang-1.21 & golang-1.22,https://simonbot-dev.github.io/package-locator/apt/golang-1.20/
+libappindicator-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10,,,2021-09-14,"RoQA; deprecated, no longer used",https://simonbot-dev.github.io/package-locator/apt/libappindicator-dev/
+nvidia-driver-545,22.04 23.10,,nvidia-driver-595,,,"obsolete, replaced by 550",https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-545/
+openjdk-19-jdk,22.10 23.04 23.10,,openjdk-26-jdk,openjdk-25-jdk,2024-10-21,RoQA; rc-buggy,https://simonbot-dev.github.io/package-locator/apt/openjdk-19-jdk/
+openjdk-20-jdk,22.10 23.04 23.10,,openjdk-26-jdk,openjdk-25-jdk,2025-05-24,RoQA; rc-buggy,https://simonbot-dev.github.io/package-locator/apt/openjdk-20-jdk/
+nvidia-driver-390,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,,nvidia-driver-595,,,EOL and obsolete; LP: #2035189,https://simonbot-dev.github.io/package-locator/apt/nvidia-driver-390/
+openjdk-18-jdk,21.10 22.04 22.10 23.04,,openjdk-26-jdk,openjdk-25-jdk,2023-07-28,ROM; superseded by new openjdk releases,https://simonbot-dev.github.io/package-locator/apt/openjdk-18-jdk/
+anbox,18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,10 11,,,2023-03-03,ROM; Upstream discontinued,https://simonbot-dev.github.io/package-locator/apt/anbox/
+python3.10-venv,21.04 21.10 22.04 22.10,,python3-venv,python3-venv,2024-04-05,3.12,https://simonbot-dev.github.io/package-locator/apt/python3.10-venv/
+ruby3.0,22.04 22.10,,ruby,ruby,2023-01-08,ROM; obsolete,https://simonbot-dev.github.io/package-locator/apt/ruby3.0/
+clang-12,20.04 21.04 21.10 22.04,,clang,clang,2022-10-05,ROM; Limit the number of llvm versions,https://simonbot-dev.github.io/package-locator/apt/clang-12/
+clang-format-12,20.04 21.04 21.10 22.04,,clang-format,clang-format,2022-10-05,ROM; Limit the number of llvm versions,https://simonbot-dev.github.io/package-locator/apt/clang-format-12/
+gazebo,20.10 21.04 21.10 22.04,11,,,2023-02-04,"ROM; old, unmaintained, FTBFS",https://simonbot-dev.github.io/package-locator/apt/gazebo/
+golang-1.18,18.04 20.04 22.04,,golang,golang,2023-02-08,RoQA; EOL,https://simonbot-dev.github.io/package-locator/apt/golang-1.18/
+golang-1.18-go,18.04 20.04 22.04,,golang-go,golang-go,2023-02-08,RoQA; EOL,https://simonbot-dev.github.io/package-locator/apt/golang-1.18-go/
+llvm-12,20.04 21.04 21.10 22.04,,llvm,llvm,2022-10-05,ROM; Limit the number of llvm versions,https://simonbot-dev.github.io/package-locator/apt/llvm-12/
+spyder3,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04,9 10 11,,,2022-04-21,[auto-cruft] NBS (no longer built by spyder - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/spyder3/
+libicu70,22.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/libicu70/
+libopencv-core4.5d,22.04,,,,2022-09-25,[auto-cruft] NBS (no longer built by opencv),https://simonbot-dev.github.io/package-locator/apt/libopencv-core4.5d/
+firefox-geckodriver,16.04 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,,firefox,,2026-01-17,[auto-cruft] remove outdated versions,https://simonbot-dev.github.io/package-locator/apt/firefox-geckodriver/
+gazebo9,18.04 18.10 19.10 20.04 20.10 21.04 21.10,10 11,,,2023-02-04,"ROM; old, unmaintained, FTBFS",https://simonbot-dev.github.io/package-locator/apt/gazebo9/
+openjdk-16-jdk,20.04 20.10 21.04 21.10,,openjdk-26-jdk,openjdk-25-jdk,2021-11-29,superseded by openjdk-17,https://simonbot-dev.github.io/package-locator/apt/openjdk-16-jdk/
+g++-7,17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04,10,g++,g++,2020-03-24,old version not used anymore,https://simonbot-dev.github.io/package-locator/apt/g++-7/
+gcc-7,17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04,10,gcc,gcc,2020-03-24,old version not used anymore,https://simonbot-dev.github.io/package-locator/apt/gcc-7/
+libboost1.71-dev,20.04 20.10 21.04,,libboost-dev,libboost-dev,2022-02-08,ROM; Outdated version,https://simonbot-dev.github.io/package-locator/apt/libboost1.71-dev/
+arduino-core,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10,9 10,arduino,arduino,2021-02-08,"ROM; arduino-core abandoned, melted into arduino",https://simonbot-dev.github.io/package-locator/apt/arduino-core/
+clang-10,18.04 20.04 20.10,,clang,clang,2021-02-01,ROM; Try to limit the number of llvm versions,https://simonbot-dev.github.io/package-locator/apt/clang-10/
+openjdk-14-jdk,19.10 20.10,,openjdk-26-jdk,openjdk-25-jdk,2021-02-01,ROM; superseded by openjdk-15,https://simonbot-dev.github.io/package-locator/apt/openjdk-14-jdk/
+python3.8-dev,18.04 19.04 19.10 20.04 20.10,,python3-dev,python3-dev,2021-02-01,ROM; superseded by python3.9,https://simonbot-dev.github.io/package-locator/apt/python3.8-dev/
+python3.8-venv,18.04 19.04 19.10 20.04 20.10,,python3-venv,python3-venv,2021-02-01,ROM; superseded by python3.9,https://simonbot-dev.github.io/package-locator/apt/python3.8-venv/
+solr-tomcat,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10,9 10,,,2021-12-05,[auto-cruft] NBS (no longer built by lucene-solr - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/solr-tomcat/
+clang-6.0,16.04 18.04 18.10 19.04 19.10 20.04,10,clang,clang,2020-05-27,"ROM; Less versions of llvm, the better",https://simonbot-dev.github.io/package-locator/apt/clang-6.0/
+libicu66,20.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/libicu66/
+libpython3.13-stdlib,24.10 25.04 25.10,13,,,2026-11-23,ROM; superseded by python3.14,https://simonbot-dev.github.io/package-locator/apt/libpython3.13-stdlib/
+dbus-daemon,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/dbus-daemon/
+python-opencv,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2020-10-31,[auto-cruft] NBS (no longer built by opencv),https://simonbot-dev.github.io/package-locator/apt/python-opencv/
+qt4-default,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10,9 10,,,2020-03-07,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/qt4-default/
+libpython3.13-dev,24.10 25.04 25.10,13,libpython3-dev,,2026-11-23,ROM; superseded by python3.14,https://simonbot-dev.github.io/package-locator/apt/libpython3.13-dev/
+login.defs,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/login.defs/
+command-not-found-data,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04,,,,,,https://simonbot-dev.github.io/package-locator/apt/command-not-found-data/
+emacs25,17.04 17.10 18.04 18.10 19.04,9 10,emacs-gtk,emacs-gtk,2019-11-20,[auto-cruft] NBS (no longer built by emacs - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/emacs25/
+libboost1.65-dev,18.04 18.10 19.04,,,,,obsoleted by boost1.67; LP: #1826265,https://simonbot-dev.github.io/package-locator/apt/libboost1.65-dev/
+libmysqlclient20,16.04 16.10 17.04 17.10 18.04 18.10 19.04,,,,2021-02-13,ROM; superseded by mysql-8.0,https://simonbot-dev.github.io/package-locator/apt/libmysqlclient20/
+mysql-client-5.7,16.04 16.10 17.04 17.10 18.04 18.10 19.04,,mysql-client,mariadb-client,2021-02-13,ROM; superseded by mysql-8.0,https://simonbot-dev.github.io/package-locator/apt/mysql-client-5.7/
+mysql-server-5.7,16.04 16.10 17.04 17.10 18.04 18.10 19.04,,mysql-server,mariadb-server,2021-02-13,ROM; superseded by mysql-8.0,https://simonbot-dev.github.io/package-locator/apt/mysql-server-5.7/
+dracut-install,23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/dracut-install/
+g++-4.8,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10,,g++,g++,2016-04-18,ROM; obsolete GCC version,https://simonbot-dev.github.io/package-locator/apt/g++-4.8/
+g++-5,15.10 16.04 16.10 17.04 17.10 18.04 18.10,,g++,g++,2019-01-23,RoQA; old gcc version,https://simonbot-dev.github.io/package-locator/apt/g++-5/
+libsframe1,23.10 24.04 24.10 25.04,13,,,2025-08-11,"[auto-cruft] NBS (no longer built by binutils, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libsframe1/
+libonnx1t64,24.04 24.10 25.04 25.10 26.04,13,,,2026-04-01,[auto-cruft] NBS (no longer built by onnx - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libonnx1t64/
+wtmpdb,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/wtmpdb/
+libgtk-4-media-gstreamer,21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,12 13,libgtk-4-1,,2026-01-17,[auto-cruft] NBS (no longer built by gtk4),https://simonbot-dev.github.io/package-locator/apt/libgtk-4-media-gstreamer/
+libselinux1-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13 unstable,libselinux-dev,,,,https://simonbot-dev.github.io/package-locator/apt/libselinux1-dev/
+lib32ncurses5-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04,9,lib32ncurses-dev,lib32ncurses-dev,2018-05-04,[auto-cruft] NBS (no longer built by ncurses),https://simonbot-dev.github.io/package-locator/apt/lib32ncurses5-dev/
+luit,24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/luit/
+grub-efi-amd64-unsigned,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/grub-efi-amd64-unsigned/
+gcr4,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gcr4/
+gdb-arm-none-eabi,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,9,gdb-multiarch,gdb-multiarch,2017-10-09,ROM; Functionality merged on gdb-multiarch,https://simonbot-dev.github.io/package-locator/apt/gdb-arm-none-eabi/
+openjdk-9-jdk,16.04 16.10 17.04 17.10,,openjdk-26-jdk,openjdk-25-jdk,2018-06-04,openjdk-10,https://simonbot-dev.github.io/package-locator/apt/openjdk-9-jdk/
+unetbootin,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10,,,,2017-09-10,RoQA; missed both jessie and stretch,https://simonbot-dev.github.io/package-locator/apt/unetbootin/
+libgcc-10-dev,20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,11,libgcc-16-dev,libgcc-14-dev,2024-07-28,"ROM: gcc-10-*, superseded by newer versions",https://simonbot-dev.github.io/package-locator/apt/libgcc-10-dev/
+libpython3.11-stdlib,22.04 22.10 23.04 23.10,12,,,2024-08-25,ROM; superseded by python3.12,https://simonbot-dev.github.io/package-locator/apt/libpython3.11-stdlib/
+perl-modules-5.40,25.04 25.10 26.04,13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/perl-modules-5.40/
+nm-connection-editor,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/nm-connection-editor/
+pipewire-alsa,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/pipewire-alsa/
+pipewire-audio,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/pipewire-audio/
+gnome-bluetooth-sendto,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gnome-bluetooth-sendto/
+nodejs-legacy,14.04 14.10 15.04 15.10 16.04 16.10 17.04,9,nodejs,nodejs,2017-11-19,RoQA; needs manual decruft,https://simonbot-dev.github.io/package-locator/apt/nodejs-legacy/
+upstart,14.04 14.10 15.04 15.10 16.04 16.10 17.04,,,,2016-01-11,RoQA; unmaintained,https://simonbot-dev.github.io/package-locator/apt/upstart/
+low-memory-monitor,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/low-memory-monitor/
+libpython3.11-dev,22.04 22.10 23.04 23.10,12,libpython3-dev,libpython3-dev,2024-08-25,ROM; superseded by python3.12,https://simonbot-dev.github.io/package-locator/apt/libpython3.11-dev/
+gnome-session-xsession,24.10 25.04,13,,,2026-01-16,[auto-cruft] NBS (no longer built by gnome-session - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/gnome-session-xsession/
+gnome-software-plugin-deb,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gnome-software-plugin-deb/
+user-session-migration,23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/user-session-migration/
+gnome-software-plugin-fwupd,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gnome-software-plugin-fwupd/
+tecla,23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/tecla/
+tinysparql,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/tinysparql/
+imagemagick-7.q16,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/imagemagick-7.q16/
+glycin-loaders,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/glycin-loaders/
+systemd-cryptsetup,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/systemd-cryptsetup/
+linux-sysctl-defaults,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/linux-sysctl-defaults/
+gnome-video-effects,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,,,2026-02-10,ROM; unmaintained and unused,https://simonbot-dev.github.io/package-locator/apt/gnome-video-effects/
+loupe,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/loupe/
+postgresql-9.5,16.04 16.10,,postgresql,postgresql,2016-12-20,superseded by postgresql-9.6,https://simonbot-dev.github.io/package-locator/apt/postgresql-9.5/
+gnome-snapshot,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gnome-snapshot/
+gnome-tour,23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gnome-tour/
+libstdc++-10-dev,20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,11,libstdc++-16-dev,libstdc++-14-dev,2024-07-28,"ROM: gcc-10-*, superseded by newer versions",https://simonbot-dev.github.io/package-locator/apt/libstdc++-10-dev/
+plasma5-integration,24.10 25.04 25.10 26.04,13,,,2026-04-08,"[auto-cruft] NBS (no longer built by plasma-integration, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/plasma5-integration/
+libnss-nisplus,20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,11 12 13,,,2026-06-03,"ROM; dead upstream, NIS+ not supported anymore by libnsl",https://simonbot-dev.github.io/package-locator/apt/libnss-nisplus/
+pnp.ids,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/pnp.ids/
+kpackagetool6,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kpackagetool6/
+imagemagick-6.q16,15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,9 10 11 12,imagemagick-7.q16,imagemagick-7.q16,2024-12-29,[auto-cruft] NBS (no longer built by imagemagick),https://simonbot-dev.github.io/package-locator/apt/imagemagick-6.q16/
+mesa-libgallium,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/mesa-libgallium/
+phonon4qt6,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/phonon4qt6/
+libpython2.7-stdlib,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,9 10 11,,,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/libpython2.7-stdlib/
+network-manager-applet,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/network-manager-applet/
+libproc2-0,23.04 23.10 24.04 24.10 25.04 25.10 26.04,12 13,,,2026-07-14,"[auto-cruft] NBS (no longer built by procps, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libproc2-0/
+kglobalacceld,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kglobalacceld/
+qdbus-qt6,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/qdbus-qt6/
+python3-pysimplesoap,14.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,9 10 11 12,,,2024-12-19,"RoQA; dead upstream, better alternative: zeep",https://simonbot-dev.github.io/package-locator/apt/python3-pysimplesoap/
+baloo6,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/baloo6/
+wayland-utils,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/wayland-utils/
+kgamma,14.04 14.10 15.04 15.10 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kgamma/
+libsodium23,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,10 11 12 13,,,2026-10-14,"[auto-cruft] NBS (no longer built by libsodium, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libsodium23/
+samba-ad-provision,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/samba-ad-provision/
+python3-software-properties,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/python3-software-properties/
+polkitd-pkla,23.10 24.04 24.10,12,polkitd,polkitd,2024-08-04,[auto-cruft] NBS (no longer built by policykit-1),https://simonbot-dev.github.io/package-locator/apt/polkitd-pkla/
+mariadb-plugin-provider-lz4,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/mariadb-plugin-provider-lz4/
+mariadb-plugin-provider-bzip2,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/mariadb-plugin-provider-bzip2/
+mariadb-plugin-provider-lzma,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/mariadb-plugin-provider-lzma/
+mariadb-plugin-provider-lzo,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/mariadb-plugin-provider-lzo/
+mariadb-plugin-provider-snappy,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/mariadb-plugin-provider-snappy/
+qemu-system-modules-opengl,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/qemu-system-modules-opengl/
+qemu-system-modules-spice,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/qemu-system-modules-spice/
+passt,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/passt/
+native-architecture,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/native-architecture/
+libclang-common-14-dev,22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,12,libclang-common-22-dev,libclang-common-22-dev,2026-05-26,ROM; Too many version of llvm,https://simonbot-dev.github.io/package-locator/apt/libclang-common-14-dev/
+libperl5.40,25.04 25.10 26.04,13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libperl5.40/
+usr-is-merged,22.10 23.04 23.10,12 13 testing unstable,base-files,,,"usrmerge transition in Ubuntu is done, this package is counterproductive; LP: #2051528",https://simonbot-dev.github.io/package-locator/apt/usr-is-merged/
+perl-modules-5.36,23.04 23.10,12,perl-modules-5.40,perl-modules-5.40,2024-01-22,[auto-cruft] NBS (no longer built by perl - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/perl-modules-5.36/
+libclang-rt-14-dev,23.04 23.10 24.04 24.10 25.04 25.10,12,libclang-rt-dev,libclang-rt-dev,2026-05-26,ROM; Too many version of llvm,https://simonbot-dev.github.io/package-locator/apt/libclang-rt-14-dev/
+terser,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/terser/
+libboost-serialization1.83-dev,24.04 24.10 25.04 25.10 26.04,13,,,2026-06-12,ROM; Superseded by boost1.90,https://simonbot-dev.github.io/package-locator/apt/libboost-serialization1.83-dev/
+libgav1-1,22.10 23.04 23.10 24.04 24.10 25.04 25.10,12 13,,,2025-12-29,"[auto-cruft] NBS (no longer built by libgav1, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libgav1-1/
+libboost-date-time1.83-dev,24.04 24.10 25.04 25.10 26.04,13,,,2026-06-12,ROM; Superseded by boost1.90,https://simonbot-dev.github.io/package-locator/apt/libboost-date-time1.83-dev/
+libboost-system-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,libboost-dev,,2026-07-14,[auto-cruft] NBS (no longer built by boost-defaults - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libboost-system-dev/
+libvidstab1.1,19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,10 11 12 13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libvidstab1.1/
+libnsl2,20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,11 12 13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libnsl2/
+libboost-regex1.83-dev,24.04 24.10 25.04 25.10 26.04,13,,,2026-06-12,ROM; Superseded by boost1.90,https://simonbot-dev.github.io/package-locator/apt/libboost-regex1.83-dev/
+samba-ad-dc,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/samba-ad-dc/
+libbluray2,17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,10 11 12 13,,,2026-01-16,[auto-cruft] NBS (no longer built by libbluray),https://simonbot-dev.github.io/package-locator/apt/libbluray2/
+libboost-system1.83-dev,24.04 24.10 25.04 25.10 26.04,13,,,2026-06-12,ROM; Superseded by boost1.90,https://simonbot-dev.github.io/package-locator/apt/libboost-system1.83-dev/
+software-properties-qt,18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/software-properties-qt/
+libtheora0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,,,2026-01-16,[auto-cruft] NBS (no longer built by libtheora),https://simonbot-dev.github.io/package-locator/apt/libtheora0/
+llvm-19,24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13,,,,,https://simonbot-dev.github.io/package-locator/apt/llvm-19/
+xapp-sn-watcher,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/xapp-sn-watcher/
+libudfread0,20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,11 12 13,,,2026-01-16,[auto-cruft] NBS (no longer built by libudfread),https://simonbot-dev.github.io/package-locator/apt/libudfread0/
+librubberband2,14.04 14.10 15.04 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/librubberband2/
+llvm-19-dev,24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13,,,,,https://simonbot-dev.github.io/package-locator/apt/llvm-19-dev/
+libpocketsphinx3,16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libpocketsphinx3/
+libopenexr-3-1-30,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,12 13,,,2026-08-07,"[auto-cruft] NBS (no longer built by openexr, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libopenexr-3-1-30/
+libx265-215,25.04 25.10 26.04,13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libx265-215/
+libsvtav1enc2,24.10 25.04 25.10 26.04,13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libsvtav1enc2/
+libgcc-11-dev,21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 unstable,,libgcc-14-dev,,,https://simonbot-dev.github.io/package-locator/apt/libgcc-11-dev/
+python3-jaraco.context,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/python3-jaraco.context/
+libexttextcat-2.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2026-06-03,"[auto-cruft] NBS (no longer built by libexttextcat, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libexttextcat-2.0-0/
+libfreetype6-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04,9 10 11 12,libfreetype-dev,libfreetype-dev,2023-12-20,[auto-cruft] NBS (no longer built by freetype),https://simonbot-dev.github.io/package-locator/apt/libfreetype6-dev/
+php8.2-readline,23.10,12,php-readline,php-readline,2025-03-17,ROM; replaced with php8.4,https://simonbot-dev.github.io/package-locator/apt/php8.2-readline/
+netavark,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/netavark/
+python3-autocommand,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/python3-autocommand/
+libaccountsservice0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2026-10-26,"[auto-cruft] NBS (no longer built by accountsservice, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libaccountsservice0/
+cgroupfs-mount,14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,,,2025-02-27,"RoQA; RC buggy, upstream=maintainer confirmed that it should be remove",https://simonbot-dev.github.io/package-locator/apt/cgroupfs-mount/
+aardvark-dns,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/aardvark-dns/
+librav1e0.7,24.10 25.04 25.10,13,,,2025-09-23,"[auto-cruft] NBS (no longer built by rust-rav1e, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/librav1e0.7/
+libpython2-stdlib,18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,10 11,,,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/libpython2-stdlib/
+khotkeys,15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12,,,2024-11-27,ROM; Replaced upstream by kglobalacceld,https://simonbot-dev.github.io/package-locator/apt/khotkeys/
+kgamma5,15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10 11 12,,kgamma,2025-01-24,ROM; Superseded by kgamma,https://simonbot-dev.github.io/package-locator/apt/kgamma5/
+perl-modules-5.32,21.04 21.10,11,perl-modules-5.40,perl-modules-5.40,2022-10-11,[auto-cruft] NBS (no longer built by perl - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/perl-modules-5.32/
+libgpgme11t64,24.04 24.10 25.04 25.10,13,,,2026-02-11,[auto-cruft] NBS (no longer built by gpgme1.0 - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libgpgme11t64/
+wsdd,22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/wsdd/
+e2fslibs,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04,9 10,libext2fs2t64,libext2fs2t64,2022-01-14,[auto-cruft] NBS (no longer built by e2fsprogs),https://simonbot-dev.github.io/package-locator/apt/e2fslibs/
+libunibreak6,24.10 25.04 25.10 26.04,13,,,2026-04-18,"[auto-cruft] NBS (no longer built by libunibreak, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libunibreak6/
+libsnmp40t64,24.04 24.10 25.04 25.10 26.04,13,,,2026-09-07,"[auto-cruft] NBS (no longer built by net-snmp, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libsnmp40t64/
+clang-tools-19,24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13,,,,,https://simonbot-dev.github.io/package-locator/apt/clang-tools-19/
+libsphinxbase3t64,24.04 24.10 25.04 25.10 26.04,13,,,2026-07-14,ROM; Obsolete,https://simonbot-dev.github.io/package-locator/apt/libsphinxbase3t64/
+enchant,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 26.10 27.04,9 10 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/enchant/
+libtheoraenc1,25.04 25.10,13,,,2026-01-16,[auto-cruft] NBS (no longer built by libtheora),https://simonbot-dev.github.io/package-locator/apt/libtheoraenc1/
+libtheoradec1,25.04 25.10,13,,,2026-01-16,[auto-cruft] NBS (no longer built by libtheora),https://simonbot-dev.github.io/package-locator/apt/libtheoradec1/
+libavutil59,24.10 25.04 25.10,13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libavutil59/
+libswresample5,24.10 25.04 25.10,13 unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/libswresample5/
+libntfs-3g89t64,24.04 24.10 25.04 25.10 26.04,13,,,2026-07-20,"[auto-cruft] NBS (no longer built by ntfs-3g, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libntfs-3g89t64/
+libraw23t64,24.04 24.10 25.04 25.10 26.04,13,,,2026-06-11,"[auto-cruft] NBS (no longer built by libraw, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libraw23t64/
+libreoffice-qt5,18.04 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,11 12 13,,,2025-08-10,"[auto-cruft] NBS (no longer built by libreoffice, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libreoffice-qt5/
+firmware-carl9170,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/firmware-carl9170/
+python3-mdurl,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/python3-mdurl/
+libplacebo349,24.10 25.04 25.10,13,,,2025-09-11,"[auto-cruft] NBS (no longer built by libplacebo, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libplacebo349/
+libzxing3,24.04 24.10 25.04 25.10 26.04,13,,,2026-12-07,"[auto-cruft] NBS (no longer built by zxing-cpp, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libzxing3/
+gnome-bluetooth,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12,gnome-bluetooth-sendto,gnome-bluetooth-sendto,2025-01-19,RoQA; successor available; leaf package,https://simonbot-dev.github.io/package-locator/apt/gnome-bluetooth/
+ntpsec-ntpdig,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/ntpsec-ntpdig/
+libpoppler147,25.04 25.10,13,,,2026-06-03,"[auto-cruft] NBS (no longer built by poppler, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libpoppler147/
+libgpgmepp6t64,24.04 24.10 25.04 25.10,13,,,2026-02-11,[auto-cruft] NBS (no longer built by gpgme1.0 - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libgpgmepp6t64/
+android-udev-rules,25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/android-udev-rules/
+libmono-2.0-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,mono-devel,,2025-11-19,[auto-cruft] NBS (no longer built by mono),https://simonbot-dev.github.io/package-locator/apt/libmono-2.0-dev/
+libmonosgen-2.0-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,mono-devel,,2025-11-19,"[auto-cruft] NBS (no longer built by mono, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libmonosgen-2.0-dev/
+gnome-classic-xsession,24.10 25.04,13,,,2026-01-16,[auto-cruft] NBS (no longer built by gnome-shell-extensions - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/gnome-classic-xsession/
+libyelp0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,,,2025-09-13,"[auto-cruft] NBS (no longer built by yelp, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libyelp0/
+libmono-cil-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,mono-devel,,2025-11-19,[auto-cruft] NBS (no longer built by mono - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libmono-cil-dev/
+kwallet6,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kwallet6/
+kded6,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kded6/
+kio6,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kio6/
+python3-pyasyncore,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/python3-pyasyncore/
+python3-fuse,18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,10 11 12 13,,,2026-02-03,"RoQA; unused, uses fuse 2",https://simonbot-dev.github.io/package-locator/apt/python3-fuse/
+golang-1.24-go,22.04 24.04 25.04 25.10 26.04,13,,,2026-04-24,"ROM; EOL, superseded by golang-1.25 and golang-1.26",https://simonbot-dev.github.io/package-locator/apt/golang-1.24-go/
+libgcc-8-dev,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,10,libgcc-16-dev,libgcc-14-dev,2021-02-13,ROM; superseded by gcc-9,https://simonbot-dev.github.io/package-locator/apt/libgcc-8-dev/
+libonnxruntime1.21,25.04 25.10,13,,,2026-01-17,"[auto-cruft] NBS (no longer built by onnxruntime, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libonnxruntime1.21/
+libmjpegutils-2.1-0t64,24.04 24.10 25.04 25.10,13,,,2026-01-06,"[auto-cruft] NBS (no longer built by mjpegtools, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libmjpegutils-2.1-0t64/
+libmpeg2encpp-2.1-0t64,24.04 24.10 25.04 25.10,13,,,2026-01-06,"[auto-cruft] NBS (no longer built by mjpegtools, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libmpeg2encpp-2.1-0t64/
+libmplex2-2.1-0t64,24.04 24.10 25.04 25.10,13,,,2026-01-06,"[auto-cruft] NBS (no longer built by mjpegtools, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libmplex2-2.1-0t64/
+libpoppler-cpp2,25.04 25.10,13,,,2026-06-03,"[auto-cruft] NBS (no longer built by poppler, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libpoppler-cpp2/
+libnewlib-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2026-05-04,[auto-cruft] NBS (no longer built by newlib - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libnewlib-dev/
+libdisplay-info2,24.10 25.04 25.10,13,,,2026-01-16,[auto-cruft] NBS (no longer built by libdisplay-info),https://simonbot-dev.github.io/package-locator/apt/libdisplay-info2/
+libassuan0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,9 10 11 12,,,2024-09-08,[auto-cruft] NBS (no longer built by libassuan),https://simonbot-dev.github.io/package-locator/apt/libassuan0/
+postgresql-common-dev,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/postgresql-common-dev/
+libxmlsec1t64,24.04 24.10 25.04,13,libxmlsec1-1,,2025-08-21,"[auto-cruft] NBS (no longer built by xmlsec1, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libxmlsec1t64/
+firebird-utils,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/firebird-utils/
+firebird4.0-utils,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/firebird4.0-utils/
+libjuh-java,18.04 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,11,,liblibreoffice-java,2021-10-20,ROM; NBS,https://simonbot-dev.github.io/package-locator/apt/libjuh-java/
+libjurt-java,18.04 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,11,,liblibreoffice-java,2021-10-20,ROM; NBS,https://simonbot-dev.github.io/package-locator/apt/libjurt-java/
+libridl-java,18.04 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,11,,liblibreoffice-java,2021-10-20,ROM; NBS,https://simonbot-dev.github.io/package-locator/apt/libridl-java/
+keepassxc-full,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/keepassxc-full/
+libpython2.7-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10,9 10 11,,,2022-12-27,RoQA; Obsolete,https://simonbot-dev.github.io/package-locator/apt/libpython2.7-dev/
+libpeas-1.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,libpeas-1.0-1,,2026-04-04,"[auto-cruft] NBS (no longer built by libpeas, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libpeas-1.0-0/
+libclutter-gtk-1.0-0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12 13,,,2025-11-23,ROM; unmaintained library,https://simonbot-dev.github.io/package-locator/apt/libclutter-gtk-1.0-0/
+libstdc++-11-dev,21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 unstable,,libstdc++-14-dev,,,https://simonbot-dev.github.io/package-locator/apt/libstdc++-11-dev/
+libapt-pkg6.0,20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,11 12,,,2024-03-27,"[auto-cruft] NBS (no longer built by apt, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libapt-pkg6.0/
+python3-fs,19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,10 11 12 13,,,2026-01-18,ROM; dead upstream; leaf pkg; RC-buggy,https://simonbot-dev.github.io/package-locator/apt/python3-fs/
+postgresql-client-15,23.04 23.10,12,postgresql-client,postgresql-client,2023-11-29,ROM; Superseded by postgresql-16,https://simonbot-dev.github.io/package-locator/apt/postgresql-client-15/
+python3-uc-micro,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/python3-uc-micro/
+libxmlsec1t64-nss,24.04 24.10 25.04,13,libxmlsec1-nss1,,2025-08-21,"[auto-cruft] NBS (no longer built by xmlsec1, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libxmlsec1t64-nss/
+libstdc++-arm-none-eabi-dev,22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,12 13,,,2026-04-29,[auto-cruft] NBS (no longer built by libstdc++-arm-none-eabi - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libstdc++-arm-none-eabi-dev/
+gnome-classic,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gnome-classic/
+libssh2-1,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libssh2-1t64,libssh2-1t64,2024-12-29,[auto-cruft] NBS (no longer built by libssh2),https://simonbot-dev.github.io/package-locator/apt/libssh2-1/
+libpython3.9-dev,20.04 20.10 21.04 21.10,11,libpython3-dev,libpython3-dev,2023-01-10,ROM; Obsoleted by python3.10 and python3.11,https://simonbot-dev.github.io/package-locator/apt/libpython3.9-dev/
+gfortran-14,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gfortran-14/
+xdg-desktop-portal-xapp,23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/xdg-desktop-portal-xapp/
+shiboken2,18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,10 11 12 13,shiboken6,,2026-05-20,ROM; leaf pkg; successor available,https://simonbot-dev.github.io/package-locator/apt/shiboken2/
+sntp,17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,10 11 12,ntpsec-ntpdig,ntpsec-ntpdig,2025-04-25,[auto-cruft] NBS (no longer built by ntpsec - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/sntp/
+libcurl3-gnutls,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libcurl3t64-gnutls,libcurl3t64-gnutls,2024-12-29,[auto-cruft] NBS (no longer built by curl),https://simonbot-dev.github.io/package-locator/apt/libcurl3-gnutls/
+libstdc++-8-dev,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10,10,libstdc++-16-dev,libstdc++-14-dev,2021-02-13,ROM; superseded by gcc-9,https://simonbot-dev.github.io/package-locator/apt/libstdc++-8-dev/
+gnome-online-accounts-gtk,24.04 24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gnome-online-accounts-gtk/
+libgfortran-10-dev,20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,11,libgfortran-16-dev,libgfortran-14-dev,2024-07-28,"ROM: gcc-10-*, superseded by newer versions",https://simonbot-dev.github.io/package-locator/apt/libgfortran-10-dev/
+libreoffice-style-tango,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,9 10,,,2020-10-31,[auto-cruft] NBS (no longer built by libreoffice - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libreoffice-style-tango/
+python3-numpy-dev,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/python3-numpy-dev/
+libpng16-16,16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libpng16-16t64,libpng16-16t64,2024-12-29,[auto-cruft] NBS (no longer built by libpng1.6),https://simonbot-dev.github.io/package-locator/apt/libpng16-16/
+libpsl5,16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libpsl5t64,libpsl5t64,2024-12-29,[auto-cruft] NBS (no longer built by libpsl),https://simonbot-dev.github.io/package-locator/apt/libpsl5/
+libhdf4-alt-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,libhdf4-dev,,2025-08-26,"[auto-cruft] NBS (no longer built by libhdf4, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libhdf4-alt-dev/
+glycin-thumbnailers,25.10 26.04 26.10 27.04,testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/glycin-thumbnailers/
+libefiboot1,17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libefiboot1t64,libefiboot1t64,2024-04-19,"[auto-cruft] NBS (no longer built by efivar, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libefiboot1/
+libefivar1,17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libefivar1t64,libefivar1t64,2024-04-19,"[auto-cruft] NBS (no longer built by efivar, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libefivar1/
+libext2fs2,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11 12,libext2fs2t64,libext2fs2t64,2024-04-27,[auto-cruft] NBS (no longer built by e2fsprogs - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libext2fs2/
+libgjs0g,17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,10 11 12 13,libgjs0,,2025-11-08,"[auto-cruft] NBS (no longer built by gjs, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libgjs0g/
+gnustep-multiarch,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gnustep-multiarch/
+libgdbm6,19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11 12,libgdbm6t64,libgdbm6t64,2024-04-29,[auto-cruft] NBS (no longer built by gdbm),https://simonbot-dev.github.io/package-locator/apt/libgdbm6/
+libgdbm-compat4,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11 12,libgdbm-compat4t64,libgdbm-compat4t64,2024-04-29,[auto-cruft] NBS (no longer built by gdbm),https://simonbot-dev.github.io/package-locator/apt/libgdbm-compat4/
+libcolorcorrect5,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04,10 11 12,,,2024-12-29,[auto-cruft] NBS (no longer built by plasma-workspace),https://simonbot-dev.github.io/package-locator/apt/libcolorcorrect5/
+systemd-userdbd,22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/systemd-userdbd/
+knotes,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,9 10 11 12,,,2024-12-06,ROM; Dead upstream,https://simonbot-dev.github.io/package-locator/apt/knotes/
+libcdt5,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,,,2025-12-17,"[auto-cruft] NBS (no longer built by graphviz, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libcdt5/
+libcgraph6,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,,,2025-12-17,"[auto-cruft] NBS (no longer built by graphviz, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libcgraph6/
+qemu-efi-arm,17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,10 11 12 13,,,2026-01-16,[auto-cruft] NBS (no longer built by edk2 - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/qemu-efi-arm/
+python3-pytz,25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/python3-pytz/
+kalendarac,25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kalendarac/
+libgvc6,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,9 10 11 12 13,,,2025-12-17,"[auto-cruft] NBS (no longer built by graphviz, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libgvc6/
+liblab-gamut1,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,10 11 12 13,,,2025-12-17,"[auto-cruft] NBS (no longer built by graphviz, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/liblab-gamut1/
+libogdi-dev,19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,11 12 13,,,2025-08-25,"ROM; Dead upstream, no longer required for gdal",https://simonbot-dev.github.io/package-locator/apt/libogdi-dev/
+kdoctools6,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/kdoctools6/
+libtirpc3,19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,10 11 12,libtirpc3t64,libtirpc3t64,2024-04-29,[auto-cruft] NBS (no longer built by libtirpc),https://simonbot-dev.github.io/package-locator/apt/libtirpc3/
+gweather-locations,27.04,testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/gweather-locations/
+libgnome-desktop-3-20t64,24.04 24.10 25.04 25.10 26.04,13,,,2026-08-05,"[auto-cruft] NBS (no longer built by gnome-desktop, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libgnome-desktop-3-20t64/
+frameworkintegration6,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/frameworkintegration6/
+libnpth0,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libnpth0t64,libnpth0t64,2024-03-17,"[auto-cruft] NBS (no longer built by npth, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libnpth0/
+libjs-async,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04,9 10 11 12,node-async,node-async,2024-12-29,[auto-cruft] NBS (no longer built by node-async - based on source metadata),https://simonbot-dev.github.io/package-locator/apt/libjs-async/
+bluez-utils,14.04 14.10 15.04,,bluetooth,bluetooth,2014-07-21,[auto-cruft] no longer built from source,https://simonbot-dev.github.io/package-locator/apt/bluez-utils/
+libc-client2007e-dev,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10 26.04,9 10 11 12,,,2025-09-30,"RoQA; rc-buggy, upstream vanished, not in trixie",https://simonbot-dev.github.io/package-locator/apt/libc-client2007e-dev/
+libhogweed6,20.10 21.04 21.10 22.04 22.10 23.04 23.10,11 12,libhogweed6t64,libhogweed6t64,2024-12-29,[auto-cruft] NBS (no longer built by nettle),https://simonbot-dev.github.io/package-locator/apt/libhogweed6/
+libnettle8,20.10 21.04 21.10 22.04 22.10 23.04 23.10,11 12,libnettle8t64,libnettle8t64,2024-12-29,[auto-cruft] NBS (no longer built by nettle),https://simonbot-dev.github.io/package-locator/apt/libnettle8/
+ruby3.3,24.10 25.04 25.10 26.04 26.10 27.04,13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/ruby3.3/
+kmailtransport-akonadi,18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10,10 11 12,,,2024-12-28,"[auto-cruft] NBS (no longer built by kmailtransport, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/kmailtransport-akonadi/
+libuv1,15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11 12,libuv1t64,libuv1t64,2024-05-15,[auto-cruft] NBS (no longer built by libuv1),https://simonbot-dev.github.io/package-locator/apt/libuv1/
+libgcc-6-dev,16.10 17.04 17.10 18.04 18.10 19.04,9,libgcc-16-dev,libgcc-14-dev,2019-02-07,RoQA; old gcc version,https://simonbot-dev.github.io/package-locator/apt/libgcc-6-dev/
+libmozjs-128-0,24.10 25.04 25.10 26.04,13,,,2026-06-23,"ROM; unmaintained upstream, superseded by mozjs140",https://simonbot-dev.github.io/package-locator/apt/libmozjs-128-0/
+libpkgconf3,20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10 24.04 24.10 25.04 25.10,11 12 13,,,2026-02-23,"[auto-cruft] NBS (no longer built by pkgconf, no reverse dependencies)",https://simonbot-dev.github.io/package-locator/apt/libpkgconf3/
+python3-contourpy,23.04 23.10 24.04 24.10 25.04 25.10 26.04 26.10 27.04,12 13 testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/python3-contourpy/
+gnome-online-miners,14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 19.10 20.04 20.10 21.04 21.10 22.04 22.10 23.04 23.10,9 10 11,,,2024-01-14,RoM; unmaintained and unused,https://simonbot-dev.github.io/package-locator/apt/gnome-online-miners/
+network-manager-tui,26.10 27.04,testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/network-manager-tui/
+systemd-tpm,26.10 27.04,testing unstable,,,,,https://simonbot-dev.github.io/package-locator/apt/systemd-tpm/
+perl-modules-5.28,19.04 19.10,10,perl-modules-5.40,perl-modules-5.40,2019-10-08,[auto-cruft] NBS (no longer built by perl),https://simonbot-dev.github.io/package-locator/apt/perl-modules-5.28/
+g++-16,26.04 26.10 27.04,testing unstable,,g++,,,https://simonbot-dev.github.io/package-locator/apt/g++-16/
+php8.4-imagick,25.04 25.10,13 unstable,php-imagick,,,,https://simonbot-dev.github.io/package-locator/apt/php8.4-imagick/

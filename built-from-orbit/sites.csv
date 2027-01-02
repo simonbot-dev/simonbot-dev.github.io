@@ -1,0 +1,118 @@
+name,type,country,latitude,longitude,frame_km,first_picture,newest_picture,pictures,page
+The Line,New city,Saudi Arabia,28.0792,35.2204,16,2017-12-17,2026-12-10,10,https://simonbot-dev.github.io/built-from-orbit/the-line/
+SpaceX Starbase,Factory,United States,25.9873,-97.17,5,2017-11-28,2026-12-26,10,https://simonbot-dev.github.io/built-from-orbit/starbase/
+Forest City,New land,Malaysia,1.3358,103.587,5,2017-06-30,2026-08-17,10,https://simonbot-dev.github.io/built-from-orbit/forest-city/
+Jeddah Tower,New city,Saudi Arabia,21.7357,39.0825,4,2017-01-12,2026-12-03,10,https://simonbot-dev.github.io/built-from-orbit/jeddah-tower/
+Egypt's New Capital,New city,Egypt,30.005,31.74,14,2017-12-15,2026-12-13,10,https://simonbot-dev.github.io/built-from-orbit/egypt-capital/
+Stargate Abilene,Data center,United States,32.4973,-99.78,5,2017-12-14,2026-12-12,10,https://simonbot-dev.github.io/built-from-orbit/stargate-abilene/
+Grand Ethiopian Renaissance Dam,Dam,Ethiopia,11.215,35.0946,11,2017-12-21,2026-12-14,10,https://simonbot-dev.github.io/built-from-orbit/gerd/
+Meta Hyperion,Data center,United States,32.51,-91.6375,7,2017-10-16,2026-12-18,10,https://simonbot-dev.github.io/built-from-orbit/hyperion/
+Fehmarnbelt tunnel,"Bridge, tunnel or canal",Denmark,54.6478,11.3822,6,2018-07-24,2026-10-22,10,https://simonbot-dev.github.io/built-from-orbit/fehmarnbelt/
+Khavda Renewable Energy Park,Solar park,India,24.08,69.42,22,2019-12-25,2026-12-15,8,https://simonbot-dev.github.io/built-from-orbit/khavda/
+Palm Jebel Ali,New land,United Arab Emirates,25.012,54.985,10,2017-12-20,2026-12-28,10,https://simonbot-dev.github.io/built-from-orbit/palm-jebel-ali/
+Oxagon,Port,Saudi Arabia,27.5684,35.545,8,2017-12-09,2026-12-17,10,https://simonbot-dev.github.io/built-from-orbit/oxagon/
+Tesla Gigafactory Berlin,Factory,Germany,52.398,13.795,5,2017-09-29,2026-12-01,11,https://simonbot-dev.github.io/built-from-orbit/giga-berlin/
+"Texcoco airport, cancelled",Airport,Mexico,19.5208,-98.995,11,2017-01-07,2026-12-26,10,https://simonbot-dev.github.io/built-from-orbit/texcoco/
+Tesla Gigafactory Texas,Factory,United States,30.222,-97.617,5,2017-12-01,2026-12-11,10,https://simonbot-dev.github.io/built-from-orbit/giga-texas/
+Long Thanh airport,Airport,Vietnam,10.775,107.0409,9,2018-03-04,2026-12-12,8,https://simonbot-dev.github.io/built-from-orbit/long-thanh/
+Qiddiya City,Resort or park,Saudi Arabia,24.5889,46.3235,8,2017-11-27,2026-12-10,10,https://simonbot-dev.github.io/built-from-orbit/qiddiya/
+TSMC Arizona,Chip factory,United States,33.7777,-112.16,5,2017-07-02,2026-12-27,11,https://simonbot-dev.github.io/built-from-orbit/tsmc-arizona/
+Xiong'an,New city,China,39.045,115.98,16,2017-06-07,2026-12-02,11,https://simonbot-dev.github.io/built-from-orbit/xiongan/
+Al Maktoum airport,Airport,United Arab Emirates,24.9,55.16,12,2017-01-04,2026-12-23,9,https://simonbot-dev.github.io/built-from-orbit/al-maktoum/
+Ocean Flower Island,New land,China,19.655,109.165,7,2018-03-19,2026-10-03,9,https://simonbot-dev.github.io/built-from-orbit/ocean-flower/
+Arkadag,New city,Turkmenistan,38.06,58.0746,7,2017-07-16,2026-12-26,11,https://simonbot-dev.github.io/built-from-orbit/arkadag/
+The Red Sea resorts,Resort or park,Saudi Arabia,25.545,36.76,9,2017-12-14,2026-12-29,10,https://simonbot-dev.github.io/built-from-orbit/red-sea/
+Dubai Solar Park,Solar park,United Arab Emirates,24.74,55.4038,14,2017-12-30,2026-12-28,10,https://simonbot-dev.github.io/built-from-orbit/dubai-solar/
+Istanbul Airport,Airport,Turkey,41.27,28.74,12,2018-07-17,2026-12-17,10,https://simonbot-dev.github.io/built-from-orbit/istanbul-airport/
+Dalian Jinzhouwan airport,Airport,China,39.11,121.61,10,2018-08-25,2026-12-01,10,https://simonbot-dev.github.io/built-from-orbit/dalian-airport/
+Talatan Solar Park,Solar park,China,36.15,100.55,20,2017-07-15,2026-12-02,11,https://simonbot-dev.github.io/built-from-orbit/talatan/
+Garzweiler mine,Mine,Germany,51.0699,6.47,10,2017-10-15,2026-11-24,11,https://simonbot-dev.github.io/built-from-orbit/garzweiler/
+Tuas mega port,Port,Singapore,1.235,103.62,9,2017-06-30,2026-08-17,10,https://simonbot-dev.github.io/built-from-orbit/tuas-port/
+Beijing Daxing Airport,Airport,China,39.51,116.41,10,2018-05-28,2026-12-04,10,https://simonbot-dev.github.io/built-from-orbit/daxing/
+Hinkley Point C,Nuclear power plant,United Kingdom,51.206,-3.14,4,2017-01-05,2026-11-29,10,https://simonbot-dev.github.io/built-from-orbit/hinkley-point-c/
+El Dabaa nuclear power plant,Nuclear power plant,Egypt,31.0511,28.501,6,2019-11-26,2026-12-26,8,https://simonbot-dev.github.io/built-from-orbit/el-dabaa/
+Amazon Project Rainier,Data center,United States,41.6895,-86.4681,6,2017-09-23,2026-12-12,11,https://simonbot-dev.github.io/built-from-orbit/project-rainier/
+Akkuyu nuclear power plant,Nuclear power plant,Turkey,36.144,33.541,4,2017-07-18,2026-11-05,11,https://simonbot-dev.github.io/built-from-orbit/akkuyu/
+Tesla Gigafactory Shanghai,Factory,China,30.8742,121.7708,4,2017-12-20,2026-12-20,10,https://simonbot-dev.github.io/built-from-orbit/giga-shanghai/
+xAI Colossus 2,Data center,United States,34.99,-90.0355,4,2017-10-13,2026-12-25,11,https://simonbot-dev.github.io/built-from-orbit/colossus-2/
+Tulum Airport,Airport,Mexico,20.1724,-87.6586,8,2017-12-13,2026-12-19,10,https://simonbot-dev.github.io/built-from-orbit/tulum-airport/
+Western Sydney airport,Airport,Australia,-33.888,150.7112,7,2017-09-07,2026-12-29,11,https://simonbot-dev.github.io/built-from-orbit/western-sydney/
+"New Manila airport, Bulacan",Airport,Philippines,14.735,120.8666,10,2017-04-03,2026-11-17,10,https://simonbot-dev.github.io/built-from-orbit/new-manila-airport/
+Ain Sokhna port,Port,Egypt,29.6564,32.36,8,2017-11-05,2026-11-15,10,https://simonbot-dev.github.io/built-from-orbit/sokhna/
+"Noida airport, Jewar",Airport,India,28.175,77.61,8,2017-01-20,2026-12-09,10,https://simonbot-dev.github.io/built-from-orbit/noida-airport/
+Xiamen Xiang'an Airport,Airport,China,24.54,118.36,9,2018-12-20,2026-11-30,9,https://simonbot-dev.github.io/built-from-orbit/xiamen-airport/
+The Ellinikon,New city,Greece,37.89,23.7322,5,2018-08-14,2026-12-17,10,https://simonbot-dev.github.io/built-from-orbit/ellinikon/
+Navi Mumbai airport,Airport,India,18.993,73.07,7,2017-12-14,2026-12-12,10,https://simonbot-dev.github.io/built-from-orbit/navi-mumbai/
+Microsoft Fairwater,Data center,United States,42.6781,-87.916,5,2017-09-23,2026-11-15,11,https://simonbot-dev.github.io/built-from-orbit/fairwater/
+Lynetteholm,New land,Denmark,55.706,12.626,6,2018-07-04,2026-11-21,10,https://simonbot-dev.github.io/built-from-orbit/lynetteholm/
+Intel Ohio One,Chip factory,United States,40.1173,-82.717,5,2017-09-27,2026-12-09,11,https://simonbot-dev.github.io/built-from-orbit/intel-ohio/
+Rogun Dam,Dam,Tajikistan,38.68,69.77,8,2017-06-21,2026-11-26,11,https://simonbot-dev.github.io/built-from-orbit/rogun-dam/
+Bhadla Solar Park,Solar park,India,27.5192,71.9322,13,2017-11-22,2026-12-15,10,https://simonbot-dev.github.io/built-from-orbit/bhadla/
+Dangote refinery,Refinery or gas terminal,Nigeria,6.455,4.0016,8,2018-12-27,2026-12-20,8,https://simonbot-dev.github.io/built-from-orbit/dangote/
+Marker Wadden,New land,Netherlands,52.585,5.37,7,2017-11-17,2026-11-24,11,https://simonbot-dev.github.io/built-from-orbit/marker-wadden/
+Techo airport,Airport,Cambodia,11.36,104.9237,8,2017-10-28,2026-12-20,10,https://simonbot-dev.github.io/built-from-orbit/techo-airport/
+Hyundai Metaplant,Factory,United States,32.16,-81.4526,6,2017-12-10,2026-12-18,10,https://simonbot-dev.github.io/built-from-orbit/hyundai-metaplant/
+New Alamein,New city,Egypt,30.8416,28.965,8,2018-09-04,2026-12-11,9,https://simonbot-dev.github.io/built-from-orbit/new-alamein/
+Julius Nyerere dam,Dam,Tanzania,-7.8,37.85,14,2017-07-15,2026-02-13,9,https://simonbot-dev.github.io/built-from-orbit/nyerere-dam/
+"Yumeshima, Osaka",New land,Japan,34.65,135.3877,4,2017-04-04,2026-12-22,11,https://simonbot-dev.github.io/built-from-orbit/yumeshima/
+Baihetan Dam,Dam,China,27.2146,102.9,12,2017-01-20,2026-12-11,10,https://simonbot-dev.github.io/built-from-orbit/baihetan/
+BlueOval City,Factory,United States,35.423,-89.42,5,2017-12-12,2026-12-20,11,https://simonbot-dev.github.io/built-from-orbit/blueoval-city/
+Felipe Ángeles Airport,Airport,Mexico,19.745,-99.02,9,2017-12-08,2026-12-06,10,https://simonbot-dev.github.io/built-from-orbit/felipe-angeles/
+Sizewell C,Nuclear power plant,United Kingdom,52.2238,1.612,4,2018-07-16,2026-12-31,10,https://simonbot-dev.github.io/built-from-orbit/sizewell-c/
+Sanya Hongtangwan airport,Airport,China,18.2881,109.2682,7,2017-12-19,2026-12-22,10,https://simonbot-dev.github.io/built-from-orbit/sanya/
+Vistula Spit canal,"Bridge, tunnel or canal",Poland,54.355,19.3161,5,2017-08-14,2026-11-15,11,https://simonbot-dev.github.io/built-from-orbit/vistula-spit/
+"Hong Kong airport, third runway",Airport,Hong Kong,22.315,113.93,9,2018-03-11,2026-12-14,9,https://simonbot-dev.github.io/built-from-orbit/hong-kong-airport/
+Eko Atlantic,New land,Nigeria,6.412,3.415,5,2017-11-17,2026-12-10,9,https://simonbot-dev.github.io/built-from-orbit/eko-atlantic/
+Samsung Taylor,Chip factory,United States,30.5398,-97.4496,5,2017-12-21,2026-12-19,10,https://simonbot-dev.github.io/built-from-orbit/samsung-taylor/
+Hulhumalé,New land,Maldives,4.215,73.5432,7,2020-01-02,2026-12-26,7,https://simonbot-dev.github.io/built-from-orbit/hulhumale/
+Hambach mine,Mine,Germany,50.915,6.51,11,2017-10-15,2026-11-24,11,https://simonbot-dev.github.io/built-from-orbit/hambach/
+Manila Bay reclamation,New land,Philippines,14.5372,120.965,8,2017-04-13,2026-11-17,10,https://simonbot-dev.github.io/built-from-orbit/manila-bay/
+Chinchero airport,Airport,Peru,-13.4037,-72.0652,6,2017-08-08,2026-09-25,10,https://simonbot-dev.github.io/built-from-orbit/chinchero/
+Port City Colombo,New land,Sri Lanka,6.937,79.8327,5,2017-12-07,2026-11-30,10,https://simonbot-dev.github.io/built-from-orbit/colombo-port-city/
+King Salman Park,Resort or park,Saudi Arabia,24.714,46.725,7,2017-12-17,2026-12-20,10,https://simonbot-dev.github.io/built-from-orbit/king-salman-park/
+Thacker Pass lithium mine,Mine,United States,41.7054,-118.0328,6,2017-07-31,2026-12-16,11,https://simonbot-dev.github.io/built-from-orbit/thacker-pass/
+Dubai Islands,New land,United Arab Emirates,25.3072,55.306,8,2019-10-31,2026-12-23,8,https://simonbot-dev.github.io/built-from-orbit/dubai-islands/
+Shenzhen to Zhongshan link,"Bridge, tunnel or canal",China,22.5645,113.7603,10,2017-10-27,2026-11-29,10,https://simonbot-dev.github.io/built-from-orbit/shenzhen-link/
+Chancay megaport,Port,Peru,-11.594,-77.275,5,2017-06-13,2026-12-23,10,https://simonbot-dev.github.io/built-from-orbit/chancay-port/
+Gordie Howe Bridge,"Bridge, tunnel or canal",United States,42.288,-83.098,4,2017-05-15,2026-12-09,11,https://simonbot-dev.github.io/built-from-orbit/gordie-howe-bridge/
+SK hynix Yongin,Chip factory,South Korea,37.1464,127.3179,6,2017-06-12,2026-12-27,11,https://simonbot-dev.github.io/built-from-orbit/yongin/
+Amaravati,New city,India,16.515,80.515,12,2017-02-10,2026-12-10,10,https://simonbot-dev.github.io/built-from-orbit/amaravati/
+HS2 Interchange station,"Bridge, tunnel or canal",United Kingdom,52.452,-1.7013,5,2017-03-26,2026-12-19,11,https://simonbot-dev.github.io/built-from-orbit/hs2-interchange/
+IJburg and Strandeiland,New land,Netherlands,52.3567,5.02,5,2017-11-07,2026-11-24,11,https://simonbot-dev.github.io/built-from-orbit/ijburg/
+Polavaram dam,Dam,India,17.285,81.65,8,2017-12-22,2026-12-10,10,https://simonbot-dev.github.io/built-from-orbit/polavaram/
+"Silicon Island, Penang",New land,Malaysia,5.2647,100.2623,6,2017-12-28,2026-11-08,11,https://simonbot-dev.github.io/built-from-orbit/silicon-island/
+Vizhinjam port,Port,India,8.37,76.995,5,2017-02-03,2026-12-23,10,https://simonbot-dev.github.io/built-from-orbit/vizhinjam/
+Samsung Pyeongtaek,Chip factory,South Korea,37.0335,127.0534,4,2017-01-03,2026-12-27,11,https://simonbot-dev.github.io/built-from-orbit/pyeongtaek/
+Site C dam,Dam,Canada,56.195,-120.91,9,2017-08-04,2026-11-17,11,https://simonbot-dev.github.io/built-from-orbit/site-c-dam/
+"Changi Airport, Terminal 5",Airport,Singapore,1.335,104.0181,8,2018-05-06,2026-08-22,9,https://simonbot-dev.github.io/built-from-orbit/changi-t5/
+Northvolt Ett,Factory,Sweden,64.7383,21.095,4,2017-07-01,2026-10-20,11,https://simonbot-dev.github.io/built-from-orbit/skelleftea/
+Scout Motors plant,Factory,United States,34.1995,-80.9963,5,2017-09-26,2026-12-28,10,https://simonbot-dev.github.io/built-from-orbit/scout-motors/
+Padma Bridge,"Bridge, tunnel or canal",Bangladesh,23.445,90.26,9,2017-01-02,2026-12-16,10,https://simonbot-dev.github.io/built-from-orbit/padma-bridge/
+Micron New York,Chip factory,United States,43.1916,-76.1585,5,2017-10-03,2026-11-20,11,https://simonbot-dev.github.io/built-from-orbit/micron-clay/
+Patimban port,Port,Indonesia,-6.225,107.9082,7,2017-09-29,2026-11-03,10,https://simonbot-dev.github.io/built-from-orbit/patimban/
+Saemangeum,New land,South Korea,35.8,126.58,22,2017-09-25,2026-11-22,11,https://simonbot-dev.github.io/built-from-orbit/saemangeum/
+LNG Canada,Refinery or gas terminal,Canada,54.0127,-128.69,6,2017-09-05,2026-11-22,11,https://simonbot-dev.github.io/built-from-orbit/lng-canada/
+Grand Faw Port,Port,Iraq,29.885,48.4577,13,2017-01-16,2026-12-22,10,https://simonbot-dev.github.io/built-from-orbit/grand-faw/
+Micron Boise,Chip factory,United States,43.527,-116.1439,5,2017-07-11,2026-12-06,11,https://simonbot-dev.github.io/built-from-orbit/micron-boise/
+Plaquemines LNG,Refinery or gas terminal,United States,29.5973,-89.8831,5,2017-11-24,2026-12-17,10,https://simonbot-dev.github.io/built-from-orbit/plaquemines-lng/
+Mumbai Coastal Road,"Bridge, tunnel or canal",India,18.9823,72.8092,5,2017-02-02,2026-12-12,10,https://simonbot-dev.github.io/built-from-orbit/mumbai-coastal-road/
+Texas Instruments Sherman,Chip factory,United States,33.5571,-96.615,4,2017-07-06,2026-12-26,11,https://simonbot-dev.github.io/built-from-orbit/ti-sherman/
+BMW Debrecen,Factory,Hungary,47.575,21.522,5,2017-07-24,2026-12-26,11,https://simonbot-dev.github.io/built-from-orbit/bmw-debrecen/
+Chengdu Tianfu Airport,Airport,China,30.31,104.44,10,2017-06-06,2026-12-31,10,https://simonbot-dev.github.io/built-from-orbit/tianfu/
+Panasonic De Soto,Factory,United States,38.9372,-95,4,2017-07-06,2026-12-19,11,https://simonbot-dev.github.io/built-from-orbit/panasonic-kansas/
+Rio Grande LNG,Refinery or gas terminal,United States,26.0245,-97.254,5,2017-11-28,2026-12-21,10,https://simonbot-dev.github.io/built-from-orbit/rio-grande-lng/
+CP2 LNG,Refinery or gas terminal,United States,29.7828,-93.3224,5,2017-11-10,2026-12-23,10,https://simonbot-dev.github.io/built-from-orbit/cp2-lng/
+Paks II nuclear power plant,Nuclear power plant,Hungary,46.5818,18.8526,4,2017-08-01,2026-12-26,11,https://simonbot-dev.github.io/built-from-orbit/paks/
+"Shenzhen airport, third runway",Airport,China,22.63,113.8,9,2017-12-01,2026-11-29,10,https://simonbot-dev.github.io/built-from-orbit/shenzhen-airport/
+Tung Chung New Town,New land,Hong Kong,22.3,113.955,4,2018-03-11,2026-12-14,9,https://simonbot-dev.github.io/built-from-orbit/tung-chung/
+BlueOval SK battery park,Factory,United States,37.5871,-85.8745,4,2017-11-29,2026-12-22,11,https://simonbot-dev.github.io/built-from-orbit/blueoval-sk/
+Rooppur nuclear power plant,Nuclear power plant,Bangladesh,24.066,89.047,4,2017-01-25,2026-01-08,10,https://simonbot-dev.github.io/built-from-orbit/rooppur/
+Ndayane port,Port,Senegal,14.5874,-17.145,6,2017-12-14,2026-12-22,10,https://simonbot-dev.github.io/built-from-orbit/ndayane-port/
+Matarbari port,Port,Bangladesh,21.7,91.8716,7,2017-11-25,2026-12-10,10,https://simonbot-dev.github.io/built-from-orbit/matarbari/
+Diamer-Bhasha Dam,Dam,Pakistan,35.52,73.74,7,2017-05-26,2026-12-15,11,https://simonbot-dev.github.io/built-from-orbit/diamer-bhasha/
+Gulhifalhu,New land,Maldives,4.1787,73.4563,6,2017-01-07,2026-11-16,10,https://simonbot-dev.github.io/built-from-orbit/gulhifalhu/
+Golden Pass LNG,Refinery or gas terminal,United States,29.7548,-93.9194,5,2017-01-24,2026-12-25,8,https://simonbot-dev.github.io/built-from-orbit/golden-pass/
+Port Arthur LNG,Refinery or gas terminal,United States,29.79,-93.9562,5,2017-01-24,2026-12-18,10,https://simonbot-dev.github.io/built-from-orbit/port-arthur-lng/
+CATL Debrecen,Factory,Hungary,47.47,21.625,5,2017-07-19,2026-12-26,11,https://simonbot-dev.github.io/built-from-orbit/catl-debrecen/
+Lamu port,Port,Kenya,-2.1923,40.9177,6,2017-11-09,2026-11-27,10,https://simonbot-dev.github.io/built-from-orbit/lamu-port/
+Woodfibre LNG,Refinery or gas terminal,Canada,49.668,-123.2522,3.5,2017-06-05,2026-10-11,11,https://simonbot-dev.github.io/built-from-orbit/woodfibre/

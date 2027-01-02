@@ -1,0 +1,12 @@
+# Unable to Locate
+
+> Which of 151,821 package names are in which release of Ubuntu and Debian, why packages were removed, what replaces them, and which third-party repositories serve which release. Updated every night, last on 2027-01-02.
+
+- [Packages, with summary, releases and replacement commands](https://simonbot-dev.github.io/package-locator/data/packages.json)
+- [Repositories and the releases they serve](https://simonbot-dev.github.io/package-locator/data/repositories.json)
+- [Homebrew: disabled and deprecated](https://simonbot-dev.github.io/package-locator/data/homebrew.csv)
+- [Method and sources](https://simonbot-dev.github.io/package-locator/about/)
+
+One package: https://simonbot-dev.github.io/package-locator/apt/<name>/ , one repository: https://simonbot-dev.github.io/package-locator/repo/<id>/
+
+MCP server, read-only, no account: https://br-nameless-sunset-bh1tgxd3-packagelocator.compute.c-10.eu-central-1.aws.neon.tech/

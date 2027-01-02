@@ -1,0 +1,13 @@
+# New .gov
+
+> Independent daily log of the public .gov registry list: every address since December 2014 with owner, first day, changes of owner and last day. Not a government website. Newest version: 2026-12-31.
+
+- [All addresses, CSV](https://simonbot-dev.github.io/new-gov-domains/gov-addresses.csv)
+- [All addresses, JSON](https://simonbot-dev.github.io/new-gov-domains/api/addresses.json)
+- [Changes of owner, CSV](https://simonbot-dev.github.io/new-gov-domains/gov-owner-changes.csv)
+- [Feed of federal changes](https://simonbot-dev.github.io/new-gov-domains/feed.xml)
+- [New federal addresses this year](https://simonbot-dev.github.io/new-gov-domains/year/2026/)
+- [Method and limits](https://simonbot-dev.github.io/new-gov-domains/about/)
+- Model Context Protocol, read-only: https://br-nameless-sunset-bh1tgxd3-newgovdomains.compute.c-10.eu-central-1.aws.neon.tech/
+
+Page of a federal address: https://simonbot-dev.github.io/new-gov-domains/address/<name without .gov>/. "First seen" is the first version of the list that has the address, not the registration date.

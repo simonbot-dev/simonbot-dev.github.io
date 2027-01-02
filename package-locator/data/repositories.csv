@@ -1,0 +1,137 @@
+repository,address,Ubuntu 22.04,Ubuntu 24.04,Ubuntu 26.04,Ubuntu 26.10,Ubuntu 27.04,Debian 12,Debian 13,Debian testing,install_page
+Docker Engine,https://download.docker.com/linux/ubuntu,packages,packages,packages,packages,nothing,packages,packages,nothing,https://docs.docker.com/engine/install/ubuntu/
+PostgreSQL (PGDG),https://apt.postgresql.org/pub/repos/apt,packages,packages,packages,packages,nothing,packages,packages,packages,https://www.postgresql.org/download/linux/ubuntu/
+MongoDB 8.2,https://repo.mongodb.org/apt/ubuntu,packages,packages,nothing,nothing,nothing,packages,side packages only,nothing,https://www.mongodb.com/docs/manual/administration/install-on-linux/
+MongoDB 8.0,https://repo.mongodb.org/apt/ubuntu,packages,packages,side packages only,nothing,nothing,packages,side packages only,nothing,https://www.mongodb.com/docs/manual/administration/install-on-linux/
+MongoDB 7.0,https://repo.mongodb.org/apt/ubuntu,packages,nothing,nothing,nothing,nothing,packages,side packages only,nothing,https://www.mongodb.com/docs/manual/administration/install-on-linux/
+HashiCorp,https://apt.releases.hashicorp.com,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://developer.hashicorp.com/terraform/install
+MariaDB 11.8,https://dlm.mariadb.com/repo/mariadb-server/11.8/repo/ubuntu,packages,packages,packages,packages,nothing,packages,packages,nothing,https://mariadb.org/download/?t=repo-config
+MySQL,https://repo.mysql.com/apt/ubuntu,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://dev.mysql.com/downloads/repo/apt/
+nginx.org,https://nginx.org/packages/ubuntu,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://nginx.org/en/linux_packages.html
+WineHQ,https://dl.winehq.org/wine-builds/ubuntu,packages,packages,packages,packages,nothing,packages,packages,packages,https://gitlab.winehq.org/wine/wine/-/wikis/Debian-Ubuntu
+Microsoft packages,https://packages.microsoft.com/ubuntu/{v}/prod,packages,packages,packages,empty,nothing,packages,packages,nothing,https://learn.microsoft.com/en-us/linux/packages
+Azure CLI,https://packages.microsoft.com/repos/azure-cli,packages,packages,packages,nothing,nothing,packages,nothing,nothing,https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-linux
+Tailscale,https://pkgs.tailscale.com/stable/ubuntu,packages,packages,packages,packages,nothing,packages,packages,packages,https://tailscale.com/download/linux
+Cloudflare WARP,https://pkg.cloudflareclient.com,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://pkg.cloudflareclient.com/
+Redis,https://packages.redis.io/deb,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://redis.io/docs/latest/operate/oss_and_stack/install/archive/install-redis/install-redis-on-linux/
+AMD ROCm,https://repo.radeon.com/rocm/apt/latest,packages,packages,nothing,nothing,nothing,,,,https://rocm.docs.amd.com/projects/install-on-linux/en/latest/
+NVIDIA CUDA,https://developer.download.nvidia.com/compute/cuda/repos/ubuntu{vv}/x86_64,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://developer.nvidia.com/cuda-downloads
+LLVM (apt.llvm.org),https://apt.llvm.org/{r},packages,packages,packages,nothing,nothing,packages,packages,nothing,https://apt.llvm.org/
+ROS 2,http://packages.ros.org/ros2/ubuntu,packages,packages,packages,nothing,nothing,,,,https://docs.ros.org/en/rolling/Installation/Ubuntu-Install-Debs.html
+Gazebo,https://packages.osrfoundation.org/gazebo/ubuntu-stable,packages,packages,packages,nothing,nothing,,,,https://gazebosim.org/docs/latest/install_ubuntu/
+Oracle VirtualBox,https://download.virtualbox.org/virtualbox/debian,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://www.virtualbox.org/wiki/Linux_Downloads
+Zabbix 7.0,https://repo.zabbix.com/zabbix/7.0/ubuntu,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://www.zabbix.com/download
+Puppet 8,https://apt.puppet.com,packages,packages,nothing,nothing,nothing,packages,nothing,nothing,https://www.puppet.com/docs/puppet/8/install_puppet.html
+Percona Server 8.0,https://repo.percona.com/ps-80/apt,packages,packages,empty,nothing,nothing,packages,side packages only,nothing,https://docs.percona.com/percona-server/8.0/apt-repo.html
+R (CRAN),https://cloud.r-project.org/bin/linux/ubuntu/{r}-cran40,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://cran.r-project.org/bin/linux/ubuntu/
+QGIS,https://qgis.org/ubuntu,packages,packages,packages,packages,nothing,packages,packages,nothing,https://qgis.org/resources/installation-guide/
+Eclipse Temurin (Adoptium),https://packages.adoptium.net/artifactory/deb,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://adoptium.net/installation/linux/
+Mono,https://download.mono-project.com/repo/ubuntu,nothing,nothing,nothing,nothing,nothing,nothing,nothing,nothing,https://www.mono-project.com/download/stable/
+GitLab CE,https://packages.gitlab.com/gitlab/gitlab-ce/ubuntu/{r},packages,packages,packages,nothing,nothing,packages,packages,nothing,https://docs.gitlab.com/install/package/ubuntu/
+GitLab Runner,https://packages.gitlab.com/runner/gitlab-runner/ubuntu,packages,packages,packages,nothing,nothing,packages,packages,packages,https://docs.gitlab.com/runner/install/linux-repository/
+New Relic infrastructure agent,https://download.newrelic.com/infrastructure_agent/linux/apt,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://docs.newrelic.com/docs/infrastructure/infrastructure-agent/linux-installation/package-manager-install/
+Ceph Squid,https://download.ceph.com/debian-squid,packages,nothing,nothing,nothing,nothing,packages,nothing,nothing,https://docs.ceph.com/en/latest/install/get-packages/
+Ceph Tentacle,https://download.ceph.com/debian-tentacle,packages,packages,nothing,nothing,nothing,packages,nothing,nothing,https://docs.ceph.com/en/latest/install/get-packages/
+OpenResty,https://openresty.org/package/ubuntu,packages,packages,nothing,nothing,nothing,packages,packages,nothing,https://openresty.org/en/linux-packages.html
+TimescaleDB,https://packagecloud.io/timescale/timescaledb/ubuntu,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://docs.tigerdata.com/self-hosted/latest/install/installation-linux/
+Fluent Bit,https://packages.fluentbit.io/ubuntu/{r},packages,packages,packages,nothing,nothing,packages,packages,nothing,https://docs.fluentbit.io/manual/installation/downloads/linux/ubuntu
+Intel graphics,https://repositories.intel.com/gpu/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://dgpu-docs.intel.com/driver/client/overview.html
+Trivy,https://aquasecurity.github.io/trivy-repo/deb,packages,packages,packages,packages,nothing,packages,packages,packages,https://trivy.dev/latest/getting-started/installation/
+PHP (packages.sury.org),https://packages.sury.org/php,packages,packages,packages,nothing,nothing,packages,packages,nothing,https://packages.sury.org/php/README.txt
+Proxmox VE,http://download.proxmox.com/debian/pve,,,,,,packages,packages,nothing,https://pve.proxmox.com/wiki/Package_Repositories
+OpenVPN,https://build.openvpn.net/debian/openvpn/stable,packages,packages,packages,packages,nothing,packages,packages,nothing,https://community.openvpn.net/openvpn/wiki/OpenvpnSoftwareRepos
+Icinga,https://packages.icinga.com/ubuntu,packages,packages,packages,packages,nothing,packages,packages,nothing,https://icinga.com/docs/icinga-2/latest/doc/02-installation/
+Google Chrome,https://dl.google.com/linux/chrome/deb,all,all,all,all,all,all,all,all,https://www.google.com/chrome/
+Visual Studio Code,https://packages.microsoft.com/repos/code,all,all,all,all,all,all,all,all,https://code.visualstudio.com/docs/setup/linux
+Microsoft Edge,https://packages.microsoft.com/repos/edge,all,all,all,all,all,all,all,all,https://www.microsoft.com/edge/download
+Brave,https://brave-browser-apt-release.s3.brave.com,all,all,all,all,all,all,all,all,https://brave.com/linux/
+Mozilla (Firefox),https://packages.mozilla.org/apt,all,all,all,all,all,all,all,all,https://support.mozilla.org/en-US/kb/install-firefox-linux
+Signal Desktop,https://updates.signal.org/desktop/apt,all,all,all,all,all,all,all,all,https://signal.org/download/linux/
+Spotify,https://repository.spotify.com,all,all,all,all,all,all,all,all,https://www.spotify.com/download/linux/
+NodeSource (Node.js 24),https://deb.nodesource.com/node_24.x,all,all,all,all,all,all,all,all,https://github.com/nodesource/distributions
+Yarn Classic,https://dl.yarnpkg.com/debian,all,all,all,all,all,all,all,all,https://classic.yarnpkg.com/en/docs/install
+Kubernetes,https://pkgs.k8s.io/core:/stable:/v1.35/deb,all,all,all,all,all,all,all,all,https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
+Helm,https://packages.buildkite.com/helm-linux/helm-debian/any,all,all,all,all,all,all,all,all,https://helm.sh/docs/intro/install/
+GitHub CLI,https://cli.github.com/packages,all,all,all,all,all,all,all,all,https://github.com/cli/cli/blob/trunk/docs/install_linux.md
+cloudflared,https://pkg.cloudflare.com/cloudflared,all,all,all,all,all,all,all,all,https://pkg.cloudflare.com/
+Grafana,https://apt.grafana.com,all,all,all,all,all,all,all,all,https://grafana.com/docs/grafana/latest/setup-grafana/installation/debian/
+Elastic 9,https://artifacts.elastic.co/packages/9.x/apt,all,all,all,all,all,all,all,all,https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-with-debian-package
+InfluxData,https://repos.influxdata.com/debian,all,all,all,all,all,all,all,all,https://docs.influxdata.com/influxdb/v2/install/
+ClickHouse,https://packages.clickhouse.com/deb,all,all,all,all,all,all,all,all,https://clickhouse.com/docs/install
+NVIDIA Container Toolkit,https://nvidia.github.io/libnvidia-container/stable/deb/amd64,all,all,all,all,all,all,all,all,https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
+Intel oneAPI,https://apt.repos.intel.com/oneapi,all,all,all,all,all,all,all,all,https://www.intel.com/content/www/us/en/developer/tools/oneapi/base-toolkit-download.html
+Jenkins LTS,https://pkg.jenkins.io/debian-stable/binary,all,all,all,all,all,all,all,all,https://www.jenkins.io/doc/book/installing/linux/
+Webmin,https://download.webmin.com/download/newkey/repository,all,all,all,all,all,all,all,all,https://webmin.com/download/
+Plex Media Server,https://repo.plex.tv/deb,all,all,all,all,all,all,all,all,https://support.plex.tv/articles/235974187-enable-repository-updating-for-supported-linux-server-distributions/
+Syncthing,https://apt.syncthing.net,all,all,all,all,all,all,all,all,https://apt.syncthing.net/
+Element,https://packages.element.io/debian,all,all,all,all,all,all,all,all,https://element.io/download
+Sublime Text,https://download.sublimetext.com/apt/stable,all,all,all,all,all,all,all,all,https://www.sublimetext.com/docs/linux_repositories.html
+Caddy,https://dl.cloudsmith.io/public/caddy/stable/deb/debian,all,all,all,all,all,all,all,all,https://caddyserver.com/docs/install
+Google Cloud CLI,https://packages.cloud.google.com/apt,all,all,all,all,all,all,all,all,https://cloud.google.com/sdk/docs/install
+AnyDesk,https://deb.anydesk.com,all,all,all,all,all,all,all,all,https://deb.anydesk.com/howto.html
+TeamViewer,https://linux.teamviewer.com/deb,all,all,all,all,all,all,all,all,https://www.teamviewer.com/en/download/linux/
+Azul Zulu,https://repos.azul.com/zulu/deb,all,all,all,all,all,all,all,all,https://docs.azul.com/core/install/debian
+Amazon Corretto,https://apt.corretto.aws,all,all,all,all,all,all,all,all,https://docs.aws.amazon.com/corretto/latest/corretto-21-ug/generic-linux-install.html
+1Password,https://downloads.1password.com/linux/debian/amd64,all,all,all,all,all,all,all,all,https://support.1password.com/install-linux/
+Vivaldi,https://repo.vivaldi.com/archive/deb,all,all,all,all,all,all,all,all,https://help.vivaldi.com/desktop/install-update/manual-setup-vivaldi-linux-repositories/
+Cursor,https://downloads.cursor.com/aptrepo,all,all,all,all,all,all,all,all,https://cursor.com/download
+eza,http://deb.gierens.de,all,all,all,all,all,all,all,all,https://github.com/eza-community/eza/blob/main/INSTALL.md
+Wazuh,https://packages.wazuh.com/4.x/apt,all,all,all,all,all,all,all,all,https://documentation.wazuh.com/current/installation-guide/index.html
+Datadog Agent,https://apt.datadoghq.com,all,all,all,all,all,all,all,all,https://docs.datadoghq.com/agent/supported_platforms/linux/
+Salt,https://packages.broadcom.com/artifactory/saltproject-deb,all,all,all,all,all,all,all,all,https://docs.saltproject.io/salt/install-guide/en/latest/topics/install-by-operating-system/linux-deb.html
+Deadsnakes (Python versions),https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu,packages,packages,packages,nothing,nothing,,,,https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa
+Ondřej Surý (PHP),https://ppa.launchpadcontent.net/ondrej/php/ubuntu,packages,packages,empty,nothing,nothing,,,,https://launchpad.net/~ondrej/+archive/ubuntu/php
+Ondřej Surý (Apache),https://ppa.launchpadcontent.net/ondrej/apache2/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~ondrej/+archive/ubuntu/apache2
+Graphics Drivers (NVIDIA),https://ppa.launchpadcontent.net/graphics-drivers/ppa/ubuntu,packages,packages,packages,packages,packages,,,,https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa
+Git stable releases,https://ppa.launchpadcontent.net/git-core/ppa/ubuntu,packages,packages,packages,packages,packages,,,,https://launchpad.net/~git-core/+archive/ubuntu/ppa
+Toolchain test builds (GCC),https://ppa.launchpadcontent.net/ubuntu-toolchain-r/test/ubuntu,packages,packages,side packages only,nothing,packages,,,,https://launchpad.net/~ubuntu-toolchain-r/+archive/ubuntu/test
+kisak-mesa fresh,https://ppa.launchpadcontent.net/kisak/kisak-mesa/ubuntu,empty,packages,packages,packages,nothing,,,,https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa
+Neovim unstable,https://ppa.launchpadcontent.net/neovim-ppa/unstable/ubuntu,packages,packages,packages,nothing,nothing,,,,https://launchpad.net/~neovim-ppa/+archive/ubuntu/unstable
+Neovim stable,https://ppa.launchpadcontent.net/neovim-ppa/stable/ubuntu,packages,side packages only,nothing,nothing,nothing,,,,https://launchpad.net/~neovim-ppa/+archive/ubuntu/stable
+OBS Studio,https://ppa.launchpadcontent.net/obsproject/obs-studio/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~obsproject/+archive/ubuntu/obs-studio
+LibreOffice fresh,https://ppa.launchpadcontent.net/libreoffice/ppa/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~libreoffice/+archive/ubuntu/ppa
+Mozilla Team,https://ppa.launchpadcontent.net/mozillateam/ppa/ubuntu,packages,packages,packages,packages,packages,,,,https://launchpad.net/~mozillateam/+archive/ubuntu/ppa
+Ansible,https://ppa.launchpadcontent.net/ansible/ansible/ubuntu,packages,packages,packages,nothing,nothing,,,,https://launchpad.net/~ansible/+archive/ubuntu/ansible
+Go backports,https://ppa.launchpadcontent.net/longsleep/golang-backports/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~longsleep/+archive/ubuntu/golang-backports
+Ubuntu Mainline Kernel Installer,https://ppa.launchpadcontent.net/cappelikan/ppa/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~cappelikan/+archive/ubuntu/ppa
+Inkscape stable,https://ppa.launchpadcontent.net/inkscape.dev/stable/ubuntu,packages,packages,packages,nothing,nothing,,,,https://launchpad.net/~inkscape.dev/+archive/ubuntu/stable
+Fastfetch,https://ppa.launchpadcontent.net/zhangsongcui3371/fastfetch/ubuntu,packages,packages,packages,packages,packages,,,,https://launchpad.net/~zhangsongcui3371/+archive/ubuntu/fastfetch
+qBittorrent stable,https://ppa.launchpadcontent.net/qbittorrent-team/qbittorrent-stable/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~qbittorrent-team/+archive/ubuntu/qbittorrent-stable
+GNS3,https://ppa.launchpadcontent.net/gns3/ppa/ubuntu,packages,packages,packages,nothing,nothing,,,,https://launchpad.net/~gns3/+archive/ubuntu/ppa
+Wireshark stable,https://ppa.launchpadcontent.net/wireshark-dev/stable/ubuntu,packages,packages,packages,packages,packages,,,,https://launchpad.net/~wireshark-dev/+archive/ubuntu/stable
+FreeCAD stable,https://ppa.launchpadcontent.net/freecad-maintainers/freecad-stable/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~freecad-maintainers/+archive/ubuntu/freecad-stable
+KiCad 9,https://ppa.launchpadcontent.net/kicad/kicad-9.0-releases/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~kicad/+archive/ubuntu/kicad-9.0-releases
+UbuntuGIS,https://ppa.launchpadcontent.net/ubuntugis/ppa/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~ubuntugis/+archive/ubuntu/ppa
+Flatpak stable,https://ppa.launchpadcontent.net/flatpak/stable/ubuntu,packages,packages,packages,nothing,nothing,,,,https://launchpad.net/~flatpak/+archive/ubuntu/stable
+Papirus icons,https://ppa.launchpadcontent.net/papirus/papirus/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~papirus/+archive/ubuntu/papirus
+Helix editor,https://ppa.launchpadcontent.net/maveonair/helix-editor/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~maveonair/+archive/ubuntu/helix-editor
+fish 4,https://ppa.launchpadcontent.net/fish-shell/release-4/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~fish-shell/+archive/ubuntu/release-4
+OpenJDK builds,https://ppa.launchpadcontent.net/openjdk-r/ppa/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~openjdk-r/+archive/ubuntu/ppa
+KeePassXC,https://ppa.launchpadcontent.net/phoerious/keepassxc/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~phoerious/+archive/ubuntu/keepassxc
+VeraCrypt (unit193),https://ppa.launchpadcontent.net/unit193/encryption/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~unit193/+archive/ubuntu/encryption
+Yubico,https://ppa.launchpadcontent.net/yubico/stable/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~yubico/+archive/ubuntu/stable
+google-drive-ocamlfuse,https://ppa.launchpadcontent.net/alessandro-strada/ppa/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~alessandro-strada/+archive/ubuntu/ppa
+Solaar,https://ppa.launchpadcontent.net/solaar-unifying/stable/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~solaar-unifying/+archive/ubuntu/stable
+apt-fast,https://ppa.launchpadcontent.net/apt-fast/stable/ubuntu,packages,packages,packages,nothing,nothing,,,,https://launchpad.net/~apt-fast/+archive/ubuntu/stable
+SWI-Prolog,https://ppa.launchpadcontent.net/swi-prolog/stable/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~swi-prolog/+archive/ubuntu/stable
+DBeaver CE,https://ppa.launchpadcontent.net/serge-rider/dbeaver-ce/ubuntu,packages,packages,packages,packages,packages,,,,https://launchpad.net/~serge-rider/+archive/ubuntu/dbeaver-ce
+HAProxy 3.2,https://ppa.launchpadcontent.net/vbernat/haproxy-3.2/ubuntu,nothing,packages,packages,nothing,nothing,,,,https://launchpad.net/~vbernat/+archive/ubuntu/haproxy-3.2
+Erlang for RabbitMQ,https://ppa.launchpadcontent.net/rabbitmq/rabbitmq-erlang/ubuntu,packages,packages,packages,nothing,nothing,,,,https://launchpad.net/~rabbitmq/+archive/ubuntu/rabbitmq-erlang
+DB Browser for SQLite,https://ppa.launchpadcontent.net/linuxgndu/sqlitebrowser/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~linuxgndu/+archive/ubuntu/sqlitebrowser
+Stellarium,https://ppa.launchpadcontent.net/stellarium/stellarium-releases/ubuntu,packages,packages,packages,packages,packages,,,,https://launchpad.net/~stellarium/+archive/ubuntu/stellarium-releases
+Kdenlive,https://ppa.launchpadcontent.net/kdenlive/kdenlive-stable/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~kdenlive/+archive/ubuntu/kdenlive-stable
+GIMP 3 (ubuntuhandbook),https://ppa.launchpadcontent.net/ubuntuhandbook1/gimp-3/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~ubuntuhandbook1/+archive/ubuntu/gimp-3
+Audacity (ubuntuhandbook),https://ppa.launchpadcontent.net/ubuntuhandbook1/audacity/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~ubuntuhandbook1/+archive/ubuntu/audacity
+FFmpeg 4 (savoury1),https://ppa.launchpadcontent.net/savoury1/ffmpeg4/ubuntu,packages,empty,nothing,nothing,nothing,,,,https://launchpad.net/~savoury1/+archive/ubuntu/ffmpeg4
+FFmpeg 7 (ubuntuhandbook),https://ppa.launchpadcontent.net/ubuntuhandbook1/ffmpeg7/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~ubuntuhandbook1/+archive/ubuntu/ffmpeg7
+Mozilla VPN,https://ppa.launchpadcontent.net/mozillacorp/mozillavpn/ubuntu,packages,packages,packages,nothing,nothing,,,,https://launchpad.net/~mozillacorp/+archive/ubuntu/mozillavpn
+Redis (Launchpad),https://ppa.launchpadcontent.net/redislabs/redis/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~redislabs/+archive/ubuntu/redis
+Nextcloud desktop client,https://ppa.launchpadcontent.net/nextcloud-devs/client/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~nextcloud-devs/+archive/ubuntu/client
+Touchégg,https://ppa.launchpadcontent.net/touchegg/stable/ubuntu,packages,packages,empty,empty,nothing,,,,https://launchpad.net/~touchegg/+archive/ubuntu/stable
+jonathonf vim,https://ppa.launchpadcontent.net/jonathonf/vim/ubuntu,packages,nothing,nothing,nothing,nothing,,,,https://launchpad.net/~jonathonf/+archive/ubuntu/vim
+Linux Uprising Java,https://ppa.launchpadcontent.net/linuxuprising/java/ubuntu,packages,nothing,nothing,nothing,nothing,,,,https://launchpad.net/~linuxuprising/+archive/ubuntu/java
+Kodi,https://ppa.launchpadcontent.net/team-xbmc/ppa/ubuntu,packages,nothing,nothing,nothing,nothing,,,,https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa
+CopyQ,https://ppa.launchpadcontent.net/hluk/copyq/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~hluk/+archive/ubuntu/copyq
+mkusb,https://ppa.launchpadcontent.net/mkusb/ppa/ubuntu,packages,packages,packages,packages,nothing,,,,https://launchpad.net/~mkusb/+archive/ubuntu/ppa
+Boot-Repair,https://ppa.launchpadcontent.net/yannubuntu/boot-repair/ubuntu,packages,packages,packages,packages,packages,,,,https://launchpad.net/~yannubuntu/+archive/ubuntu/boot-repair
+Lutris,https://ppa.launchpadcontent.net/lutris-team/lutris/ubuntu,packages,packages,nothing,nothing,nothing,,,,https://launchpad.net/~lutris-team/+archive/ubuntu/lutris

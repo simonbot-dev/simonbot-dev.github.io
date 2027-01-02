@@ -1,0 +1,283 @@
+city,state,country,page,last_snow,amount,unit,last_flakes,snow_this_winter,usual_first_snow,winters_with_snow_of_past_30,last_white_christmas,white_christmases_past_30,last_freeze,longest_wait_days,record_since,readings_through
+New York,NY,US,https://simonbot-dev.github.io/last-snow/new-york-ny/,2026-02-25,1.4,inches of new snow that day,2026-12-30,false,12-14,30,2024,2,2026-12-30,333,1869,2026-12-31
+Los Angeles,CA,US,https://simonbot-dev.github.io/last-snow/los-angeles-ca/,1949-01-11,0.3,inches of new snow that day,1962-01-22,false,,0,,0,1979-01-29,6206,1921,2026-12-28
+Chicago,IL,US,https://simonbot-dev.github.io/last-snow/chicago-il/,2026-12-17,0.3,inches of new snow that day,2026-12-24,true,11-17,28,2022,10,2026-12-31,298,1901,2026-12-31
+Houston,TX,US,https://simonbot-dev.github.io/last-snow/houston-tx/,2025-01-21,1.2,inches of new snow that day,2026-01-25,false,,5,,0,2026-12-25,5426,1921,2026-12-31
+Philadelphia,PA,US,https://simonbot-dev.github.io/last-snow/philadelphia-pa/,2026-02-25,0.1,inches of new snow that day,2026-12-30,false,12-16,30,2009,2,2026-12-31,617,1884,2026-12-31
+Phoenix,AZ,US,https://simonbot-dev.github.io/last-snow/phoenix-az/,1990-12-22,0.2,inches of new snow that day,1998-12-06,false,,0,,0,2019-01-02,17114,1896,2026-12-31
+San Antonio,TX,US,https://simonbot-dev.github.io/last-snow/san-antonio-tx/,2025-01-21,0.1,inches of new snow that day,2026-01-24,false,,8,,0,2026-12-28,3260,1946,2026-12-31
+San Diego,CA,US,https://simonbot-dev.github.io/last-snow/san-diego-ca/,,,inches of new snow that day,1967-12-13,false,,0,,0,1963-01-13,,1875,2026-12-31
+Dallas,TX,US,https://simonbot-dev.github.io/last-snow/dallas-tx/,2026-01-25,0.9,inches of new snow that day,2026-01-25,false,01-14,22,2009,1,2026-12-29,1775,1901,2026-12-31
+Austin,TX,US,https://simonbot-dev.github.io/last-snow/austin-tx/,2026-01-25,0.3,inches of new snow that day,2026-01-25,false,,12,,0,2026-12-25,3296,1938,2026-12-31
+Jacksonville,FL,US,https://simonbot-dev.github.io/last-snow/jacksonville-fl/,2025-01-22,0.1,inches of new snow that day,2026-01-31,false,,1,,0,2026-12-30,12814,1871,2026-12-31
+San Francisco,CA,US,https://simonbot-dev.github.io/last-snow/san-francisco-ca/,1976-02-05,1,inches of new snow that day,1976-02-05,false,,0,,0,1990-12-24,8787,1921,2026-12-29
+Columbus,OH,US,https://simonbot-dev.github.io/last-snow/columbus-oh/,2026-12-15,0.2,inches of new snow that day,2026-12-31,true,11-20,30,2022,6,2026-12-31,1006,1898,2026-12-31
+Indianapolis,IN,US,https://simonbot-dev.github.io/last-snow/indianapolis-in/,2026-12-15,0.4,inches of new snow that day,2026-12-25,true,11-23,30,2022,6,2026-12-31,288,1948,2026-12-31
+Charlotte,NC,US,https://simonbot-dev.github.io/last-snow/charlotte-nc/,2026-02-01,0.4,inches of new snow that day,2026-12-27,false,01-16,26,,0,2026-12-31,1077,1893,2026-12-31
+Seattle,WA,US,https://simonbot-dev.github.io/last-snow/seattle-wa/,2026-12-20,5,inches of new snow that day,2026-12-20,true,12-20,16,2017,2,2026-12-22,740,1902,2026-12-31
+Denver,CO,US,https://simonbot-dev.github.io/last-snow/denver-co/,2026-12-06,0.7,inches of new snow that day,2026-12-23,true,10-24,29,2022,11,2026-12-31,233,1948,2026-12-31
+El Paso,TX,US,https://simonbot-dev.github.io/last-snow/el-paso-tx/,2026-01-25,0.6,inches of new snow that day,2026-12-22,false,12-28,16,,0,2026-12-31,1086,1893,2026-12-31
+Detroit,MI,US,https://simonbot-dev.github.io/last-snow/detroit-mi/,2026-12-17,0.7,inches of new snow that day,2026-12-25,true,11-19,30,2022,12,2026-12-31,309,1896,2026-12-31
+Boston,MA,US,https://simonbot-dev.github.io/last-snow/boston-ma/,2026-03-24,0.3,inches of new snow that day,2026-12-30,false,12-04,30,1995,0,2026-12-31,329,1893,2026-12-31
+Memphis,TN,US,https://simonbot-dev.github.io/last-snow/memphis-tn/,2026-01-25,1.8,inches of new snow that day,2026-11-26,false,01-10,24,1998,1,2026-12-31,800,1928,2026-12-31
+Portland,OR,US,https://simonbot-dev.github.io/last-snow/portland-or/,2025-02-14,1.7,inches of new snow that day,2026-12-21,false,12-27,23,2017,2,2026-11-21,1395,1898,2026-12-31
+Oklahoma City,OK,US,https://simonbot-dev.github.io/last-snow/oklahoma-city-ok/,2026-01-25,3,inches of new snow that day,2026-12-24,false,12-21,30,2009,2,2026-12-29,439,1948,2026-12-31
+Las Vegas,NV,US,https://simonbot-dev.github.io/last-snow/las-vegas-nv/,2019-02-21,0.3,inches of new snow that day,2023-02-23,false,,4,,0,2026-12-26,3717,1895,2026-12-31
+Baltimore,MD,US,https://simonbot-dev.github.io/last-snow/baltimore-md/,2026-03-12,1,inches of new snow that day,2026-12-25,false,12-16,30,2009,2,2026-12-31,360,1893,2026-12-31
+Washington,DC,US,https://simonbot-dev.github.io/last-snow/washington-dc/,2026-03-12,0.2,inches of new snow that day,2026-12-25,false,12-19,30,2009,1,2026-12-31,382,1887,2026-12-31
+Milwaukee,WI,US,https://simonbot-dev.github.io/last-snow/milwaukee-wi/,2026-12-17,0.3,inches of new snow that day,2026-12-25,true,11-15,30,2024,13,2026-12-31,289,1940,2026-12-31
+Albuquerque,NM,US,https://simonbot-dev.github.io/last-snow/albuquerque-nm/,2026-12-22,0.8,inches of new snow that day,2026-12-22,true,11-28,30,1990,0,2026-12-31,376,1931,2026-12-31
+Tucson,AZ,US,https://simonbot-dev.github.io/last-snow/tucson-az/,2023-03-02,1,inches of new snow that day,2023-03-02,false,,5,1987,0,2026-12-28,4039,1894,2026-12-31
+Nashville,TN,US,https://simonbot-dev.github.io/last-snow/nashville-tn/,2026-11-26,0.3,inches of new snow that day,2026-12-15,true,01-02,29,2010,1,2026-12-31,709,1893,2026-12-31
+Fresno,CA,US,https://simonbot-dev.github.io/last-snow/fresno-ca/,1998-12-20,0.5,inches of new snow that day,2023-02-22,false,,1,,0,2026-12-23,10957,1948,2026-12-31
+Kansas City,MO,US,https://simonbot-dev.github.io/last-snow/kansas-city-mo/,2026-12-23,1.5,inches of new snow that day,2026-12-23,true,12-01,30,2022,9,2026-12-30,392,1928,2026-12-31
+Atlanta,GA,US,https://simonbot-dev.github.io/last-snow/atlanta-ga/,2026-01-31,0.2,inches of new snow that day,2026-12-24,false,01-10,15,,0,2026-12-31,1478,1930,2026-12-31
+Colorado Springs,CO,US,https://simonbot-dev.github.io/last-snow/colorado-springs-co/,2026-12-22,0.4,inches of new snow that day,2026-12-23,true,10-25,30,2012,6,2026-12-31,237,1948,2026-12-31
+Raleigh,NC,US,https://simonbot-dev.github.io/last-snow/raleigh-nc/,2026-02-01,0.1,inches of new snow that day,2026-02-05,false,01-10,26,1966,0,2026-12-31,1165,1892,2026-12-31
+Omaha,NE,US,https://simonbot-dev.github.io/last-snow/omaha-ne/,2026-12-23,0.6,inches of new snow that day,2026-12-23,true,11-25,28,2022,11,2026-12-31,296,1898,2026-12-31
+Miami,FL,US,https://simonbot-dev.github.io/last-snow/miami-fl/,,,inches of new snow that day,,false,,0,,0,1989-12-25,,1931,2026-12-31
+Minneapolis,MN,US,https://simonbot-dev.github.io/last-snow/minneapolis-mn/,2026-12-28,0.1,inches of new snow that day,2026-12-28,true,11-10,28,2026,19,2026-12-31,270,1894,2026-12-31
+Tulsa,OK,US,https://simonbot-dev.github.io/last-snow/tulsa-ok/,2026-01-25,4.2,inches of new snow that day,2026-12-23,false,12-15,30,2009,3,2026-12-29,379,1939,2026-12-31
+Wichita,KS,US,https://simonbot-dev.github.io/last-snow/wichita-ks/,2026-12-23,1.2,inches of new snow that day,2026-12-23,true,12-04,30,2022,6,2026-12-30,394,1931,2026-12-31
+New Orleans,LA,US,https://simonbot-dev.github.io/last-snow/new-orleans-la/,2025-01-21,8,inches of new snow that day,2025-01-21,false,,4,,0,2026-12-25,8422,1894,2026-12-31
+Cleveland,OH,US,https://simonbot-dev.github.io/last-snow/cleveland-oh/,2026-12-24,0.1,inches of new snow that day,2026-12-25,true,11-11,30,2022,11,2026-12-31,270,1897,2026-12-31
+Bakersfield,CA,US,https://simonbot-dev.github.io/last-snow/bakersfield-ca/,1999-01-25,3,inches of new snow that day,2003-12-12,false,,1,,0,2026-12-24,15062,1928,2026-12-31
+Honolulu,HI,US,https://simonbot-dev.github.io/last-snow/honolulu-hi/,,,inches of new snow that day,,false,,0,,0,,,1905,2026-12-31
+Tampa,FL,US,https://simonbot-dev.github.io/last-snow/tampa-fl/,1977-01-19,0.2,inches of new snow that day,1989-12-23,false,,0,,0,2026-02-01,,1914,2026-12-31
+Corpus Christi,TX,US,https://simonbot-dev.github.io/last-snow/corpus-christi-tx/,2017-12-08,1,inches of new snow that day,2025-01-21,false,,2,2004,1,2026-12-25,4731,1948,2026-12-31
+St. Louis,MO,US,https://simonbot-dev.github.io/last-snow/st-louis-mo/,2026-12-14,1.7,inches of new snow that day,2026-12-24,true,12-01,30,2022,6,2026-12-31,331,1893,2026-12-31
+Lexington,KY,US,https://simonbot-dev.github.io/last-snow/lexington-ky/,2026-12-16,0.6,inches of new snow that day,2026-12-24,true,12-09,30,2022,4,2026-12-31,327,1893,2026-12-31
+Pittsburgh,PA,US,https://simonbot-dev.github.io/last-snow/pittsburgh-pa/,2026-12-25,0.3,inches of new snow that day,2026-12-30,true,11-15,30,2022,7,2026-12-31,292,1926,2026-12-31
+Anchorage,AK,US,https://simonbot-dev.github.io/last-snow/anchorage-ak/,2026-12-30,5,inches of new snow that day,2026-12-31,true,10-17,30,2026,30,2026-12-31,230,1930,2026-12-31
+Cincinnati,OH,US,https://simonbot-dev.github.io/last-snow/cincinnati-oh/,2026-12-16,0.4,inches of new snow that day,2026-12-25,true,11-29,30,2022,6,2026-12-31,311,1905,2026-12-31
+Greensboro,NC,US,https://simonbot-dev.github.io/last-snow/greensboro-nc/,2026-02-05,0.2,inches of new snow that day,2026-12-28,false,01-03,28,1966,0,2026-12-31,1170,1928,2026-12-31
+Newark,NJ,US,https://simonbot-dev.github.io/last-snow/newark-nj/,2026-12-30,0.5,inches of new snow that day,2026-12-30,true,12-08,30,2009,2,2026-12-31,326,1846,2026-12-31
+Toledo,OH,US,https://simonbot-dev.github.io/last-snow/toledo-oh/,2026-12-25,0.1,inches of new snow that day,2026-12-25,true,11-22,30,2022,10,2026-12-31,291,1955,2026-12-31
+Lincoln,NE,US,https://simonbot-dev.github.io/last-snow/lincoln-ne/,2026-02-20,0.3,inches of new snow that day,2026-12-28,false,11-29,29,2022,11,2026-12-31,367,1889,2026-12-31
+Orlando,FL,US,https://simonbot-dev.github.io/last-snow/orlando-fl/,,,inches of new snow that day,2010-01-09,false,,0,,0,2026-02-03,,1901,2026-12-31
+Fort Wayne,IN,US,https://simonbot-dev.github.io/last-snow/fort-wayne-in/,2026-12-24,0.3,inches of new snow that day,2026-12-27,true,11-16,30,2022,9,2026-12-31,281,1897,2026-12-31
+Buffalo,NY,US,https://simonbot-dev.github.io/last-snow/buffalo-ny/,2026-12-25,7.3,inches of new snow that day,2026-12-29,true,11-09,30,2026,19,2026-12-31,278,1914,2026-12-31
+Laredo,TX,US,https://simonbot-dev.github.io/last-snow/laredo-tx/,2017-12-08,1.2,inches of new snow that day,2025-01-21,false,,2,,0,2026-12-25,2907,1901,2026-12-31
+Lubbock,TX,US,https://simonbot-dev.github.io/last-snow/lubbock-tx/,2026-01-25,3.2,inches of new snow that day,2026-12-24,false,12-10,30,2011,3,2026-12-30,695,1911,2026-12-31
+Madison,WI,US,https://simonbot-dev.github.io/last-snow/madison-wi/,2026-12-25,0.1,inches of new snow that day,2026-12-25,true,11-11,30,2026,19,2026-12-31,281,1904,2026-12-31
+Norfolk,VA,US,https://simonbot-dev.github.io/last-snow/norfolk-va/,2026-02-22,1.4,inches of new snow that day,2026-03-12,false,01-09,25,1966,0,2026-12-27,1432,1909,2026-12-31
+Louisville,KY,US,https://simonbot-dev.github.io/last-snow/louisville-ky/,2026-12-24,0.1,inches of new snow that day,2026-12-24,true,12-07,30,2022,5,2026-12-31,363,1898,2026-12-31
+Reno,NV,US,https://simonbot-dev.github.io/last-snow/reno-nv/,2026-12-31,0.8,inches of new snow that day,2026-12-31,true,11-27,22,2015,2,2026-12-31,341,1938,2026-12-31
+Baton Rouge,LA,US,https://simonbot-dev.github.io/last-snow/baton-rouge-la/,2025-01-21,7.6,inches of new snow that day,2025-01-21,false,,3,,0,2026-12-31,5474,1902,2026-12-31
+Richmond,VA,US,https://simonbot-dev.github.io/last-snow/richmond-va/,2026-03-12,2,inches of new snow that day,2026-03-12,false,12-31,29,2009,1,2026-12-31,639,1903,2026-12-31
+Spokane,WA,US,https://simonbot-dev.github.io/last-snow/spokane-wa/,2026-12-24,2.8,inches of new snow that day,2026-12-26,true,11-13,29,2026,15,2026-12-31,330,1893,2026-12-31
+Birmingham,AL,US,https://simonbot-dev.github.io/last-snow/birmingham-al/,2026-03-16,0.8,inches of new snow that day,2026-12-15,false,,14,,0,2026-12-31,2962,1930,2026-12-31
+Des Moines,IA,US,https://simonbot-dev.github.io/last-snow/des-moines-ia/,2026-12-23,10,inches of new snow that day,2026-12-24,true,11-15,30,2026,14,2026-12-30,414,1893,2026-12-31
+Rochester,NY,US,https://simonbot-dev.github.io/last-snow/rochester-ny/,2026-12-29,1.4,inches of new snow that day,2026-12-29,true,11-09,30,2024,14,2026-12-31,261,1903,2026-12-31
+Oxnard,CA,US,https://simonbot-dev.github.io/last-snow/oxnard-ca/,1949-01-12,1.5,inches of new snow that day,1979-01-29,false,,0,,0,,,1945,2026-12-28
+Montgomery,AL,US,https://simonbot-dev.github.io/last-snow/montgomery-al/,2025-01-21,0.5,inches of new snow that day,2026-01-31,false,,3,,0,2026-12-31,5106,1872,2026-12-31
+Columbus,GA,US,https://simonbot-dev.github.io/last-snow/columbus-ga/,2026-01-18,1.5,inches of new snow that day,2026-01-31,false,,6,,0,2026-12-31,1892,1948,2026-12-31
+Amarillo,TX,US,https://simonbot-dev.github.io/last-snow/amarillo-tx/,2026-12-22,0.1,inches of new snow that day,2026-12-23,true,11-27,29,2009,4,2026-12-31,611,1947,2026-12-31
+Little Rock,AR,US,https://simonbot-dev.github.io/last-snow/little-rock-ar/,2026-01-25,1.8,inches of new snow that day,2026-01-25,false,01-12,27,2004,1,2026-12-31,1769,1875,2026-12-31
+Akron,OH,US,https://simonbot-dev.github.io/last-snow/akron-oh/,2026-12-25,0.2,inches of new snow that day,2026-12-25,true,11-10,30,2022,9,2026-12-31,282,1900,2026-12-31
+Shreveport,LA,US,https://simonbot-dev.github.io/last-snow/shreveport-la/,2026-01-25,1,inches of new snow that day,2026-01-25,false,01-15,15,,0,2026-12-30,3304,1939,2026-12-31
+Grand Rapids,MI,US,https://simonbot-dev.github.io/last-snow/grand-rapids-mi/,2026-12-25,0.3,inches of new snow that day,2026-12-25,true,11-10,30,2026,18,2026-12-31,271,1903,2026-12-31
+Mobile,AL,US,https://simonbot-dev.github.io/last-snow/mobile-al/,2025-01-21,7.5,inches of new snow that day,2026-12-24,false,,5,,0,2026-12-29,4804,1924,2026-12-31
+Salt Lake City,UT,US,https://simonbot-dev.github.io/last-snow/salt-lake-city-ut/,2026-12-25,0.1,inches of new snow that day,2026-12-25,true,11-10,30,2026,16,2026-12-28,289,1900,2026-12-31
+Huntsville,AL,US,https://simonbot-dev.github.io/last-snow/huntsville-al/,2026-03-16,0.2,inches of new snow that day,2026-12-24,false,01-15,18,1963,0,2026-12-31,1116,1919,2026-12-31
+Tallahassee,FL,US,https://simonbot-dev.github.io/last-snow/tallahassee-fl/,2025-01-22,0.4,inches of new snow that day,2026-01-31,false,,2,,0,2026-12-31,6159,1947,2026-12-31
+Knoxville,TN,US,https://simonbot-dev.github.io/last-snow/knoxville-tn/,2026-12-17,0.1,inches of new snow that day,2026-12-25,true,12-26,24,2020,2,2026-12-31,718,1910,2026-12-31
+Worcester,MA,US,https://simonbot-dev.github.io/last-snow/worcester-ma/,2026-12-21,1,inches of new snow that day,2026-12-30,true,11-20,30,1993,0,2026-12-31,304,1912,2026-12-31
+Brownsville,TX,US,https://simonbot-dev.github.io/last-snow/brownsville-tx/,2017-12-08,0.3,inches of new snow that day,2021-02-14,false,,2,2004,1,2026-01-26,,1900,2026-12-31
+Providence,RI,US,https://simonbot-dev.github.io/last-snow/providence-ri/,2026-12-30,0.1,inches of new snow that day,2026-12-30,true,12-05,30,2021,2,2026-12-31,304,1897,2026-12-31
+Fort Lauderdale,FL,US,https://simonbot-dev.github.io/last-snow/fort-lauderdale-fl/,,,inches of new snow that day,,false,,0,,0,1989-12-25,,1943,2026-12-31
+Chattanooga,TN,US,https://simonbot-dev.github.io/last-snow/chattanooga-tn/,2026-01-31,0.8,inches of new snow that day,2026-12-27,false,01-15,18,2010,1,2026-12-31,1496,1879,2026-12-31
+Sioux Falls,SD,US,https://simonbot-dev.github.io/last-snow/sioux-falls-sd/,2026-12-12,0.3,inches of new snow that day,2026-12-30,true,11-06,30,2022,13,2026-12-31,409,1932,2026-12-31
+Jackson,MS,US,https://simonbot-dev.github.io/last-snow/jackson-ms/,2024-01-15,0.1,inches of new snow that day,2026-03-16,false,01-09,16,,0,2026-12-31,2575,1899,2026-12-31
+Springfield,MO,US,https://simonbot-dev.github.io/last-snow/springfield-mo/,2026-12-14,5.1,inches of new snow that day,2026-12-24,true,12-06,29,2022,4,2026-12-30,349,1902,2026-12-31
+Fort Collins,CO,US,https://simonbot-dev.github.io/last-snow/fort-collins-co/,2026-11-28,0.1,inches of new snow that day,2026-11-28,true,10-28,28,2022,14,2026-12-29,272,1899,2026-12-29
+Pasadena,TX,US,https://simonbot-dev.github.io/last-snow/pasadena-tx/,2025-01-21,3,inches of new snow that day,2025-01-21,false,,5,,0,2026-02-01,7662,1921,2026-12-31
+Lakewood,CO,US,https://simonbot-dev.github.io/last-snow/lakewood-co/,2026-12-23,1.3,inches of new snow that day,2026-12-24,true,10-23,29,2026,16,2026-12-29,256,1921,2026-12-29
+Rockford,IL,US,https://simonbot-dev.github.io/last-snow/rockford-il/,2026-12-24,0.5,inches of new snow that day,2026-12-24,true,11-20,28,2026,11,2026-12-31,403,1907,2026-12-31
+Joliet,IL,US,https://simonbot-dev.github.io/last-snow/joliet-il/,2026-12-18,0.1,inches of new snow that day,2026-12-18,true,11-27,24,2022,6,2026-12-30,377,1943,2026-12-30
+Bridgeport,CT,US,https://simonbot-dev.github.io/last-snow/bridgeport-ct/,2026-12-30,0.4,inches of new snow that day,2026-12-30,true,12-07,30,2009,2,2026-12-31,333,1898,2026-12-31
+Boise,ID,US,https://simonbot-dev.github.io/last-snow/boise-id/,2026-12-21,0.1,inches of new snow that day,2026-12-25,true,11-24,30,2022,9,2026-12-31,323,1911,2026-12-31
+Savannah,GA,US,https://simonbot-dev.github.io/last-snow/savannah-ga/,2026-01-31,0.5,inches of new snow that day,2026-01-31,false,,4,1989,0,2026-12-31,5173,1930,2026-12-31
+Syracuse,NY,US,https://simonbot-dev.github.io/last-snow/syracuse-ny/,2026-12-25,0.8,inches of new snow that day,2026-12-29,true,11-10,30,2026,18,2026-12-31,263,1904,2026-12-31
+Dayton,OH,US,https://simonbot-dev.github.io/last-snow/dayton-oh/,2026-12-25,0.1,inches of new snow that day,2026-12-25,true,11-23,30,2022,6,2026-12-31,310,1895,2026-12-31
+McAllen,TX,US,https://simonbot-dev.github.io/last-snow/mcallen-tx/,2017-12-08,0.5,inches of new snow that day,2021-02-14,false,,2,2004,1,2026-01-26,373,1910,2026-12-31
+Columbia,SC,US,https://simonbot-dev.github.io/last-snow/columbia-sc/,2026-02-01,0.1,inches of new snow that day,2026-12-24,false,,14,,0,2026-12-31,2539,1930,2026-12-31
+Midland,TX,US,https://simonbot-dev.github.io/last-snow/midland-tx/,2026-01-25,1.1,inches of new snow that day,2026-12-13,false,12-11,24,2011,1,2026-12-29,1153,1948,2026-12-31
+Charleston,SC,US,https://simonbot-dev.github.io/last-snow/charleston-sc/,2026-02-01,0.4,inches of new snow that day,2026-02-01,false,,6,1989,0,2026-12-31,5475,1893,2026-12-31
+Waco,TX,US,https://simonbot-dev.github.io/last-snow/waco-tx/,2026-01-24,0.3,inches of new snow that day,2026-12-24,false,02-06,15,,0,2026-12-29,2498,1879,2026-12-31
+Lafayette,LA,US,https://simonbot-dev.github.io/last-snow/lafayette-la/,2025-01-21,9,inches of new snow that day,2026-01-26,false,,5,,0,2026-12-25,5476,1894,2026-12-31
+Topeka,KS,US,https://simonbot-dev.github.io/last-snow/topeka-ks/,2026-12-23,2.3,inches of new snow that day,2026-12-23,true,11-30,30,2026,7,2026-12-30,347,1904,2026-12-31
+Hartford,CT,US,https://simonbot-dev.github.io/last-snow/hartford-ct/,2026-12-30,0.3,inches of new snow that day,2026-12-30,true,12-02,26,2021,3,2026-12-31,302,1923,2026-12-31
+Abilene,TX,US,https://simonbot-dev.github.io/last-snow/abilene-tx/,2026-01-25,1.5,inches of new snow that day,2026-12-24,false,12-08,22,1975,0,2026-12-29,1071,1948,2026-12-31
+Allentown,PA,US,https://simonbot-dev.github.io/last-snow/allentown-pa/,2026-02-23,0.4,inches of new snow that day,2026-12-30,false,12-08,30,2024,5,2026-12-31,326,1903,2026-12-31
+Evansville,IN,US,https://simonbot-dev.github.io/last-snow/evansville-in/,2026-01-30,0.1,inches of new snow that day,2026-12-17,false,12-15,30,2022,4,2026-12-31,431,1904,2026-12-31
+Columbia,MO,US,https://simonbot-dev.github.io/last-snow/columbia-mo/,2026-12-23,0.1,inches of new snow that day,2026-12-24,true,12-05,30,2022,4,2026-12-31,330,1890,2026-12-31
+Fargo,ND,US,https://simonbot-dev.github.io/last-snow/fargo-nd/,2026-11-24,0.2,inches of new snow that day,2026-12-24,true,11-05,30,2025,21,2026-12-31,280,1900,2026-12-31
+Beaumont,TX,US,https://simonbot-dev.github.io/last-snow/beaumont-tx/,2025-01-21,4.5,inches of new snow that day,2025-01-21,false,,4,,0,2026-12-25,3684,1904,2026-12-31
+Springfield,IL,US,https://simonbot-dev.github.io/last-snow/springfield-il/,2026-12-14,1.3,inches of new snow that day,2026-12-24,true,12-04,30,2017,5,2026-12-31,312,1901,2026-12-31
+Wilmington,NC,US,https://simonbot-dev.github.io/last-snow/wilmington-nc/,2026-02-01,3.5,inches of new snow that day,2026-02-01,false,01-23,15,1989,0,2026-12-31,2189,1921,2026-12-31
+Provo,UT,US,https://simonbot-dev.github.io/last-snow/provo-ut/,2026-12-23,0.7,inches of new snow that day,2026-12-23,true,11-14,30,2026,15,2026-12-29,333,1928,2026-12-29
+Peoria,IL,US,https://simonbot-dev.github.io/last-snow/peoria-il/,2026-12-23,0.2,inches of new snow that day,2026-12-24,true,11-30,29,2022,8,2026-12-31,297,1943,2026-12-31
+Lansing,MI,US,https://simonbot-dev.github.io/last-snow/lansing-mi/,2026-12-17,0.1,inches of new snow that day,2026-12-27,true,11-15,24,2024,16,2026-12-31,289,1910,2026-12-31
+Rochester,MN,US,https://simonbot-dev.github.io/last-snow/rochester-mn/,2026-12-24,0.3,inches of new snow that day,2026-12-24,true,11-03,30,2026,24,2026-12-31,313,1908,2026-12-31
+Elgin,IL,US,https://simonbot-dev.github.io/last-snow/elgin-il/,2026-03-17,0.4,inches of new snow that day,2026-12-24,false,12-01,23,2022,13,2026-12-30,301,1910,2026-12-30
+Billings,MT,US,https://simonbot-dev.github.io/last-snow/billings-mt/,2026-12-20,3.3,inches of new snow that day,2026-12-20,true,10-20,30,2023,13,2026-12-30,241,1948,2026-12-31
+Manchester,NH,US,https://simonbot-dev.github.io/last-snow/manchester-nh/,2026-12-21,0.5,inches of new snow that day,2026-12-30,true,11-26,24,2025,8,2026-12-31,304,1897,2026-12-31
+Pueblo,CO,US,https://simonbot-dev.github.io/last-snow/pueblo-co/,2026-12-22,0.2,inches of new snow that day,2026-12-22,true,11-10,30,2011,3,2026-12-31,272,1948,2026-12-31
+West Palm Beach,FL,US,https://simonbot-dev.github.io/last-snow/west-palm-beach-fl/,,,inches of new snow that day,1977-01-19,false,,0,,0,2026-02-02,,1932,2026-12-31
+Green Bay,WI,US,https://simonbot-dev.github.io/last-snow/green-bay-wi/,2026-12-24,0.3,inches of new snow that day,2026-12-30,true,11-14,30,2025,18,2026-12-31,280,1886,2026-12-31
+Wichita Falls,TX,US,https://simonbot-dev.github.io/last-snow/wichita-falls-tx/,2026-01-25,2,inches of new snow that day,2026-12-13,false,12-28,23,2009,1,2026-12-29,1166,1901,2026-12-31
+Lakeland,FL,US,https://simonbot-dev.github.io/last-snow/lakeland-fl/,1977-01-19,1,inches of new snow that day,1977-01-19,false,,0,,0,2026-02-03,,1911,2026-12-29
+Davenport,IA,US,https://simonbot-dev.github.io/last-snow/davenport-ia/,2026-12-17,1.2,inches of new snow that day,2026-12-30,true,11-24,30,2017,10,2026-12-31,291,1901,2026-12-31
+Las Cruces,NM,US,https://simonbot-dev.github.io/last-snow/las-cruces-nm/,2025-01-10,2,inches of new snow that day,2026-12-23,false,01-04,15,1999,1,2026-12-30,1519,1893,2026-12-30
+South Bend,IN,US,https://simonbot-dev.github.io/last-snow/south-bend-in/,2026-12-15,1,inches of new snow that day,2026-12-25,true,11-17,30,2022,12,2026-12-31,280,1900,2026-12-31
+San Angelo,TX,US,https://simonbot-dev.github.io/last-snow/san-angelo-tx/,2026-01-24,0.9,inches of new snow that day,2026-01-25,false,01-09,17,,0,2026-12-30,1501,1944,2026-12-31
+Roanoke,VA,US,https://simonbot-dev.github.io/last-snow/roanoke-va/,2026-12-28,0.4,inches of new snow that day,2026-12-28,true,12-19,30,2020,3,2026-12-31,387,1933,2026-12-31
+Erie,PA,US,https://simonbot-dev.github.io/last-snow/erie-pa/,2026-12-19,0.2,inches of new snow that day,2026-12-25,true,11-13,29,2022,7,2026-12-31,273,1926,2026-12-31
+Albany,NY,US,https://simonbot-dev.github.io/last-snow/albany-ny/,2026-12-30,1.7,inches of new snow that day,2026-12-30,true,11-14,30,2024,9,2026-12-31,276,1907,2026-12-31
+Flint,MI,US,https://simonbot-dev.github.io/last-snow/flint-mi/,2026-12-25,0.2,inches of new snow that day,2026-12-25,true,11-14,30,2024,18,2026-12-31,289,1907,2026-12-31
+Yuma,AZ,US,https://simonbot-dev.github.io/last-snow/yuma-az/,,,inches of new snow that day,1954-03-24,false,,0,,0,,,1893,2026-12-31
+Longmont,CO,US,https://simonbot-dev.github.io/last-snow/longmont-co/,2026-12-22,0.6,inches of new snow that day,2026-12-22,true,11-04,14,2022,2,2026-12-29,276,1913,2026-12-29
+Macon,GA,US,https://simonbot-dev.github.io/last-snow/macon-ga/,2026-01-18,1.6,inches of new snow that day,2026-01-18,false,,6,,0,2026-12-31,3957,1930,2026-12-31
+Asheville,NC,US,https://simonbot-dev.github.io/last-snow/asheville-nc/,2026-12-27,0.1,inches of new snow that day,2026-12-28,true,12-19,27,2020,2,2026-12-31,997,1888,2026-12-31
+Fort Smith,AR,US,https://simonbot-dev.github.io/last-snow/fort-smith-ar/,2026-12-14,0.8,inches of new snow that day,2026-12-14,true,01-09,18,1990,0,2026-12-30,1061,1945,2026-12-31
+Sugar Land,TX,US,https://simonbot-dev.github.io/last-snow/sugar-land-tx/,2025-01-21,2.8,inches of new snow that day,2025-01-21,false,,3,,0,2026-12-25,4716,1946,2026-12-29
+Reading,PA,US,https://simonbot-dev.github.io/last-snow/reading-pa/,2026-02-23,0.2,inches of new snow that day,2026-12-27,false,12-05,30,2009,3,,326,1869,2026-12-29
+Duluth,MN,US,https://simonbot-dev.github.io/last-snow/duluth-mn/,2026-12-24,3.4,inches of new snow that day,2026-12-31,true,10-27,30,2026,28,2026-12-31,231,1948,2026-12-31
+Trenton,NJ,US,https://simonbot-dev.github.io/last-snow/trenton-nj/,2026-12-30,0.4,inches of new snow that day,2026-12-30,true,12-06,30,2024,3,2026-12-31,348,1896,2026-12-31
+Fayetteville,AR,US,https://simonbot-dev.github.io/last-snow/fayetteville-ar/,2026-12-14,3,inches of new snow that day,2026-12-23,true,12-24,28,1990,0,2026-12-30,658,1892,2026-12-31
+Sioux City,IA,US,https://simonbot-dev.github.io/last-snow/sioux-city-ia/,2026-12-23,0.3,inches of new snow that day,2026-12-24,true,11-10,30,2022,10,2026-12-31,268,1940,2026-12-31
+Longview,TX,US,https://simonbot-dev.github.io/last-snow/longview-tx/,2026-01-26,2,inches of new snow that day,2026-01-26,false,,7,,0,2026-12-30,3997,1902,2026-12-30
+Lynchburg,VA,US,https://simonbot-dev.github.io/last-snow/lynchburg-va/,2026-12-28,0.4,inches of new snow that day,2026-12-28,true,12-28,28,2009,1,2026-12-31,691,1944,2026-12-31
+Medford,OR,US,https://simonbot-dev.github.io/last-snow/medford-or/,2026-02-19,0.1,inches of new snow that day,2026-12-21,false,12-23,22,1998,1,2026-12-31,738,1920,2026-12-31
+Bloomington,IL,US,https://simonbot-dev.github.io/last-snow/bloomington-il/,2026-03-16,1,inches of new snow that day,2026-12-24,false,11-29,19,2022,7,2026-12-30,313,1899,2026-12-30
+Scranton,PA,US,https://simonbot-dev.github.io/last-snow/scranton-pa/,2026-12-25,0.2,inches of new snow that day,2026-12-30,true,11-15,30,1995,0,2026-12-31,312,1904,2026-12-31
+Lake Charles,LA,US,https://simonbot-dev.github.io/last-snow/lake-charles-la/,2025-01-21,5.5,inches of new snow that day,2026-01-25,false,,5,,0,2026-12-25,2932,1895,2026-12-31
+Albany,GA,US,https://simonbot-dev.github.io/last-snow/albany-ga/,2026-01-18,0.9,inches of new snow that day,2026-01-31,false,,2,,0,,8092,1895,2026-12-31
+Appleton,WI,US,https://simonbot-dev.github.io/last-snow/appleton-wi/,2026-12-25,0.4,inches of new snow that day,2026-12-26,true,11-17,27,2026,21,2026-12-29,287,1896,2026-12-29
+St. George,UT,US,https://simonbot-dev.github.io/last-snow/st-george-ut/,2021-03-16,1,inches of new snow that day,2024-01-11,false,,3,,0,2026-12-29,1043,1928,2026-12-30
+Wilmington,DE,US,https://simonbot-dev.github.io/last-snow/wilmington-de/,2026-02-23,2.9,inches of new snow that day,2026-12-25,false,12-16,29,2009,2,2026-12-31,631,1935,2026-12-31
+Bismarck,ND,US,https://simonbot-dev.github.io/last-snow/bismarck-nd/,2026-04-17,2,inches of new snow that day,2026-12-27,false,10-29,30,2025,21,2026-12-31,263,1913,2026-12-31
+Dulles,VA,US,https://simonbot-dev.github.io/last-snow/dulles-va/,2026-03-12,0.6,inches of new snow that day,2026-12-25,false,12-11,30,2009,2,2026-12-31,376,1931,2026-12-31
+Missoula,MT,US,https://simonbot-dev.github.io/last-snow/missoula-mt/,2026-12-22,1.2,inches of new snow that day,2026-12-31,true,11-04,30,2026,19,2026-12-31,296,1895,2026-12-31
+Flagstaff,AZ,US,https://simonbot-dev.github.io/last-snow/flagstaff-az/,2026-12-21,4.4,inches of new snow that day,2026-12-21,true,11-09,24,2026,14,2026-12-31,283,1925,2026-12-31
+Conroe,TX,US,https://simonbot-dev.github.io/last-snow/conroe-tx/,2025-01-21,1.5,inches of new snow that day,2025-01-21,false,,2,,0,2026-12-29,2879,1951,2026-12-29
+Dothan,AL,US,https://simonbot-dev.github.io/last-snow/dothan-al/,2026-01-18,1.2,inches of new snow that day,2026-01-31,false,,3,,0,2026-12-31,5885,1931,2026-12-31
+Waterloo,IA,US,https://simonbot-dev.github.io/last-snow/waterloo-ia/,2026-12-23,0.4,inches of new snow that day,2026-12-24,true,11-15,30,2026,15,2026-12-31,284,1929,2026-12-31
+Eau Claire,WI,US,https://simonbot-dev.github.io/last-snow/eau-claire-wi/,2026-12-24,1.5,inches of new snow that day,2026-12-25,true,11-08,29,2026,22,2026-12-31,281,1893,2026-12-31
+Victoria,TX,US,https://simonbot-dev.github.io/last-snow/victoria-tx/,2021-02-15,0.5,inches of new snow that day,2025-01-21,false,,3,2004,1,2026-12-29,4717,1922,2026-12-31
+Portland,ME,US,https://simonbot-dev.github.io/last-snow/portland-me/,2026-12-21,1.6,inches of new snow that day,2026-12-30,true,11-26,30,2025,12,2026-12-31,306,1941,2026-12-31
+Oshkosh,WI,US,https://simonbot-dev.github.io/last-snow/oshkosh-wi/,2026-12-17,0.3,inches of new snow that day,2026-12-25,true,11-21,23,2024,15,2026-12-30,286,1896,2026-12-30
+St. Cloud,MN,US,https://simonbot-dev.github.io/last-snow/st-cloud-mn/,2026-12-24,0.5,inches of new snow that day,2026-12-24,true,11-06,29,2026,21,2026-12-31,334,1893,2026-12-31
+Harlingen,TX,US,https://simonbot-dev.github.io/last-snow/harlingen-tx/,2017-12-08,1,inches of new snow that day,2021-02-17,false,,2,2004,1,,,1912,2026-12-31
+Daytona Beach,FL,US,https://simonbot-dev.github.io/last-snow/daytona-beach-fl/,,,inches of new snow that day,1989-12-23,false,,0,,0,2026-02-06,,1931,2026-12-31
+Youngstown,OH,US,https://simonbot-dev.github.io/last-snow/youngstown-oh/,2026-12-25,0.1,inches of new snow that day,2026-12-25,true,11-06,29,2022,12,2026-12-31,267,1897,2026-12-31
+Greenville,SC,US,https://simonbot-dev.github.io/last-snow/greenville-sc/,2026-01-31,4,inches of new snow that day,2026-12-27,false,01-16,26,1963,0,2026-12-31,1090,1911,2026-12-31
+Bowling Green,KY,US,https://simonbot-dev.github.io/last-snow/bowling-green-ky/,2026-02-01,0.7,inches of new snow that day,2026-12-15,false,12-30,30,2022,2,2026-12-31,615,1932,2026-12-31
+Cheyenne,WY,US,https://simonbot-dev.github.io/last-snow/cheyenne-wy/,2026-12-06,0.7,inches of new snow that day,2026-12-16,true,10-09,30,2021,10,2026-12-31,238,1905,2026-12-31
+Grand Junction,CO,US,https://simonbot-dev.github.io/last-snow/grand-junction-co/,2026-04-17,1,inches of new snow that day,2026-12-21,false,11-15,30,2021,12,2026-12-31,318,1900,2026-12-31
+Casper,WY,US,https://simonbot-dev.github.io/last-snow/casper-wy/,2026-12-26,1,inches of new snow that day,2026-12-26,true,10-09,29,2022,11,2026-12-30,241,1948,2026-12-31
+Pontiac,MI,US,https://simonbot-dev.github.io/last-snow/pontiac-mi/,2026-12-15,3,inches of new snow that day,2026-12-15,true,11-24,18,2022,12,2026-12-29,294,1894,2026-12-29
+Great Falls,MT,US,https://simonbot-dev.github.io/last-snow/great-falls-mt/,2026-12-21,0.6,inches of new snow that day,2026-12-22,true,10-10,30,2022,12,2026-12-31,255,1893,2026-12-31
+Dubuque,IA,US,https://simonbot-dev.github.io/last-snow/dubuque-ia/,2026-12-24,0.7,inches of new snow that day,2026-12-24,true,11-13,30,2026,12,2026-12-31,281,1951,2026-12-31
+Kokomo,IN,US,https://simonbot-dev.github.io/last-snow/kokomo-in/,2026-12-15,7.3,inches of new snow that day,2026-12-15,true,11-14,14,2022,8,2026-12-29,354,1901,2026-12-29
+New Brunswick,NJ,US,https://simonbot-dev.github.io/last-snow/new-brunswick-nj/,2026-12-30,0.2,inches of new snow that day,2026-12-30,true,12-10,29,2024,4,2026-12-27,326,1876,2026-12-30
+Grand Forks,ND,US,https://simonbot-dev.github.io/last-snow/grand-forks-nd/,2026-12-17,0.2,inches of new snow that day,2026-12-24,true,10-26,30,2025,24,2026-12-31,255,1896,2026-12-31
+Valdosta,GA,US,https://simonbot-dev.github.io/last-snow/valdosta-ga/,2025-01-22,1,inches of new snow that day,2026-01-31,false,,2,,0,2026-12-31,,1948,2026-12-31
+Anderson,IN,US,https://simonbot-dev.github.io/last-snow/anderson-in/,2026-12-15,1,inches of new snow that day,2026-12-16,true,12-06,19,2017,5,2026-12-30,345,1895,2026-12-30
+Pocatello,ID,US,https://simonbot-dev.github.io/last-snow/pocatello-id/,2026-12-31,3.6,inches of new snow that day,2026-12-31,true,10-31,30,2023,17,2026-12-31,314,1918,2026-12-31
+Pensacola,FL,US,https://simonbot-dev.github.io/last-snow/pensacola-fl/,2025-01-21,8.9,inches of new snow that day,2026-01-18,false,,1,,0,2026-12-25,6915,1948,2026-12-31
+Harrisonburg,VA,US,https://simonbot-dev.github.io/last-snow/harrisonburg-va/,2026-03-03,0.3,inches of new snow that day,2026-03-03,false,12-10,29,2010,4,2026-12-29,370,1893,2026-12-29
+La Crosse,WI,US,https://simonbot-dev.github.io/last-snow/la-crosse-wi/,2026-12-24,0.1,inches of new snow that day,2026-12-24,true,11-12,30,2025,19,2026-12-31,319,1893,2026-12-31
+Battle Creek,MI,US,https://simonbot-dev.github.io/last-snow/battle-creek-mi/,2026-12-25,0.1,inches of new snow that day,2026-12-25,true,11-09,22,2022,13,,292,1915,2026-12-29
+Grand Island,NE,US,https://simonbot-dev.github.io/last-snow/grand-island-ne/,2026-03-15,0.4,inches of new snow that day,2026-12-22,false,11-18,29,2023,10,2026-12-31,287,1938,2026-12-31
+Galveston,TX,US,https://simonbot-dev.github.io/last-snow/galveston-tx/,2025-01-21,1,inches of new snow that day,2025-01-21,false,,4,2004,1,2026-01-27,6160,1946,2026-12-31
+Charleston,WV,US,https://simonbot-dev.github.io/last-snow/charleston-wv/,2026-03-17,2,inches of new snow that day,2026-12-25,false,11-23,30,2022,4,2026-12-31,440,1908,2026-12-31
+Harrisburg,PA,US,https://simonbot-dev.github.io/last-snow/harrisburg-pa/,2026-02-23,1.7,inches of new snow that day,2026-12-25,false,12-05,30,2012,3,2026-12-31,346,1903,2026-12-31
+Huntington,WV,US,https://simonbot-dev.github.io/last-snow/huntington-wv/,2026-03-17,0.9,inches of new snow that day,2026-12-25,false,12-09,30,2022,3,2026-12-31,378,1900,2026-12-31
+Roswell,NM,US,https://simonbot-dev.github.io/last-snow/roswell-nm/,2026-01-25,2,inches of new snow that day,2026-12-23,false,12-03,24,2011,4,2026-12-31,701,1910,2026-12-31
+Hyannis,MA,US,https://simonbot-dev.github.io/last-snow/hyannis-ma/,2026-02-23,12.4,inches of new snow that day,2026-12-30,false,12-21,14,2024,1,2026-12-30,332,1948,2026-12-30
+Palm Springs,CA,US,https://simonbot-dev.github.io/last-snow/palm-springs-ca/,1979-01-31,1.5,inches of new snow that day,1979-01-31,false,,0,,0,2015-01-02,,1927,2026-12-31
+Mansfield,OH,US,https://simonbot-dev.github.io/last-snow/mansfield-oh/,2026-12-25,0.1,inches of new snow that day,2026-12-25,true,11-14,30,2022,10,2026-12-31,289,1899,2026-12-31
+Binghamton,NY,US,https://simonbot-dev.github.io/last-snow/binghamton-ny/,2026-12-29,0.5,inches of new snow that day,2026-12-30,true,11-03,30,2026,20,2026-12-31,243,1951,2026-12-31
+Pine Bluff,AR,US,https://simonbot-dev.github.io/last-snow/pine-bluff-ar/,2026-01-25,1,inches of new snow that day,2026-01-25,false,01-12,19,1998,1,2026-12-31,1485,1895,2026-12-31
+Augusta,GA,US,https://simonbot-dev.github.io/last-snow/augusta-ga/,2026-01-31,3.5,inches of new snow that day,2026-01-31,false,,9,,0,2026-12-31,2962,1949,2026-12-31
+Bozeman,MT,US,https://simonbot-dev.github.io/last-snow/bozeman-mt/,2026-12-27,1.2,inches of new snow that day,2026-12-27,true,10-11,29,2023,26,2026-12-29,297,1894,2026-12-29
+Burlington,VT,US,https://simonbot-dev.github.io/last-snow/burlington-vt/,2026-12-30,4.3,inches of new snow that day,2026-12-30,true,11-08,30,2025,20,2026-12-31,261,1943,2026-12-31
+State College,PA,US,https://simonbot-dev.github.io/last-snow/state-college-pa/,2026-12-28,0.8,inches of new snow that day,2026-12-30,true,11-21,21,2026,8,2026-12-28,313,1887,2026-12-30
+Danville,VA,US,https://simonbot-dev.github.io/last-snow/danville-va/,2026-02-04,0.3,inches of new snow that day,2026-12-28,false,01-17,28,1966,0,2026-12-31,1075,1907,2026-12-31
+Prescott,AZ,US,https://simonbot-dev.github.io/last-snow/prescott-az/,2026-02-20,0.5,inches of new snow that day,2026-02-20,false,12-15,21,2016,2,2026-12-30,391,1898,2026-12-30
+Hagerstown,MD,US,https://simonbot-dev.github.io/last-snow/hagerstown-md/,2026-12-25,0.4,inches of new snow that day,2026-12-27,true,12-10,30,2012,5,2026-12-27,332,1912,2026-12-28
+Atlantic City,NJ,US,https://simonbot-dev.github.io/last-snow/atlantic-city-nj/,2026-02-23,10,inches of new snow that day,2026-12-30,false,12-19,30,2009,2,2026-12-31,417,1883,2026-12-31
+Wausau,WI,US,https://simonbot-dev.github.io/last-snow/wausau-wi/,2026-12-25,0.2,inches of new snow that day,2026-12-31,true,11-08,28,2026,25,2026-12-31,265,1907,2026-12-31
+Muskegon,MI,US,https://simonbot-dev.github.io/last-snow/muskegon-mi/,2026-12-17,0.3,inches of new snow that day,2026-12-25,true,11-17,27,2022,15,2026-12-31,285,1898,2026-12-31
+Del Rio,TX,US,https://simonbot-dev.github.io/last-snow/del-rio-tx/,2026-01-24,0.3,inches of new snow that day,2026-01-24,false,,5,,0,2026-12-29,4030,1948,2026-12-31
+Tupelo,MS,US,https://simonbot-dev.github.io/last-snow/tupelo-ms/,2025-02-19,0.6,inches of new snow that day,2026-12-15,false,01-10,16,1998,1,2026-12-31,3299,1930,2026-12-31
+Juneau,AK,US,https://simonbot-dev.github.io/last-snow/juneau-ak/,2026-12-27,1.7,inches of new snow that day,2026-12-28,true,11-04,30,2026,9,2026-12-31,276,1948,2026-12-31
+Gillette,WY,US,https://simonbot-dev.github.io/last-snow/gillette-wy/,2026-12-26,1,inches of new snow that day,2026-12-26,true,10-18,27,2022,13,2026-12-29,347,1924,2026-12-29
+Lewiston,ID,US,https://simonbot-dev.github.io/last-snow/lewiston-id/,2026-02-19,0.1,inches of new snow that day,2026-12-22,false,12-03,22,2017,3,2026-12-31,624,1948,2026-12-31
+Bangor,ME,US,https://simonbot-dev.github.io/last-snow/bangor-me/,2026-12-22,0.5,inches of new snow that day,2026-12-30,true,11-22,29,2025,13,2026-12-31,282,1897,2026-12-31
+Fairbanks,AK,US,https://simonbot-dev.github.io/last-snow/fairbanks-ak/,2026-12-20,0.3,inches of new snow that day,2026-12-28,true,09-30,30,2026,30,2026-12-28,208,1930,2026-12-28
+Helena,MT,US,https://simonbot-dev.github.io/last-snow/helena-mt/,2026-12-22,1.5,inches of new snow that day,2026-12-27,true,11-02,23,2026,12,2026-12-31,251,1893,2026-12-31
+Williamsport,PA,US,https://simonbot-dev.github.io/last-snow/williamsport-pa/,2026-12-25,0.2,inches of new snow that day,2026-12-30,true,11-23,30,2022,6,2026-12-31,291,1909,2026-12-31
+Aberdeen,SD,US,https://simonbot-dev.github.io/last-snow/aberdeen-sd/,2026-11-24,0.1,inches of new snow that day,2026-12-13,true,11-03,30,2024,16,2026-12-31,284,1922,2026-12-31
+Dodge City,KS,US,https://simonbot-dev.github.io/last-snow/dodge-city-ks/,2026-12-23,2,inches of new snow that day,2026-12-23,true,11-25,30,2026,5,2026-12-31,332,1933,2026-12-31
+Lake Jackson,TX,US,https://simonbot-dev.github.io/last-snow/lake-jackson-tx/,2025-01-21,1,inches of new snow that day,2025-01-21,false,,3,,0,2026-12-28,5447,1900,2026-12-29
+Mason City,IA,US,https://simonbot-dev.github.io/last-snow/mason-city-ia/,2026-12-23,6,inches of new snow that day,2026-12-24,true,11-10,28,2026,17,2026-12-31,373,1903,2026-12-31
+Eureka,CA,US,https://simonbot-dev.github.io/last-snow/eureka-ca/,2023-02-23,0.8,inches of new snow that day,2026-02-16,false,,5,,0,2026-01-09,5793,1942,2026-12-31
+Bristol,TN,US,https://simonbot-dev.github.io/last-snow/bristol-tn/,2026-12-25,0.3,inches of new snow that day,2026-12-25,true,12-05,28,2020,3,2026-12-31,682,1897,2026-12-31
+Key West,FL,US,https://simonbot-dev.github.io/last-snow/key-west-fl/,,,inches of new snow that day,,false,,0,,0,,,1948,2026-12-31
+Paducah,KY,US,https://simonbot-dev.github.io/last-snow/paducah-ky/,2026-01-30,0.1,inches of new snow that day,2026-12-14,false,12-13,30,2022,3,2026-12-31,727,1895,2026-12-31
+Norfolk,NE,US,https://simonbot-dev.github.io/last-snow/norfolk-ne/,2026-04-07,0.3,inches of new snow that day,2026-12-12,false,11-15,30,2022,12,2026-12-31,299,1896,2026-12-31
+North Platte,NE,US,https://simonbot-dev.github.io/last-snow/north-platte-ne/,2026-04-28,0.1,inches of new snow that day,2026-12-23,false,11-02,30,2023,7,2026-12-31,285,1948,2026-12-31
+Watertown,SD,US,https://simonbot-dev.github.io/last-snow/watertown-sd/,2026-11-24,0.3,inches of new snow that day,2026-12-24,true,11-06,25,2024,19,2026-12-31,307,1893,2026-12-31
+Marquette,MI,US,https://simonbot-dev.github.io/last-snow/marquette-mi/,2026-12-19,1.5,inches of new snow that day,2026-12-20,true,11-09,26,2025,23,2026-12-27,245,1948,2026-12-27
+Liberal,KS,US,https://simonbot-dev.github.io/last-snow/liberal-ks/,2026-12-23,3,inches of new snow that day,2026-12-23,true,12-08,25,2026,3,2026-12-29,627,1914,2026-12-29
+Elko,NV,US,https://simonbot-dev.github.io/last-snow/elko-nv/,2026-12-31,13,inches of new snow that day,2026-12-31,true,11-07,30,2022,15,2026-12-31,316,1911,2026-12-31
+Rolla,MO,US,https://simonbot-dev.github.io/last-snow/rolla-mo/,2026-12-15,2.3,inches of new snow that day,2026-12-24,true,12-02,13,2022,4,2026-12-29,365,1896,2026-12-29
+Troy,AL,US,https://simonbot-dev.github.io/last-snow/troy-al/,2025-01-21,4,inches of new snow that day,2026-01-31,false,,2,,0,2026-12-31,5480,1915,2026-12-31
+Islip,NY,US,https://simonbot-dev.github.io/last-snow/islip-ny/,2026-12-30,0.5,inches of new snow that day,2026-12-30,true,12-13,30,2013,3,2026-12-31,333,1889,2026-12-31
+Macomb,IL,US,https://simonbot-dev.github.io/last-snow/macomb-il/,2026-12-17,0.7,inches of new snow that day,2026-12-17,true,11-30,15,2017,2,,332,1902,2026-12-30
+Beckley,WV,US,https://simonbot-dev.github.io/last-snow/beckley-wv/,2026-12-29,0.1,inches of new snow that day,2026-12-29,true,11-19,26,2022,6,2026-12-31,305,1921,2026-12-31
+Pendleton,OR,US,https://simonbot-dev.github.io/last-snow/pendleton-or/,2026-12-20,2,inches of new snow that day,2026-12-21,true,11-29,28,2022,4,2026-12-31,384,1920,2026-12-31
+Mitchell,SD,US,https://simonbot-dev.github.io/last-snow/mitchell-sd/,2026-12-16,0.1,inches of new snow that day,2026-12-24,true,11-10,25,2023,11,2026-12-31,324,1893,2026-12-31
+Payson,AZ,US,https://simonbot-dev.github.io/last-snow/payson-az/,2025-03-15,3,inches of new snow that day,2025-03-15,false,12-01,14,2019,3,2026-12-29,1026,1893,2026-12-29
+Scottsbluff,NE,US,https://simonbot-dev.github.io/last-snow/scottsbluff-ne/,2026-12-16,0.2,inches of new snow that day,2026-12-23,true,10-31,30,2022,10,2026-12-31,1330,1893,2026-12-31
+Pierre,SD,US,https://simonbot-dev.github.io/last-snow/pierre-sd/,2026-04-04,0.5,inches of new snow that day,2026-12-23,false,11-10,26,2023,9,2026-12-31,295,1933,2026-12-31
+Olean,NY,US,https://simonbot-dev.github.io/last-snow/olean-ny/,2026-12-28,1,inches of new snow that day,2026-12-28,true,11-10,22,2024,16,2026-12-29,276,1910,2026-12-29
+Sault Ste. Marie,MI,US,https://simonbot-dev.github.io/last-snow/sault-ste-marie-mi/,2026-12-31,2.4,inches of new snow that day,2026-12-31,true,10-28,28,2026,25,2026-12-31,245,1948,2026-12-31
+Bedford,IN,US,https://simonbot-dev.github.io/last-snow/bedford-in/,2026-12-16,1.4,inches of new snow that day,2026-12-25,true,12-07,24,2022,7,2026-12-30,363,1918,2026-12-30
+Huron,SD,US,https://simonbot-dev.github.io/last-snow/huron-sd/,2026-04-03,1,inches of new snow that day,2026-12-23,false,11-07,29,2024,18,2026-12-31,272,1893,2026-12-31
+Green River,WY,US,https://simonbot-dev.github.io/last-snow/green-river-wy/,2026-12-16,1,inches of new snow that day,2026-12-16,true,10-29,16,2026,15,2026-12-29,788,1913,2026-12-29
+Escanaba,MI,US,https://simonbot-dev.github.io/last-snow/escanaba-mi/,2026-03-17,11.5,inches of new snow that day,2026-12-24,false,11-18,12,2024,8,,266,1898,2026-12-30
+Cleveland,MS,US,https://simonbot-dev.github.io/last-snow/cleveland-ms/,2026-01-26,1,inches of new snow that day,2026-01-26,false,01-12,18,1963,0,2026-12-26,1831,1929,2026-12-30
+Weatherford,OK,US,https://simonbot-dev.github.io/last-snow/weatherford-ok/,2026-01-25,5.5,inches of new snow that day,2026-01-25,false,12-19,21,2009,1,,787,1919,2026-12-29
+Riverton,WY,US,https://simonbot-dev.github.io/last-snow/riverton-wy/,2026-12-23,0.3,inches of new snow that day,2026-12-23,true,10-11,28,2023,18,2026-12-28,318,1922,2026-12-28
+Bluefield,WV,US,https://simonbot-dev.github.io/last-snow/bluefield-wv/,2026-12-28,1.7,inches of new snow that day,2026-12-29,true,11-14,28,2026,7,2026-12-31,320,1913,2026-12-31
+Alpena,MI,US,https://simonbot-dev.github.io/last-snow/alpena-mi/,2026-12-19,0.9,inches of new snow that day,2026-12-31,true,11-09,28,2024,21,2026-12-31,287,1918,2026-12-31
+Fairfield,IA,US,https://simonbot-dev.github.io/last-snow/fairfield-ia/,2026-12-24,0.2,inches of new snow that day,2026-12-24,true,11-29,17,2022,9,2026-12-30,433,1895,2026-12-30
+Havre,MT,US,https://simonbot-dev.github.io/last-snow/havre-mt/,2026-11-21,0.1,inches of new snow that day,2026-12-15,true,10-29,25,2022,10,2026-12-31,292,1893,2026-12-31
+Alamosa,CO,US,https://simonbot-dev.github.io/last-snow/alamosa-co/,2026-02-20,0.5,inches of new snow that day,2026-11-23,false,10-31,30,2019,9,2026-12-31,281,1932,2026-12-31
+Washington,NC,US,https://simonbot-dev.github.io/last-snow/washington-nc/,2026-02-01,3,inches of new snow that day,2026-02-01,false,01-22,6,1989,0,2026-12-20,1109,1904,2026-12-29
+Chillicothe,MO,US,https://simonbot-dev.github.io/last-snow/chillicothe-mo/,2026-11-26,1,inches of new snow that day,2026-11-26,true,12-07,17,2017,5,2026-12-30,373,1899,2026-12-30
+Berlin,NH,US,https://simonbot-dev.github.io/last-snow/berlin-nh/,2026-12-29,2,inches of new snow that day,2026-12-29,true,11-10,29,2025,23,2026-12-30,255,1917,2026-12-30
+Marianna,FL,US,https://simonbot-dev.github.io/last-snow/marianna-fl/,2026-01-18,1.3,inches of new snow that day,2026-01-31,false,,2,,0,2026-12-31,362,1936,2026-12-31
+Paris,IL,US,https://simonbot-dev.github.io/last-snow/paris-il/,2026-12-15,1.8,inches of new snow that day,2026-12-15,true,12-04,15,2022,7,2026-12-30,622,1904,2026-12-30
+Perryville,MO,US,https://simonbot-dev.github.io/last-snow/perryville-mo/,2026-12-15,2,inches of new snow that day,2026-12-15,true,12-27,15,2004,3,2026-12-30,679,1906,2026-12-30
+Winnemucca,NV,US,https://simonbot-dev.github.io/last-snow/winnemucca-nv/,2026-12-30,1,inches of new snow that day,2026-12-31,true,11-13,27,2021,9,2026-12-31,320,1888,2026-12-31
+Caribou,ME,US,https://simonbot-dev.github.io/last-snow/caribou-me/,2026-12-29,3.6,inches of new snow that day,2026-12-31,true,10-30,30,2025,24,2026-12-31,229,1939,2026-12-31
+Rhinelander,WI,US,https://simonbot-dev.github.io/last-snow/rhinelander-wi/,2026-12-24,1.5,inches of new snow that day,2026-12-25,true,10-29,24,2026,23,2026-12-31,285,1916,2026-12-31
+Elkins,WV,US,https://simonbot-dev.github.io/last-snow/elkins-wv/,2026-12-27,1.5,inches of new snow that day,2026-12-30,true,11-13,30,2026,9,2026-12-31,273,1926,2026-12-31
+International Falls,MN,US,https://simonbot-dev.github.io/last-snow/international-falls-mn/,2026-12-28,0.4,inches of new snow that day,2026-12-28,true,10-26,29,2026,25,2026-12-31,237,1948,2026-12-31
+Childress,TX,US,https://simonbot-dev.github.io/last-snow/childress-tx/,2026-01-25,0.3,inches of new snow that day,2026-01-25,false,01-01,22,1983,0,2026-12-30,1065,1902,2026-12-31
+Goodland,KS,US,https://simonbot-dev.github.io/last-snow/goodland-ks/,2026-12-16,0.6,inches of new snow that day,2026-12-16,true,11-01,30,2023,10,2026-12-31,318,1933,2026-12-31
+Ely,NV,US,https://simonbot-dev.github.io/last-snow/ely-nv/,2026-12-31,0.8,inches of new snow that day,2026-12-31,true,10-23,28,2026,17,2026-12-31,384,1893,2026-12-31
+Bishop,CA,US,https://simonbot-dev.github.io/last-snow/bishop-ca/,2026-02-19,0.2,inches of new snow that day,2026-02-19,false,12-25,24,1984,0,2026-12-29,1142,1948,2026-12-30
+Avalon,CA,US,https://simonbot-dev.github.io/last-snow/avalon-ca/,,,inches of new snow that day,1964-03-24,false,,0,,0,,,1948,2026-12-28
+Alma,GA,US,https://simonbot-dev.github.io/last-snow/alma-ga/,2025-01-22,2.5,inches of new snow that day,2026-01-31,false,,2,,0,2026-12-26,6160,1938,2026-12-31
+Mobridge,SD,US,https://simonbot-dev.github.io/last-snow/mobridge-sd/,2026-04-17,3,inches of new snow that day,2026-12-23,false,11-07,29,2022,12,2026-12-31,284,1927,2026-12-31
+Houghton Lake,MI,US,https://simonbot-dev.github.io/last-snow/houghton-lake-mi/,2026-12-31,0.4,inches of new snow that day,2026-12-31,true,11-10,27,2025,20,2026-12-31,269,1908,2026-12-31
+Glasgow,MT,US,https://simonbot-dev.github.io/last-snow/glasgow-mt/,2026-12-20,0.4,inches of new snow that day,2026-12-22,true,10-23,30,2025,17,2026-12-31,280,1914,2026-12-31
+Chincoteague,VA,US,https://simonbot-dev.github.io/last-snow/chincoteague-va/,2026-03-12,0.2,inches of new snow that day,2026-03-12,false,01-15,23,1989,0,2026-12-31,720,1911,2026-12-31
+Valentine,NE,US,https://simonbot-dev.github.io/last-snow/valentine-ne/,2026-04-25,0.1,inches of new snow that day,2026-12-23,false,11-06,29,2023,10,2026-12-31,253,1948,2026-12-31
+Clayton,NM,US,https://simonbot-dev.github.io/last-snow/clayton-nm/,2026-12-23,0.4,inches of new snow that day,2026-12-23,true,11-17,22,2026,3,2026-12-30,339,1913,2026-12-31

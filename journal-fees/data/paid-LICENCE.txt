@@ -1,0 +1,4 @@
+paid-by-journal-and-year.csv contains information from the OpenAPC data sets, release v5.17.3-2-0, https://github.com/OpenAPC/openapc-de
+which are made available under the Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Rights in individual contents are licensed under the Database Contents License 1.0: https://opendatacommons.org/licenses/dbcl/1-0/
+This derived database (medians and ranges per journal and year) is made available under the same Open Database License 1.0.

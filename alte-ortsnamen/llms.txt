@@ -1,0 +1,36 @@
+# Heute heißt es (Now called)
+
+> Wie Orte mit einem alten deutschen Namen heute heißen: rund 16.800 Orte in 17 Ländern mit Karte, allen Namen, Nachbarorten und einem Werkzeug für ganze Listen und Stammbäume.
+
+Old German place names in Poland, Czechia, Russia (Kaliningrad), the Baltic states, Slovakia, Hungary, Romania, Slovenia, Croatia, Serbia, Ukraine, France, Italy, Denmark and Belgium, with today's names. Licence CC BY-SA 4.0.
+
+- [All places, JSON](https://simonbot-dev.github.io/alte-ortsnamen/orte.json)
+- [All names, CSV](https://simonbot-dev.github.io/alte-ortsnamen/orte.csv)
+- [Convert a list, German](https://simonbot-dev.github.io/alte-ortsnamen/liste/), [English](https://simonbot-dev.github.io/alte-ortsnamen/en/list/)
+- [Names shared by several places](https://simonbot-dev.github.io/alte-ortsnamen/name/)
+- [Renamed 1933 to 1945](https://simonbot-dev.github.io/alte-ortsnamen/1938/)
+- [Sources and method](https://simonbot-dev.github.io/alte-ortsnamen/ueber/)
+- Model Context Protocol, read-only: https://br-nameless-sunset-bh1tgxd3-alteortsnamen.compute.c-10.eu-central-1.aws.neon.tech/
+
+## Regions
+
+- [East Prussia](https://simonbot-dev.github.io/alte-ortsnamen/en/region/ostpreussen/): 2364 places
+- [West Prussia and Danzig](https://simonbot-dev.github.io/alte-ortsnamen/en/region/westpreussen-danzig/): 378 places
+- [Farther Pomerania](https://simonbot-dev.github.io/alte-ortsnamen/en/region/hinterpommern/): 1219 places
+- [Posen and Kuyavia](https://simonbot-dev.github.io/alte-ortsnamen/en/region/posen/): 482 places
+- [Neumark and Lubusz Land](https://simonbot-dev.github.io/alte-ortsnamen/en/region/neumark/): 257 places
+- [Lower Silesia](https://simonbot-dev.github.io/alte-ortsnamen/en/region/niederschlesien/): 1080 places
+- [Upper Silesia](https://simonbot-dev.github.io/alte-ortsnamen/en/region/oberschlesien/): 1218 places
+- [Bohemia](https://simonbot-dev.github.io/alte-ortsnamen/en/region/boehmen/): 3092 places
+- [Moravia and Austrian Silesia](https://simonbot-dev.github.io/alte-ortsnamen/en/region/maehren/): 1476 places
+- [Alsace and Lorraine](https://simonbot-dev.github.io/alte-ortsnamen/en/region/elsass-lothringen/): 1102 places
+- [Slovakia](https://simonbot-dev.github.io/alte-ortsnamen/en/region/slowakei/): 819 places
+- [Transylvania, Banat and the rest of Romania](https://simonbot-dev.github.io/alte-ortsnamen/en/region/siebenbuergen-banat/): 951 places
+- [Hungary](https://simonbot-dev.github.io/alte-ortsnamen/en/region/ungarn/): 335 places
+- [Slovenia](https://simonbot-dev.github.io/alte-ortsnamen/en/region/slowenien/): 360 places
+- [Croatia and Serbia](https://simonbot-dev.github.io/alte-ortsnamen/en/region/kroatien-serbien/): 214 places
+- [Galicia and the rest of Ukraine](https://simonbot-dev.github.io/alte-ortsnamen/en/region/galizien-ukraine/): 89 places
+- [the Baltic states](https://simonbot-dev.github.io/alte-ortsnamen/en/region/baltikum/): 817 places
+- [South Tyrol and Trentino](https://simonbot-dev.github.io/alte-ortsnamen/en/region/suedtirol/): 235 places
+- [Rest of Poland](https://simonbot-dev.github.io/alte-ortsnamen/en/region/uebriges-polen/): 269 places
+- [North Schleswig and East Belgium](https://simonbot-dev.github.io/alte-ortsnamen/en/region/nordschleswig-ostbelgien/): 85 places

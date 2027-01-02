@@ -1,0 +1,223 @@
+city,state,country,page,last_snow,amount,unit,last_flakes,snow_this_winter,usual_first_snow,winters_with_snow_of_past_30,last_white_christmas,white_christmases_past_30,last_freeze,longest_wait_days,record_since,readings_through
+Berlin,Berlin,DE,https://simonbot-dev.github.io/last-snow/de/berlin/,2026-12-14,4,cm of snow on the ground that morning,2026-12-14,true,12-07,29,2010,2,2026-12-23,709,1876,2026-12-31
+Hamburg,Hamburg,DE,https://simonbot-dev.github.io/last-snow/de/hamburg/,2026-12-13,1,cm of snow on the ground that morning,2026-12-13,true,12-06,30,2010,2,2026-12-12,617,1936,2026-12-31
+München,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/muenchen/,2026-12-09,2,cm of snow on the ground that morning,2026-12-12,true,11-27,29,2003,2,2026-12-23,333,1936,2026-12-31
+Köln,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/koeln/,2026-02-16,2,cm of snow on the ground that morning,2026-12-07,false,12-20,28,2010,1,2026-12-08,748,1957,2026-12-31
+Frankfurt am Main,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/frankfurt/,2026-02-19,3,cm of snow on the ground that morning,2026-12-09,false,12-16,29,2010,2,2026-12-17,724,1914,2026-12-31
+Essen,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/essen/,2026-02-20,1,cm of snow on the ground that morning,2026-03-26,false,12-22,28,2010,1,2026-12-07,716,1938,2026-12-31
+Stuttgart,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/stuttgart/,2026-01-26,10,cm of snow on the ground that morning,2026-12-09,false,12-16,28,2003,2,2026-12-09,706,1953,2026-12-31
+Dortmund,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/dortmund/,2026-02-19,2,cm of snow on the ground that morning,2026-02-19,false,12-16,16,2010,1,2026-12-12,714,1940,2026-12-31
+Düsseldorf,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/duesseldorf/,2026-01-11,1,cm of snow on the ground that morning,2026-03-26,false,12-20,24,2010,1,2026-12-07,733,1893,2026-12-31
+Bremen,Bremen,DE,https://simonbot-dev.github.io/last-snow/de/bremen/,2026-02-20,2,cm of snow on the ground that morning,2026-11-29,false,12-23,29,2010,1,2026-12-21,800,1890,2026-12-31
+Hannover,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/hannover/,2026-02-16,1,cm of snow on the ground that morning,2026-11-23,false,12-21,28,2010,2,2026-12-20,1024,1936,2026-12-31
+Leipzig,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/leipzig/,2026-02-16,1,cm of snow on the ground that morning,2026-12-14,false,12-17,29,2010,2,2026-12-23,698,1864,2026-12-31
+Nürnberg,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/nuernberg/,2026-12-09,2,cm of snow on the ground that morning,2026-12-09,true,12-01,30,2010,3,2026-12-21,352,1934,2026-12-31
+Dresden,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/dresden/,2026-12-14,1,cm of snow on the ground that morning,2026-12-14,true,11-28,30,2010,2,2026-12-23,384,1917,2026-12-31
+Wuppertal,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/wuppertal/,2026-01-08,12,cm of snow on the ground that morning,2026-01-08,false,12-20,29,2010,1,2026-12-07,652,1937,2026-12-30
+Bielefeld,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/bielefeld/,2026-02-16,10,cm of snow on the ground that morning,2026-02-16,false,12-04,29,2010,1,2026-12-06,704,1936,2026-12-31
+Mannheim,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/mannheim/,2026-01-08,5,cm of snow on the ground that morning,2026-12-09,false,12-16,28,1996,0,2026-12-09,705,1947,2026-12-31
+Karlsruhe,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/karlsruhe/,2026-01-08,1,cm of snow on the ground that morning,2026-12-09,false,12-24,27,2007,2,2026-12-22,723,1936,2026-12-31
+Wiesbaden,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/wiesbaden/,2026-02-20,2,cm of snow on the ground that morning,2026-02-20,false,12-04,29,2010,3,2026-12-12,648,1948,2026-12-31
+Münster,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/muenster/,2026-02-16,8,cm of snow on the ground that morning,2026-03-26,false,12-29,29,2010,1,2026-12-12,735,1990,2026-12-31
+Aachen,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/aachen/,2026-01-12,2,cm of snow on the ground that morning,2026-03-26,false,12-16,27,2010,1,2026-12-08,641,1935,2026-12-31
+Mönchengladbach,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/moenchengladbach/,2026-01-29,2,cm of snow on the ground that morning,2026-01-29,false,12-19,23,2010,1,2026-12-07,733,1893,2026-12-31
+Augsburg,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/augsburg/,2026-12-09,2,cm of snow on the ground that morning,2026-12-12,true,11-29,29,2010,2,2026-12-23,327,1935,2026-12-31
+Chemnitz,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/chemnitz/,2026-12-14,1,cm of snow on the ground that morning,2026-12-14,true,11-23,30,2010,3,2026-12-23,388,1935,2026-12-31
+Braunschweig,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/braunschweig/,2026-02-07,1,cm of snow on the ground that morning,2026-12-12,false,12-19,25,2010,2,2026-12-23,1027,1931,2026-12-31
+Halle (Saale),Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/halle/,2026-02-16,1,cm of snow on the ground that morning,2026-12-14,false,12-13,29,2010,1,2026-12-23,631,1864,2026-12-31
+Kiel,Schleswig-Holstein,DE,https://simonbot-dev.github.io/last-snow/de/kiel/,2026-12-14,1,cm of snow on the ground that morning,2026-12-14,true,12-24,29,2021,2,2026-12-14,718,1940,2026-12-31
+Magdeburg,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/magdeburg/,2026-02-19,1,cm of snow on the ground that morning,2026-12-12,false,12-09,29,2010,3,2026-12-23,701,1894,2026-12-31
+Freiburg im Breisgau,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/freiburg-im-breisgau/,2026-01-11,1,cm of snow on the ground that morning,2026-12-09,false,12-19,27,1996,0,2026-12-22,723,1949,2026-12-31
+Lübeck,Schleswig-Holstein,DE,https://simonbot-dev.github.io/last-snow/de/luebeck/,2026-12-14,4,cm of snow on the ground that morning,2026-12-14,true,12-11,20,2021,2,2026-12-14,726,1890,2026-12-24
+Erfurt,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/erfurt/,2026-02-17,1,cm of snow on the ground that morning,2026-12-12,false,12-03,30,2010,2,2026-12-23,348,1951,2026-12-31
+Lüdenscheid,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/luedenscheid/,2026-02-16,3,cm of snow on the ground that morning,2026-12-31,false,11-30,30,2010,3,2026-12-08,386,1940,2026-12-31
+Rostock,Mecklenburg-Vorpommern,DE,https://simonbot-dev.github.io/last-snow/de/rostock/,2026-12-14,5,cm of snow on the ground that morning,2026-12-14,true,12-29,29,2010,1,2026-12-14,736,1900,2026-12-31
+Kassel,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/kassel/,2026-02-16,7,cm of snow on the ground that morning,2026-12-06,false,12-03,12,,0,2026-12-08,355,2013,2026-12-31
+Hamm,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/hamm/,2026-01-31,3,cm of snow on the ground that morning,2026-03-26,false,01-04,14,2010,1,2026-12-06,716,2009,2026-12-31
+Saarbrücken,Saarland,DE,https://simonbot-dev.github.io/last-snow/de/saarbruecken/,2026-01-08,7,cm of snow on the ground that morning,2026-01-08,false,12-19,27,2001,1,2026-12-12,747,1948,2026-12-31
+Osnabrück,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/osnabrueck/,2026-02-16,5,cm of snow on the ground that morning,2026-11-24,false,01-03,18,2010,1,2026-12-06,705,1952,2026-12-31
+Potsdam,Brandenburg,DE,https://simonbot-dev.github.io/last-snow/de/potsdam/,2026-12-14,1,cm of snow on the ground that morning,2026-12-14,true,12-03,29,2010,3,2026-12-23,700,1893,2026-12-31
+Paderborn,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/paderborn/,2026-02-16,6,cm of snow on the ground that morning,2026-11-27,false,12-17,27,2010,1,2026-12-07,1025,1937,2026-12-31
+Würzburg,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/wuerzburg/,2026-12-09,1,cm of snow on the ground that morning,2026-12-09,true,12-04,30,2010,3,2026-12-19,424,1947,2026-12-31
+Regensburg,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/regensburg/,2026-12-10,1,cm of snow on the ground that morning,2026-12-12,true,11-26,29,2010,5,2026-12-20,344,1901,2026-12-31
+Göttingen,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/goettingen/,2026-02-16,1,cm of snow on the ground that morning,2026-12-06,false,12-13,28,2010,3,2026-12-22,707,1888,2026-12-31
+Heilbronn,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/heilbronn/,2026-11-28,1,cm of snow on the ground that morning,2026-11-28,true,12-03,28,2003,2,2026-12-23,642,1947,2026-12-31
+Ingolstadt,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/ingolstadt/,2026-12-09,2,cm of snow on the ground that morning,2026-12-09,true,11-27,30,2010,4,2026-12-21,354,1941,2026-12-31
+Ulm,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/ulm/,2026-03-26,1,cm of snow on the ground that morning,2026-12-31,false,11-22,30,2024,5,2026-12-23,348,1947,2026-12-31
+Pforzheim,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/pforzheim/,2026-02-15,1,cm of snow on the ground that morning,2026-02-15,false,12-01,19,,0,2026-12-22,669,2005,2026-12-30
+Offenbach am Main,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/offenbach/,2026-02-20,3,cm of snow on the ground that morning,2026-12-09,false,12-22,29,2010,2,2026-12-17,724,1914,2026-12-31
+Bremerhaven,Bremen,DE,https://simonbot-dev.github.io/last-snow/de/bremerhaven/,2026-02-20,2,cm of snow on the ground that morning,2026-12-05,false,12-24,27,2010,1,2026-12-06,728,1949,2026-12-31
+Reutlingen,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/reutlingen/,2026-01-26,6,cm of snow on the ground that morning,2026-01-26,false,12-10,29,2003,1,2026-12-22,641,1953,2026-12-31
+Montabaur,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/montabaur/,2026-02-20,2,cm of snow on the ground that morning,2026-02-20,false,12-20,17,2010,1,2026-12-17,650,1938,2026-12-31
+Jena,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/jena/,2026-02-17,1,cm of snow on the ground that morning,2026-02-17,false,12-06,30,2010,3,2026-12-23,637,1887,2026-12-31
+Gera,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/gera/,2026-02-17,1,cm of snow on the ground that morning,2026-12-13,false,12-02,30,2010,4,2026-12-23,384,1936,2026-12-31
+Erlangen,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/erlangen/,2026-12-09,2,cm of snow on the ground that morning,2026-12-09,true,12-01,30,2010,2,2026-12-21,365,1951,2026-12-31
+Trier,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/trier/,2026-01-12,2,cm of snow on the ground that morning,2026-12-09,false,12-19,27,2010,1,2026-12-09,706,1948,2026-12-31
+Zwickau,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/zwickau/,2026-11-23,1,cm of snow on the ground that morning,2026-11-23,true,11-25,28,2010,4,2026-12-22,348,1969,2026-12-31
+Kaiserslautern,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/kaiserslautern/,2026-01-12,2,cm of snow on the ground that morning,2026-01-12,false,12-13,21,2010,1,2026-12-09,728,1939,2026-12-30
+Schwerin,Mecklenburg-Vorpommern,DE,https://simonbot-dev.github.io/last-snow/de/schwerin/,2026-12-15,1,cm of snow on the ground that morning,2026-12-15,true,12-08,28,2021,2,2026-12-14,674,1900,2026-12-31
+Düren,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/dueren/,2026-02-16,4,cm of snow on the ground that morning,2026-02-16,false,12-26,27,2010,1,,673,1937,2026-12-31
+Esslingen am Neckar,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/esslingen/,2026-01-26,7,cm of snow on the ground that morning,2026-12-09,false,12-03,28,2010,2,2026-12-22,712,1936,2026-12-31
+Hanau,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/hanau/,2026-02-05,1,cm of snow on the ground that morning,2026-02-05,false,12-12,27,2010,2,2026-12-08,725,1947,2026-12-31
+Cottbus,Brandenburg,DE,https://simonbot-dev.github.io/last-snow/de/cottbus/,2026-02-21,4,cm of snow on the ground that morning,2026-12-14,false,12-10,28,2010,3,2026-12-21,696,1888,2026-12-31
+Wilhelmshaven,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/wilhelmshaven/,2026-02-17,2,cm of snow on the ground that morning,2026-02-17,false,12-22,25,2010,1,2026-12-07,778,1916,2026-12-31
+Villingen-Schwenningen,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/villingen-schwenningen/,2026-04-01,6,cm of snow on the ground that morning,2026-04-01,false,11-18,30,2025,10,2026-12-31,316,1936,2026-12-31
+Konstanz,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/konstanz/,2026-01-08,4,cm of snow on the ground that morning,2026-12-09,false,12-01,29,1996,0,2026-12-22,666,1955,2026-12-31
+Worms,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/worms/,2026-01-12,1,cm of snow on the ground that morning,2026-01-12,false,12-16,26,1996,0,2026-12-22,742,1947,2026-12-31
+Marburg,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/marburg/,2026-02-20,3,cm of snow on the ground that morning,2026-02-20,false,12-01,23,2010,1,2026-12-12,387,1946,2026-12-31
+Neumünster,Schleswig-Holstein,DE,https://simonbot-dev.github.io/last-snow/de/neumuenster/,2026-12-13,6,cm of snow on the ground that morning,2026-12-13,true,12-07,29,2021,4,2026-12-17,703,1888,2026-12-30
+Bayreuth,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/bayreuth/,2026-12-10,2,cm of snow on the ground that morning,2026-12-10,true,11-24,30,2010,3,2026-12-20,312,1901,2026-12-31
+Gießen,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/giessen/,2026-02-21,4,cm of snow on the ground that morning,2026-12-09,false,12-09,28,2010,1,2026-12-12,386,1939,2026-12-31
+Lüneburg,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/lueneburg/,2026-12-13,1,cm of snow on the ground that morning,2026-12-13,true,12-02,28,2010,3,2026-12-14,1012,1951,2026-12-31
+Bamberg,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/bamberg/,2026-12-10,1,cm of snow on the ground that morning,2026-12-10,true,12-07,28,2010,2,2026-12-21,421,1936,2026-12-31
+Lippstadt,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/lippstadt/,2026-02-16,3,cm of snow on the ground that morning,2026-02-16,false,12-19,27,2010,1,2026-12-06,716,1950,2026-12-31
+Neuwied,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/neuwied/,2026-02-16,1,cm of snow on the ground that morning,2026-11-26,false,12-29,13,1986,0,2026-12-07,716,1950,2026-12-31
+Plauen,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/plauen/,2026-12-10,1,cm of snow on the ground that morning,2026-12-13,true,12-02,23,2010,3,2026-12-23,384,1921,2026-12-31
+Herford,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/herford/,2026-02-16,3,cm of snow on the ground that morning,2026-11-23,false,12-07,28,2010,1,2026-12-07,740,1936,2026-12-31
+Weimar,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/weimar/,2026-11-28,1,cm of snow on the ground that morning,2026-11-28,true,11-25,19,2010,2,2026-12-23,340,1949,2026-12-31
+Fulda,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/fulda/,2026-12-09,2,cm of snow on the ground that morning,2026-12-09,true,12-01,24,2010,2,2026-12-22,384,1885,2026-12-31
+Kempten (Allgäu),Bayern,DE,https://simonbot-dev.github.io/last-snow/de/kempten/,2026-11-23,1,cm of snow on the ground that morning,2026-12-31,true,11-20,28,2024,9,2026-12-30,296,1952,2026-12-31
+Schwäbisch Gmünd,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/schwaebisch-gmuend/,2026-01-31,1,cm of snow on the ground that morning,2026-01-31,false,12-03,29,2001,1,2026-12-23,641,1951,2026-12-31
+Sindelfingen,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/sindelfingen/,2026-02-15,1,cm of snow on the ground that morning,2026-02-15,false,11-29,29,2010,2,2026-12-22,363,1952,2026-12-31
+Brandenburg an der Havel,Brandenburg,DE,https://simonbot-dev.github.io/last-snow/de/brandenburg/,2026-02-20,3,cm of snow on the ground that morning,2026-02-20,false,12-18,28,2010,1,2026-12-23,712,1948,2026-12-31
+Stralsund,Mecklenburg-Vorpommern,DE,https://simonbot-dev.github.io/last-snow/de/stralsund/,2026-12-15,3,cm of snow on the ground that morning,2026-12-15,true,12-12,26,2021,4,2026-12-14,406,2000,2026-12-31
+Friedrichshafen,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/friedrichshafen/,2026-02-20,1,cm of snow on the ground that morning,2026-02-20,false,11-26,30,2005,2,2026-12-22,381,1946,2026-12-31
+Görlitz,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/goerlitz/,2026-12-13,1,cm of snow on the ground that morning,2026-12-14,true,11-26,29,2010,3,2026-12-14,693,1880,2026-12-31
+Euskirchen,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/euskirchen/,2026-01-29,1,cm of snow on the ground that morning,2026-01-29,false,12-22,26,2010,1,2026-12-07,698,1937,2026-12-31
+Baden-Baden,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/baden-baden/,2026-01-12,4,cm of snow on the ground that morning,2026-01-12,false,12-20,28,2001,1,2026-12-22,723,1949,2026-12-31
+Schweinfurt,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/schweinfurt/,2026-02-17,4,cm of snow on the ground that morning,2026-02-17,false,12-01,30,2010,2,2026-12-09,375,1946,2026-12-31
+Gummersbach,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/gummersbach/,2026-02-20,3,cm of snow on the ground that morning,2026-02-20,false,12-02,21,2010,1,2026-12-08,380,2005,2026-12-31
+Greifswald,Mecklenburg-Vorpommern,DE,https://simonbot-dev.github.io/last-snow/de/greifswald/,2026-12-15,1,cm of snow on the ground that morning,2026-12-15,true,12-06,29,2021,4,2026-12-14,714,1898,2026-12-31
+Cuxhaven,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/cuxhaven/,2026-02-17,1,cm of snow on the ground that morning,2026-02-20,false,12-24,26,2010,1,2026-12-06,1794,1946,2026-12-31
+Emden,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/emden/,2026-02-17,1,cm of snow on the ground that morning,2026-02-17,false,12-25,27,2010,2,2026-12-04,722,1947,2026-12-31
+Passau,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/passau/,2026-12-12,1,cm of snow on the ground that morning,2026-12-13,true,11-25,28,2010,7,2026-12-20,327,1948,2026-12-31
+Speyer,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/speyer/,2026-01-26,1,cm of snow on the ground that morning,2026-01-26,false,12-23,27,1996,0,2026-12-08,783,1948,2026-12-31
+Heidenheim,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/heidenheim/,2026-02-21,1,cm of snow on the ground that morning,2026-02-21,false,12-01,29,2010,5,2026-12-22,388,1947,2026-12-31
+Neunkirchen,Saarland,DE,https://simonbot-dev.github.io/last-snow/de/neunkirchen/,2026-12-09,2,cm of snow on the ground that morning,2026-12-09,true,12-19,28,2010,2,2026-12-17,747,1970,2026-12-31
+Hof,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/hof/,2026-12-12,2,cm of snow on the ground that morning,2026-12-31,true,11-13,30,2024,8,2026-12-20,316,1947,2026-12-31
+Kleve,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/kleve/,2026-02-19,2,cm of snow on the ground that morning,2026-02-19,false,12-20,28,2010,1,2026-11-28,1365,1906,2026-12-31
+Lörrach,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/loerrach/,2026-01-11,3,cm of snow on the ground that morning,2026-01-11,false,12-11,25,1990,0,2026-12-30,687,1953,2026-12-31
+Albstadt,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/albstadt/,2026-12-13,2,cm of snow on the ground that morning,2026-12-31,true,11-11,27,2024,11,2026-12-31,278,1947,2026-12-31
+Gotha,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/gotha/,2026-02-18,1,cm of snow on the ground that morning,2026-03-28,false,11-28,23,2010,1,2026-12-23,373,1945,2026-12-31
+Singen,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/singen/,2026-02-19,3,cm of snow on the ground that morning,2026-02-19,false,12-01,30,1996,0,2026-12-22,368,1937,2026-12-31
+Stade,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/stade/,2026-02-20,2,cm of snow on the ground that morning,2026-02-20,false,12-17,30,2010,1,2026-12-17,681,1951,2026-12-31
+Hennef,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/hennef/,2026-02-19,2,cm of snow on the ground that morning,2026-02-19,false,12-09,29,2010,1,2026-12-08,638,1962,2026-12-30
+Wismar,Mecklenburg-Vorpommern,DE,https://simonbot-dev.github.io/last-snow/de/wismar/,2026-12-14,6,cm of snow on the ground that morning,2026-12-14,true,12-17,29,2021,3,2026-12-14,675,1872,2026-12-31
+Amberg,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/amberg/,2026-12-09,1,cm of snow on the ground that morning,2026-12-09,true,11-29,30,2010,4,2026-12-20,367,1955,2026-12-31
+Straubing,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/straubing/,2026-12-09,1,cm of snow on the ground that morning,2026-12-13,true,11-29,28,2010,3,2026-12-20,354,1949,2026-12-31
+Lahr,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/lahr/,2026-01-12,1,cm of snow on the ground that morning,2026-12-09,false,12-19,27,1996,0,2026-12-16,746,1950,2026-12-31
+Pirmasens,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/pirmasens/,2026-12-09,3,cm of snow on the ground that morning,2026-12-09,true,11-30,22,1970,0,2026-12-11,354,1950,2026-12-29
+Goslar,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/goslar/,2026-02-10,2,cm of snow on the ground that morning,2026-02-10,false,12-17,19,2010,1,2026-12-22,364,1936,2026-12-31
+Bad Kreuznach,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/bad-kreuznach/,2026-02-19,2,cm of snow on the ground that morning,2026-02-19,false,12-22,28,2010,1,2026-12-17,744,1930,2026-12-31
+Rottenburg,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/rottenburg/,2026-04-01,3,cm of snow on the ground that morning,2026-04-01,false,11-22,30,2003,2,2026-12-22,384,1947,2026-12-31
+Freising,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/freising/,2026-12-09,6,cm of snow on the ground that morning,2026-12-12,true,11-29,29,2010,2,2026-12-31,324,1936,2026-12-31
+Weiden,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/weiden/,2026-12-12,1,cm of snow on the ground that morning,2026-12-13,true,11-24,29,2010,4,2026-12-20,353,1947,2026-12-31
+Bautzen,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/bautzen/,2026-12-13,4,cm of snow on the ground that morning,2026-12-13,true,11-27,28,2010,2,2026-12-23,694,1936,2026-12-31
+Coburg,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/coburg/,2026-12-10,5,cm of snow on the ground that morning,2026-12-13,true,12-03,25,2010,4,2026-12-13,362,1947,2026-12-31
+Bietigheim-Bissingen,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/bietigheim-bissingen/,2026-01-26,4,cm of snow on the ground that morning,2026-01-26,false,12-03,29,2003,2,2026-12-22,669,1949,2026-12-31
+Seevetal,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/seevetal/,2026-12-13,1,cm of snow on the ground that morning,2026-12-13,true,12-18,29,2010,1,2026-12-12,707,1936,2026-12-31
+Memmingen,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/memmingen/,2026-03-31,5,cm of snow on the ground that morning,2026-03-31,false,11-21,29,2025,4,2026-12-22,300,1961,2026-12-30
+Borken,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/borken/,2026-02-16,2,cm of snow on the ground that morning,2026-02-16,false,12-17,19,2010,1,2026-12-12,714,2004,2026-12-31
+Pinneberg,Schleswig-Holstein,DE,https://simonbot-dev.github.io/last-snow/de/pinneberg/,2026-12-13,1,cm of snow on the ground that morning,2026-12-13,true,12-17,30,2010,2,2026-12-12,429,1936,2026-12-31
+Kirchheim unter Teck,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/kirchheim-unter-teck/,2026-01-31,1,cm of snow on the ground that morning,2026-01-31,false,12-04,28,2003,1,2026-12-23,684,1953,2026-12-31
+Halberstadt,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/halberstadt/,2026-02-09,1,cm of snow on the ground that morning,2026-02-09,false,12-07,21,2010,1,2026-12-22,716,1945,2026-12-31
+Dippoldiswalde,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/dippoldiswalde/,2026-12-14,4,cm of snow on the ground that morning,2026-12-14,true,11-23,29,2010,2,2026-12-26,358,1954,2026-12-31
+Altenburg,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/altenburg/,2026-02-17,2,cm of snow on the ground that morning,2026-02-17,false,11-28,29,2010,2,2026-12-23,693,1899,2026-12-31
+Saarlouis,Saarland,DE,https://simonbot-dev.github.io/last-snow/de/saarlouis/,2026-01-12,5,cm of snow on the ground that morning,2026-12-08,false,12-16,18,1996,0,2026-12-09,422,1951,2026-12-31
+Mühlhausen,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/muehlhausen/,2026-02-17,4,cm of snow on the ground that morning,2026-02-17,false,11-28,20,2010,2,2026-12-23,702,2005,2026-12-31
+Stendal,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/stendal/,2026-02-21,2,cm of snow on the ground that morning,2026-02-21,false,12-18,20,2010,1,2026-12-23,701,1937,2026-12-31
+Buchholz in der Nordheide,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/buchholz-in-der-nordheide/,2026-02-20,3,cm of snow on the ground that morning,2026-02-20,false,12-07,28,2010,1,2026-12-12,1015,1962,2026-12-31
+Sinsheim,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/sinsheim/,2026-01-26,3,cm of snow on the ground that morning,2026-01-26,false,12-19,26,1996,0,2026-12-17,718,1947,2026-12-31
+Uelzen,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/uelzen/,2026-02-21,2,cm of snow on the ground that morning,2026-02-21,false,12-06,20,2010,1,2026-12-12,720,1951,2026-12-31
+Bernau bei Berlin,Brandenburg,DE,https://simonbot-dev.github.io/last-snow/de/bernau-bei-berlin/,2026-12-15,4,cm of snow on the ground that morning,2026-12-15,true,12-03,29,2010,2,2026-12-23,702,1948,2026-12-31
+Wernigerode,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/wernigerode/,2026-02-20,1,cm of snow on the ground that morning,2026-12-12,false,12-17,19,2010,1,2026-12-23,356,1936,2026-12-31
+Geldern,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/geldern/,2026-01-29,1,cm of snow on the ground that morning,2026-01-29,false,12-27,25,2010,2,2026-11-28,1097,1963,2026-12-31
+Limburg an der Lahn,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/limburg/,2026-02-20,1,cm of snow on the ground that morning,2026-02-20,false,12-02,27,2010,2,2026-12-17,660,1947,2026-12-31
+Fürstenfeldbruck,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/fuerstenfeldbruck/,2026-12-09,4,cm of snow on the ground that morning,2026-12-09,true,11-25,30,2005,3,2026-12-23,325,1955,2026-12-31
+Höxter,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/hoexter/,2026-02-16,3,cm of snow on the ground that morning,2026-02-16,false,12-19,19,2010,1,2026-12-22,723,1954,2026-12-31
+Königs Wusterhausen,Brandenburg,DE,https://simonbot-dev.github.io/last-snow/de/koenigs-wusterhausen/,2026-12-15,1,cm of snow on the ground that morning,2026-12-15,true,12-08,29,2010,2,2026-12-23,709,1936,2026-12-31
+Bernburg,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/bernburg/,2026-02-17,3,cm of snow on the ground that morning,2026-02-17,false,12-06,29,2010,1,2026-12-23,632,1898,2026-12-31
+Idar-Oberstein,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/idar-oberstein/,2026-02-20,3,cm of snow on the ground that morning,2026-02-20,false,12-01,30,2010,2,,444,1960,2026-12-31
+Deggendorf,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/deggendorf/,2026-12-14,3,cm of snow on the ground that morning,2026-12-14,true,11-26,30,2010,7,2026-12-20,342,1941,2026-12-29
+Northeim,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/northeim/,2026-02-19,3,cm of snow on the ground that morning,2026-02-19,false,12-03,30,2010,2,2026-12-22,385,1951,2026-12-31
+Bad Hersfeld,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/bad-hersfeld/,2026-02-16,7,cm of snow on the ground that morning,2026-12-12,false,12-03,26,2010,2,2026-12-09,665,1949,2026-12-31
+Wittenberg,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/wittenberg/,2026-02-17,3,cm of snow on the ground that morning,2026-12-14,false,12-11,23,2010,3,2026-12-23,708,1937,2026-12-31
+Zeitz,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/zeitz/,2026-11-23,1,cm of snow on the ground that morning,2026-11-23,true,12-02,29,2010,2,2026-12-12,699,1952,2026-12-31
+Senftenberg,Brandenburg,DE,https://simonbot-dev.github.io/last-snow/de/senftenberg/,2026-12-14,2,cm of snow on the ground that morning,2026-12-14,true,12-01,29,2010,3,2026-12-23,694,1996,2026-12-31
+Köthen,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/koethen/,2026-02-17,5,cm of snow on the ground that morning,2026-02-17,false,12-06,29,2010,1,2026-12-23,631,1898,2026-12-31
+Neuburg an der Donau,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/neuburg/,2026-12-09,1,cm of snow on the ground that morning,2026-12-09,true,12-01,29,2010,2,,422,1941,2026-12-31
+Rendsburg,Schleswig-Holstein,DE,https://simonbot-dev.github.io/last-snow/de/rendsburg/,2026-12-14,6,cm of snow on the ground that morning,2026-12-14,true,12-18,29,2021,3,2026-12-18,641,1973,2026-12-31
+Schwandorf,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/schwandorf/,2026-12-09,2,cm of snow on the ground that morning,2026-12-09,true,11-26,30,2010,5,2026-12-20,383,1955,2026-12-31
+Lennestadt,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/lennestadt/,2026-03-27,2,cm of snow on the ground that morning,2026-03-27,false,11-30,30,2010,2,2026-12-07,345,1938,2026-12-30
+Bad Neuenahr-Ahrweiler,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/bad-neuenahr-ahrweiler/,2026-01-11,1,cm of snow on the ground that morning,2026-01-11,false,12-26,26,2010,1,2026-12-07,723,1948,2026-12-31
+Lüdinghausen,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/luedinghausen/,2026-02-16,4,cm of snow on the ground that morning,2026-02-16,false,12-16,18,2010,1,2026-11-29,1097,1950,2026-12-31
+Emmendingen,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/emmendingen/,2026-01-11,2,cm of snow on the ground that morning,2026-01-11,false,12-15,28,1996,0,2026-12-22,717,1936,2026-12-31
+Ilmenau,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/ilmenau/,2026-11-29,1,cm of snow on the ground that morning,2026-11-29,true,11-20,30,2010,4,2026-12-23,322,1923,2026-12-31
+Brilon,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/brilon/,2026-03-27,1,cm of snow on the ground that morning,2026-03-27,false,11-22,30,2010,3,2026-12-07,330,1937,2026-12-30
+Sankt Wendel,Saarland,DE,https://simonbot-dev.github.io/last-snow/de/sankt-wendel/,2026-02-19,1,cm of snow on the ground that morning,2026-12-12,false,12-03,30,2010,2,2026-12-09,422,1957,2026-12-31
+Lauf an der Pegnitz,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/lauf/,2026-12-10,4,cm of snow on the ground that morning,2026-12-10,true,11-25,30,2010,3,2026-12-31,377,1934,2026-12-31
+Rahden,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/rahden/,2026-02-16,6,cm of snow on the ground that morning,2026-02-16,false,12-22,28,2010,2,2026-12-12,731,1951,2026-12-30
+Garmisch-Partenkirchen,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/garmisch-partenkirchen/,2026-12-13,2,cm of snow on the ground that morning,2026-12-31,true,11-09,30,2024,13,2026-12-31,288,1936,2026-12-31
+Zittau,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/zittau/,2026-12-13,1,cm of snow on the ground that morning,2026-12-13,true,12-01,24,2010,2,2026-12-27,330,1951,2026-12-31
+Rottweil,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/rottweil/,2026-04-01,1,cm of snow on the ground that morning,2026-04-01,false,11-22,28,2005,2,2026-12-22,350,1957,2026-12-31
+Ellwangen,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/ellwangen/,2026-12-09,2,cm of snow on the ground that morning,2026-12-09,true,11-26,30,2010,4,2026-12-27,342,1946,2026-12-31
+Diepholz,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/diepholz/,2026-02-16,4,cm of snow on the ground that morning,2026-03-26,false,12-31,29,2010,1,2026-12-20,738,1951,2026-12-31
+Roth,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/roth/,2026-12-09,1,cm of snow on the ground that morning,2026-12-11,true,11-29,28,2001,1,2026-12-31,386,1951,2026-12-31
+Geisenheim,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/geisenheim/,2026-02-20,1,cm of snow on the ground that morning,2026-12-08,false,12-20,28,2010,1,2026-12-08,747,1930,2026-12-31
+Aschersleben,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/aschersleben/,2026-02-09,1,cm of snow on the ground that morning,2026-02-09,false,12-18,29,2010,1,2026-12-23,632,1898,2026-12-31
+Wertheim,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/wertheim/,2026-02-20,3,cm of snow on the ground that morning,2026-02-20,false,12-04,28,2010,2,2026-12-17,725,1901,2026-12-31
+Mühldorf am Inn,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/muehldorf-am-inn/,2026-12-09,5,cm of snow on the ground that morning,2026-12-13,true,11-29,27,2010,6,2026-12-31,344,1953,2026-12-31
+Lindau,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/lindau/,2026-03-31,1,cm of snow on the ground that morning,2026-03-31,false,11-24,30,2024,6,2026-12-30,314,1988,2026-12-31
+Achern,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/achern/,2026-01-08,4,cm of snow on the ground that morning,2026-01-08,false,12-30,28,2001,1,2026-12-22,744,1947,2026-12-31
+Bassum,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/bassum/,2026-02-17,3,cm of snow on the ground that morning,2026-02-17,false,12-23,29,2010,1,2026-12-20,800,1890,2026-12-31
+Schleswig,Schleswig-Holstein,DE,https://simonbot-dev.github.io/last-snow/de/schleswig/,2026-12-14,5,cm of snow on the ground that morning,2026-12-14,true,12-10,29,2021,3,2026-12-14,658,1947,2026-12-31
+Freudenstadt,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/freudenstadt/,2026-04-02,1,cm of snow on the ground that morning,2026-12-31,false,11-18,29,2024,11,2026-12-31,301,1950,2026-12-31
+Calw,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/calw/,2026-02-19,2,cm of snow on the ground that morning,2026-02-19,false,11-25,30,2010,3,2026-12-22,330,1974,2026-12-31
+Sangerhausen,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/sangerhausen/,2026-02-17,4,cm of snow on the ground that morning,2026-12-12,false,12-04,30,2010,2,2026-12-23,393,1953,2026-12-31
+Marienberg,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/marienberg/,2026-12-15,2,cm of snow on the ground that morning,2026-12-27,true,11-18,21,2024,5,2026-12-23,282,1947,2026-12-31
+Idstein,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/idstein/,2026-02-20,2,cm of snow on the ground that morning,2026-02-20,false,11-28,25,2010,1,2026-12-09,358,1942,2026-12-31
+Öhringen,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/oehringen/,2026-01-28,2,cm of snow on the ground that morning,2026-12-09,false,12-15,29,2003,2,2026-12-17,642,1947,2026-12-31
+Treuen,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/treuen/,2026-12-13,2,cm of snow on the ground that morning,2026-12-13,true,11-20,23,2010,3,2026-12-23,320,1921,2026-12-31
+Bad Mergentheim,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/bad-mergentheim/,2026-12-09,2,cm of snow on the ground that morning,2026-12-09,true,12-03,27,2010,2,2026-12-19,403,1947,2026-12-31
+Weißwasser,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/weisswasser/,2026-12-13,8,cm of snow on the ground that morning,2026-12-13,true,11-27,22,2010,3,2026-12-23,319,1936,2026-12-31
+Soltau,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/soltau/,2026-02-20,2,cm of snow on the ground that morning,2026-03-26,false,12-06,27,2010,1,2026-12-22,1056,1940,2026-12-31
+Seesen,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/seesen/,2026-02-08,3,cm of snow on the ground that morning,2026-02-08,false,12-06,29,2010,3,2026-12-22,632,1937,2026-12-31
+Gelnhausen,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/gelnhausen/,2026-02-20,3,cm of snow on the ground that morning,2026-02-20,false,12-01,25,2010,2,2026-12-09,379,1935,2026-12-31
+Groß-Umstadt,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/gross-umstadt/,2026-02-19,3,cm of snow on the ground that morning,2026-02-19,false,12-11,29,2001,1,2026-12-08,614,1947,2026-12-31
+Guben,Brandenburg,DE,https://simonbot-dev.github.io/last-snow/de/guben/,2026-12-15,1,cm of snow on the ground that morning,2026-12-15,true,12-16,25,2010,2,2026-12-22,669,2000,2026-12-31
+Meiningen,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/meiningen/,2026-12-09,1,cm of snow on the ground that morning,2026-12-31,true,11-23,29,2010,7,2026-12-13,317,1979,2026-12-31
+Waren,Mecklenburg-Vorpommern,DE,https://simonbot-dev.github.io/last-snow/de/waren/,2026-12-15,2,cm of snow on the ground that morning,2026-12-15,true,12-26,10,2021,1,2026-12-14,695,1889,2026-12-31
+Weilheim,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/weilheim/,2026-11-30,3,cm of snow on the ground that morning,2026-11-30,true,11-26,29,2024,4,2026-12-31,325,1986,2026-12-31
+Kitzingen,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/kitzingen/,2026-12-09,2,cm of snow on the ground that morning,2026-12-09,true,12-19,30,2001,1,2026-12-19,404,1947,2026-12-31
+Geringswalde,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/geringswalde/,2026-11-30,1,cm of snow on the ground that morning,2026-11-30,true,12-02,22,2010,1,2026-12-23,384,2004,2026-12-31
+Bad Kissingen,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/bad-kissingen/,2026-02-16,8,cm of snow on the ground that morning,2026-12-09,false,12-03,30,2010,2,2026-12-09,365,1946,2026-12-31
+Traunreut,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/traunreut/,2026-02-20,8,cm of snow on the ground that morning,2026-02-20,false,11-24,30,2010,6,2026-12-23,339,1945,2026-12-31
+Eschwege,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/eschwege/,2026-02-17,1,cm of snow on the ground that morning,2026-02-17,false,12-03,29,2010,3,2026-12-07,675,1947,2026-12-31
+Prenzlau,Brandenburg,DE,https://simonbot-dev.github.io/last-snow/de/prenzlau/,2026-12-15,3,cm of snow on the ground that morning,2026-12-15,true,12-19,15,2021,3,2026-12-15,701,1973,2026-12-31
+Husum,Schleswig-Holstein,DE,https://simonbot-dev.github.io/last-snow/de/husum/,2026-12-13,2,cm of snow on the ground that morning,2026-12-13,true,12-17,21,2010,2,2026-12-12,735,1880,2026-12-31
+Haßloch,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/hassloch/,2026-01-06,1,cm of snow on the ground that morning,2026-01-06,false,01-04,27,1996,0,2026-12-19,737,1951,2026-12-31
+Bad Berleburg,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/bad-berleburg/,2026-03-30,2,cm of snow on the ground that morning,2026-03-30,false,11-19,30,2010,5,2026-12-13,303,1987,2026-12-31
+Friesoythe,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/friesoythe/,2026-02-17,2,cm of snow on the ground that morning,2026-03-26,false,12-22,20,2000,1,2026-12-21,800,1947,2026-12-31
+Seehausen in der Altmark,Brandenburg,DE,https://simonbot-dev.github.io/last-snow/de/seehausen-in-der-altmark/,2026-12-14,1,cm of snow on the ground that morning,2026-12-14,true,12-05,28,2010,2,2026-12-23,723,1977,2026-12-31
+Cham,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/cham/,2026-12-10,3,cm of snow on the ground that morning,2026-12-10,true,11-23,30,2010,3,2026-12-20,354,1948,2026-12-31
+Oberstdorf,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/oberstdorf/,2026-12-13,4,cm of snow on the ground that morning,2026-12-31,true,11-13,29,2024,16,2026-12-31,279,1910,2026-12-31
+Mittenwald,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/mittenwald/,2026-12-28,2,cm of snow on the ground that morning,2026-12-28,true,10-30,28,2024,12,2026-12-31,291,1937,2026-12-31
+Norderney,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/norderney/,2026-02-16,2,cm of snow on the ground that morning,2026-02-17,false,01-07,24,2010,1,2026-12-05,1025,1897,2026-12-31
+Braunlage,Niedersachsen,DE,https://simonbot-dev.github.io/last-snow/de/braunlage/,2026-12-13,7,cm of snow on the ground that morning,2026-12-31,true,11-18,30,2024,15,2026-12-22,296,1932,2026-12-31
+Putbus,Mecklenburg-Vorpommern,DE,https://simonbot-dev.github.io/last-snow/de/putbus/,2026-12-15,1,cm of snow on the ground that morning,2026-12-15,true,12-18,15,2010,1,2026-12-14,739,1887,2026-12-31
+List,Schleswig-Holstein,DE,https://simonbot-dev.github.io/last-snow/de/list/,2026-12-13,3,cm of snow on the ground that morning,2026-12-13,true,12-31,23,2010,1,2026-12-13,1015,1937,2026-12-31
+Hinterzarten,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/hinterzarten/,2026-03-27,10,cm of snow on the ground that morning,2026-03-27,false,11-26,30,2024,2,2026-12-13,393,1990,2026-12-31
+Fichtelberg in Oberfranken,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/fichtelberg-in-oberfranken/,2026-12-14,5,cm of snow on the ground that morning,2026-12-14,true,11-18,30,2024,11,2026-12-21,281,1948,2026-12-31
+Müllheim,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/muellheim/,2025-02-14,2,cm of snow on the ground that morning,2025-02-14,false,12-04,25,1996,0,2026-12-22,707,1947,2026-12-31
+Kiefersfelden,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/kiefersfelden/,2026-12-14,2,cm of snow on the ground that morning,2026-12-14,true,11-15,26,2024,10,2026-12-31,286,1950,2026-12-31
+Helgoland,Schleswig-Holstein,DE,https://simonbot-dev.github.io/last-snow/de/helgoland/,2026-02-06,7,cm of snow on the ground that morning,2026-02-17,false,01-14,21,2010,1,2026-11-28,1451,1952,2026-12-31
+Brocken,Sachsen-Anhalt,DE,https://simonbot-dev.github.io/last-snow/de/brocken/,2026-12-17,1,cm of snow on the ground that morning,2026-12-31,true,10-29,28,2024,20,2026-12-31,261,1896,2026-12-31
+Feldberg im Schwarzwald,Baden-Württemberg,DE,https://simonbot-dev.github.io/last-snow/de/feldberg-im-schwarzwald/,2026-12-31,43,cm of snow on the ground that morning,2026-12-31,true,10-16,23,2026,20,2026-12-31,206,1945,2026-12-31
+Fichtelberg im Erzgebirge,Sachsen,DE,https://simonbot-dev.github.io/last-snow/de/fichtelberg-im-erzgebirge/,2026-12-31,51,cm of snow on the ground that morning,2026-12-31,true,10-21,29,2026,25,2026-12-31,216,1904,2026-12-31
+Großer Arber,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/grosser-arber/,2026-12-31,127,cm of snow on the ground that morning,2026-12-31,true,10-11,24,2026,22,2026-12-31,212,1982,2026-12-31
+Hohenpeißenberg,Bayern,DE,https://simonbot-dev.github.io/last-snow/de/hohenpeissenberg/,2026-12-13,4,cm of snow on the ground that morning,2026-12-31,true,11-02,30,2025,12,2026-12-31,250,1937,2026-12-31
+Kahler Asten,Nordrhein-Westfalen,DE,https://simonbot-dev.github.io/last-snow/de/kahler-asten/,2026-12-13,7,cm of snow on the ground that morning,2026-12-31,true,11-17,30,2024,15,2026-12-31,261,1927,2026-12-31
+Kleiner Feldberg im Taunus,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/kleiner-feldberg-im-taunus/,2026-12-13,1,cm of snow on the ground that morning,2026-12-31,true,11-23,21,2010,4,2026-12-31,278,1936,2026-12-31
+Schmücke im Thüringer Wald,Thüringen,DE,https://simonbot-dev.github.io/last-snow/de/schmuecke-im-thueringer-wald/,2026-12-28,2,cm of snow on the ground that morning,2026-12-31,true,11-10,24,2024,16,2026-12-31,262,1936,2026-12-31
+Wasserkuppe,Hessen,DE,https://simonbot-dev.github.io/last-snow/de/wasserkuppe/,2026-12-13,4,cm of snow on the ground that morning,2026-12-31,true,11-07,30,2024,14,2026-12-31,246,1945,2026-12-31
+Weinbiet,Rheinland-Pfalz,DE,https://simonbot-dev.github.io/last-snow/de/weinbiet/,2026-02-20,1,cm of snow on the ground that morning,2026-12-31,false,11-27,25,2010,2,2026-12-13,631,1953,2026-12-31

@@ -1,0 +1,143 @@
+# Schon da?
+
+> Was in Deutschland gerade blüht, reift und fliegt, und wann es sonst so weit ist: aus Millionen Meldungen seit 1951, jeden Tag neu.
+
+Jede Seite beantwortet eine Frage ("Wann blüht der Flieder?") mit dem typischen Datum in Deutschland, je Bundesland, dem Vergleich mit 1961 bis 1990 und dem aktuellen Stand.
+
+- [Stand von heute, alles in einer Datei](https://simonbot-dev.github.io/schon-da/stand.json)
+- [Alle Daten als Tabelle](https://simonbot-dev.github.io/schon-da/schon-da.csv)
+- [Bundesländer](https://simonbot-dev.github.io/schon-da/bundeslaender.csv)
+- [Jedes Jahr seit 1951](https://simonbot-dev.github.io/schon-da/jahre.csv)
+- [Rechenweg und Quellen](https://simonbot-dev.github.io/schon-da/daten/)
+- Model Context Protocol, nur lesend: https://br-nameless-sunset-bh1tgxd3-schonda.compute.c-10.eu-central-1.aws.neon.tech/
+
+## Fragen
+
+- [Wann blüht die Hasel?](https://simonbot-dev.github.io/schon-da/haselbluete/): meist um den 5. Februar
+- [Wann blühen Schneeglöckchen?](https://simonbot-dev.github.io/schon-da/schneegloeckchen/): meist um den 12. Februar
+- [Wann blüht die Erle?](https://simonbot-dev.github.io/schon-da/erlenbluete/): meist um den 27. Februar
+- [Wann blüht Huflattich?](https://simonbot-dev.github.io/schon-da/huflattich/): meist um den 13. März
+- [Wann blüht die Kornelkirsche?](https://simonbot-dev.github.io/schon-da/kornelkirsche/): meist um den 7. März
+- [Wann blühen Weidenkätzchen?](https://simonbot-dev.github.io/schon-da/weidenkaetzchen/): meist um den 14. März
+- [Wann blüht die Forsythie?](https://simonbot-dev.github.io/schon-da/forsythie/): meist um den 19. März
+- [Wann blühen Buschwindröschen?](https://simonbot-dev.github.io/schon-da/buschwindroeschen/): meist um den 25. März
+- [Wann blüht die Schlehe?](https://simonbot-dev.github.io/schon-da/schlehenbluete/): meist um den 4. April
+- [Wann blüht der Ahorn?](https://simonbot-dev.github.io/schon-da/ahornbluete/): meist um den 8. April
+- [Wann blüht die Birke?](https://simonbot-dev.github.io/schon-da/birkenbluete/): meist um den 14. April
+- [Wann blüht Löwenzahn?](https://simonbot-dev.github.io/schon-da/loewenzahn/): meist um den 5. April
+- [Wann ist Kirschblüte?](https://simonbot-dev.github.io/schon-da/kirschbluete/): meist um den 12. April
+- [Wann blühen Birnbäume?](https://simonbot-dev.github.io/schon-da/birnenbluete/): meist um den 15. April
+- [Wann ist Apfelblüte?](https://simonbot-dev.github.io/schon-da/apfelbluete/): meist um den 21. April
+- [Wann blüht der Raps?](https://simonbot-dev.github.io/schon-da/rapsbluete/): meist um den 20. April
+- [Wann blüht der Flieder?](https://simonbot-dev.github.io/schon-da/fliederbluete/): meist um den 29. April
+- [Wann blühen die Kastanien?](https://simonbot-dev.github.io/schon-da/kastanienbluete/): meist um den 2. Mai
+- [Wann blüht die Eberesche?](https://simonbot-dev.github.io/schon-da/eberesche/): meist um den 6. Mai
+- [Wann blüht der Weißdorn?](https://simonbot-dev.github.io/schon-da/weissdorn/): meist um den 4. Mai
+- [Wann blühen die ersten Gräser?](https://simonbot-dev.github.io/schon-da/graeserbluete/): meist um den 11. Mai
+- [Wann blüht die Robinie?](https://simonbot-dev.github.io/schon-da/robinienbluete/): meist um den 24. Mai
+- [Wann blüht der Holunder?](https://simonbot-dev.github.io/schon-da/holunderbluete/): meist um den 23. Mai
+- [Wann blühen Heckenrosen?](https://simonbot-dev.github.io/schon-da/heckenrose/): meist um den 24. Mai
+- [Wann blüht die Linde?](https://simonbot-dev.github.io/schon-da/lindenbluete/): meist um den 14. Juni
+- [Wann blühen Sonnenblumen?](https://simonbot-dev.github.io/schon-da/sonnenblumen/): meist um den 11. Juli
+- [Wann blüht Beifuß?](https://simonbot-dev.github.io/schon-da/beifuss/): meist um den 22. Juli
+- [Wann blüht die Heide?](https://simonbot-dev.github.io/schon-da/heidebluete/): meist um den 8. August
+- [Wann blühen Herbstzeitlosen?](https://simonbot-dev.github.io/schon-da/herbstzeitlose/): meist um den 3. September
+- [Wann treiben die ersten Sträucher aus?](https://simonbot-dev.github.io/schon-da/stachelbeere-blaetter/): meist um den 27. März
+- [Wann werden die Birken grün?](https://simonbot-dev.github.io/schon-da/birke-gruen/): meist um den 10. April
+- [Wann werden Kastanien grün?](https://simonbot-dev.github.io/schon-da/kastanie-gruen/): meist um den 12. April
+- [Wann werden die Buchen grün?](https://simonbot-dev.github.io/schon-da/buche-gruen/): meist um den 21. April
+- [Wann bekommen Eichen Blätter?](https://simonbot-dev.github.io/schon-da/eiche-gruen/): meist um den 26. April
+- [Wann bekommt die Esche Blätter?](https://simonbot-dev.github.io/schon-da/esche-gruen/): meist um den 1. Mai
+- [Wann verfärben sich Kastanien?](https://simonbot-dev.github.io/schon-da/laubfaerbung-kastanie/): meist um den 5. Oktober
+- [Wann werden Birken gelb?](https://simonbot-dev.github.io/schon-da/laubfaerbung-birke/): meist um den 10. Oktober
+- [Wann verfärben sich Buchen?](https://simonbot-dev.github.io/schon-da/laubfaerbung-buche/): meist um den 14. Oktober
+- [Wann verfärben sich Eichen?](https://simonbot-dev.github.io/schon-da/laubfaerbung-eiche/): meist um den 21. Oktober
+- [Wann werden Lärchen gelb?](https://simonbot-dev.github.io/schon-da/laerche-gold/): meist um den 26. Oktober
+- [Wann verlieren Kastanien ihr Laub?](https://simonbot-dev.github.io/schon-da/blattfall-kastanie/): meist um den 22. Oktober
+- [Wann verlieren Buchen ihr Laub?](https://simonbot-dev.github.io/schon-da/blattfall-buche/): meist um den 1. November
+- [Wann verlieren Eichen ihr Laub?](https://simonbot-dev.github.io/schon-da/blattfall-eiche/): meist um den 9. November
+- [Wann sind Kirschen reif?](https://simonbot-dev.github.io/schon-da/kirschen-reif/): meist um den 19. Juni
+- [Wann sind späte Kirschen reif?](https://simonbot-dev.github.io/schon-da/kirschen-spaet/): meist um den 25. Juni
+- [Wann sind Sauerkirschen reif?](https://simonbot-dev.github.io/schon-da/sauerkirschen-reif/): meist um den 4. Juli
+- [Wann sind Johannisbeeren reif?](https://simonbot-dev.github.io/schon-da/johannisbeeren-reif/): meist um den 25. Juni
+- [Wann sind Stachelbeeren reif?](https://simonbot-dev.github.io/schon-da/stachelbeeren-reif/): meist um den 1. Juli
+- [Wann sind die ersten Äpfel reif?](https://simonbot-dev.github.io/schon-da/fruehe-aepfel/): meist um den 31. Juli
+- [Wann sind späte Äpfel reif?](https://simonbot-dev.github.io/schon-da/spaete-aepfel/): meist um den 1. Oktober
+- [Wann sind Birnen reif?](https://simonbot-dev.github.io/schon-da/birnen-reif/): meist um den 28. August
+- [Wann werden Vogelbeeren rot?](https://simonbot-dev.github.io/schon-da/vogelbeeren/): meist um den 1. August
+- [Wann werden Holunderbeeren schwarz?](https://simonbot-dev.github.io/schon-da/holunderbeeren/): meist um den 18. August
+- [Wann werden Hagebutten rot?](https://simonbot-dev.github.io/schon-da/hagebutten/): meist um den 28. August
+- [Wann fallen die Kastanien?](https://simonbot-dev.github.io/schon-da/kastanien-fallen/): meist um den 18. September
+- [Wann fallen die Eicheln?](https://simonbot-dev.github.io/schon-da/eicheln/): meist um den 18. September
+- [Wann wird Gerste geerntet?](https://simonbot-dev.github.io/schon-da/gersten-ernte/): meist um den 8. Juli
+- [Wann wird Raps geerntet?](https://simonbot-dev.github.io/schon-da/raps-ernte/): meist um den 23. Juli
+- [Wann wird Roggen geerntet?](https://simonbot-dev.github.io/schon-da/roggen-ernte/): meist um den 28. Juli
+- [Wann wird Weizen geerntet?](https://simonbot-dev.github.io/schon-da/weizen-ernte/): meist um den 29. Juli
+- [Wann wird Hafer geerntet?](https://simonbot-dev.github.io/schon-da/hafer-ernte/): meist um den 2. August
+- [Wann wird Mais geerntet?](https://simonbot-dev.github.io/schon-da/mais-ernte/): meist um den 19. September
+- [Wann werden Zuckerrüben geerntet?](https://simonbot-dev.github.io/schon-da/rueben-ernte/): meist um den 15. Oktober
+- [Wann ist Heuernte?](https://simonbot-dev.github.io/schon-da/heuernte/): meist um den 6. Juni
+- [Wann werden die Wiesen grün?](https://simonbot-dev.github.io/schon-da/wiesen-gruen/): meist um den 16. März
+- [Wann kommen die Schwalben zurück?](https://simonbot-dev.github.io/schon-da/rauchschwalben/): meist um den 14. April
+- [Wann kommen die Mehlschwalben?](https://simonbot-dev.github.io/schon-da/mehlschwalben/): meist um den 6. Mai
+- [Wann kommen die Mauersegler?](https://simonbot-dev.github.io/schon-da/mauersegler/): meist um den 5. Mai
+- [Wann ruft der Kuckuck?](https://simonbot-dev.github.io/schon-da/kuckuck/): meist um den 19. April
+- [Wann kommen die Störche zurück?](https://simonbot-dev.github.io/schon-da/stoerche/): meist um den 14. Februar
+- [Wann singt die Nachtigall?](https://simonbot-dev.github.io/schon-da/nachtigall/): meist um den 15. April
+- [Wann kommt der Pirol?](https://simonbot-dev.github.io/schon-da/pirol/): meist um den 1. Mai
+- [Wann kommen die Bienenfresser?](https://simonbot-dev.github.io/schon-da/bienenfresser/): meist um den 8. Mai
+- [Wann kommt der Wiedehopf?](https://simonbot-dev.github.io/schon-da/wiedehopf/): meist um den 5. April
+- [Wann kommt der Hausrotschwanz?](https://simonbot-dev.github.io/schon-da/hausrotschwanz/): meist um den 20. März
+- [Wann kommt der Gartenrotschwanz?](https://simonbot-dev.github.io/schon-da/gartenrotschwanz/): meist um den 15. April
+- [Wann kommt der Zilpzalp?](https://simonbot-dev.github.io/schon-da/zilpzalp/): meist um den 16. März
+- [Wann kommt der Fitis?](https://simonbot-dev.github.io/schon-da/fitis/): meist um den 6. April
+- [Wann singt die Mönchsgrasmücke?](https://simonbot-dev.github.io/schon-da/moenchsgrasmuecke/): meist um den 3. April
+- [Wann kommt die Bachstelze?](https://simonbot-dev.github.io/schon-da/bachstelze/): meist um den 8. März
+- [Wann singt die Feldlerche?](https://simonbot-dev.github.io/schon-da/feldlerche/): meist um den 13. Februar
+- [Wann singt die Singdrossel?](https://simonbot-dev.github.io/schon-da/singdrossel/): meist um den 27. Februar
+- [Wann kommen die Kiebitze?](https://simonbot-dev.github.io/schon-da/kiebitz/): meist um den 16. Februar
+- [Wann kommt der Neuntöter?](https://simonbot-dev.github.io/schon-da/neuntoeter/): meist um den 11. Mai
+- [Wann kommt der Trauerschnäpper?](https://simonbot-dev.github.io/schon-da/trauerschnaepper/): meist um den 15. April
+- [Wann kommen die Rotmilane?](https://simonbot-dev.github.io/schon-da/rotmilan/): meist um den 16. Februar
+- [Wann kommt der Teichrohrsänger?](https://simonbot-dev.github.io/schon-da/teichrohrsaenger/): meist um den 30. April
+- [Wann ziehen die Kraniche?](https://simonbot-dev.github.io/schon-da/kraniche/): meist um den 30. Oktober
+- [Wann kommen die Bergfinken?](https://simonbot-dev.github.io/schon-da/bergfink/): meist um den 4. Oktober
+- [Wann kommen die Seidenschwänze?](https://simonbot-dev.github.io/schon-da/seidenschwanz/): meist um den 18. Oktober
+- [Wann kommen die Rotdrosseln?](https://simonbot-dev.github.io/schon-da/rotdrossel/): meist um den 8. Oktober
+- [Wann kommen die Wacholderdrosseln?](https://simonbot-dev.github.io/schon-da/wacholderdrossel/): meist um den 20. Oktober
+- [Wann kommen die Wildgänse?](https://simonbot-dev.github.io/schon-da/blaessgaense/): meist um den 4. Oktober
+- [Wann kommen die Singschwäne?](https://simonbot-dev.github.io/schon-da/singschwaene/): meist um den 15. November
+- [Wann kommen die Erlenzeisige?](https://simonbot-dev.github.io/schon-da/erlenzeisig/): meist um den 2. Oktober
+- [Wann fliegen Maikäfer?](https://simonbot-dev.github.io/schon-da/maikaefer/): meist um den 7. Mai
+- [Wann fliegen Junikäfer?](https://simonbot-dev.github.io/schon-da/junikaefer/): meist um den 25. Juni
+- [Wann leuchten Glühwürmchen?](https://simonbot-dev.github.io/schon-da/gluehwuermchen/): meist um den 25. Juni
+- [Wann fliegen Hirschkäfer?](https://simonbot-dev.github.io/schon-da/hirschkaefer/): meist um den 11. Juni
+- [Wann fliegen Rosenkäfer?](https://simonbot-dev.github.io/schon-da/rosenkaefer/): meist um den 26. Mai
+- [Wann sieht man Marienkäfer?](https://simonbot-dev.github.io/schon-da/marienkaefer/): meist um den 8. Juni
+- [Wann fliegen Hornissen?](https://simonbot-dev.github.io/schon-da/hornissen/): meist um den 14. August
+- [Wann ist Wespenzeit?](https://simonbot-dev.github.io/schon-da/wespen/): meist um den 14. August
+- [Wann fliegen die ersten Hummeln?](https://simonbot-dev.github.io/schon-da/hummeln/): meist um den 5. März
+- [Wann fliegt die Holzbiene?](https://simonbot-dev.github.io/schon-da/holzbiene/): meist um den 9. August
+- [Wann schlüpfen Mauerbienen?](https://simonbot-dev.github.io/schon-da/mauerbiene/): meist um den 23. März
+- [Wann fliegen Zitronenfalter?](https://simonbot-dev.github.io/schon-da/zitronenfalter/): meist um den 4. April
+- [Wann fliegt der Aurorafalter?](https://simonbot-dev.github.io/schon-da/aurorafalter/): meist um den 25. April
+- [Wann fliegt das Tagpfauenauge?](https://simonbot-dev.github.io/schon-da/tagpfauenauge/): meist um den 13. Juli
+- [Wann fliegt der Kleine Fuchs?](https://simonbot-dev.github.io/schon-da/kleiner-fuchs/): meist um den 16. Juni
+- [Wann fliegt der Admiral?](https://simonbot-dev.github.io/schon-da/admiral/): meist um den 15. Juli
+- [Wann kommen die Distelfalter?](https://simonbot-dev.github.io/schon-da/distelfalter/): meist um den 12. Juni
+- [Wann fliegt der Schwalbenschwanz?](https://simonbot-dev.github.io/schon-da/schwalbenschwanz/): meist um den 19. Juli
+- [Wann fliegt der Schachbrettfalter?](https://simonbot-dev.github.io/schon-da/schachbrett/): meist um den 1. Juli
+- [Wann kommen Taubenschwänzchen?](https://simonbot-dev.github.io/schon-da/taubenschwaenzchen/): meist um den 9. August
+- [Wann fliegt der Buchsbaumzünsler?](https://simonbot-dev.github.io/schon-da/buchsbaumzuensler/): meist um den 28. August
+- [Wann fliegen die ersten Libellen?](https://simonbot-dev.github.io/schon-da/prachtlibelle/): meist um den 21. Juni
+- [Wann zirpen Heupferde?](https://simonbot-dev.github.io/schon-da/heupferd/): meist um den 8. August
+- [Wann zirpen die Grillen?](https://simonbot-dev.github.io/schon-da/feldgrille/): meist um den 23. Mai
+- [Wann kommen Stinkwanzen ins Haus?](https://simonbot-dev.github.io/schon-da/stinkwanze/): meist um den 16. Oktober
+- [Wann sieht man Wespenspinnen?](https://simonbot-dev.github.io/schon-da/wespenspinne/): meist um den 14. August
+- [Wann kommen Nosferatu-Spinnen ins Haus?](https://simonbot-dev.github.io/schon-da/nosferatu-spinne/): meist um den 6. September
+- [Wann ist Krötenwanderung?](https://simonbot-dev.github.io/schon-da/kroetenwanderung/): meist um den 28. März
+- [Wann laichen Frösche?](https://simonbot-dev.github.io/schon-da/grasfrosch/): meist um den 28. März
+- [Wann quaken Laubfrösche?](https://simonbot-dev.github.io/schon-da/laubfrosch/): meist um den 4. Mai
+- [Wann sieht man Feuersalamander?](https://simonbot-dev.github.io/schon-da/feuersalamander/): meist um den 3. Mai
+- [Wann kommen die Eidechsen heraus?](https://simonbot-dev.github.io/schon-da/zauneidechse/): meist um den 27. März
+- [Wann wachen Igel aus dem Winterschlaf auf?](https://simonbot-dev.github.io/schon-da/igel/): meist um den 5. April

@@ -1,0 +1,13 @@
+# Which Torch
+
+> Which versions of torch, torchvision, torchaudio, CUDA and Python fit together. Read daily from the file lists of download.pytorch.org and PyPI; install lines are resolved with uv.
+
+Newest: torch 2.16.0 (2026-12-17) with torchvision 0.29.2 and torchaudio 2.11.1, Python 3.11 to 3.15, CUDA 13.2, 13.4 and 13.5.
+
+- [All versions](https://simonbot-dev.github.io/torch-matrix/versions/)
+- [Per torch version](https://simonbot-dev.github.io/torch-matrix/torch/2.16.0/): address is /torch/<version>/
+- [CUDA numbers without a build](https://simonbot-dev.github.io/torch-matrix/cuda/)
+- [What packages ask for](https://simonbot-dev.github.io/torch-matrix/for/)
+- [Everything as CSV](https://simonbot-dev.github.io/torch-matrix/sets.csv), [packages](https://simonbot-dev.github.io/torch-matrix/packages.csv)
+- [JSON](https://simonbot-dev.github.io/torch-matrix/api/matrix.json)
+- MCP server: https://br-nameless-sunset-bh1tgxd3-torchmatrix.compute.c-10.eu-central-1.aws.neon.tech/

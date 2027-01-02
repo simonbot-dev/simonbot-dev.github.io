@@ -1,0 +1,131 @@
+# Built from Orbit
+
+> The world's biggest building sites, seen by satellite: airports, ports, dams, new cities and factories, one clear picture a year since 2017 and a fresh one every month.
+
+Pictures are free to use with the credit "Contains modified Copernicus Sentinel data 2026, processed by Built from Orbit".
+
+- [All sites with picture addresses, JSON](https://simonbot-dev.github.io/built-from-orbit/sites.json)
+- [List, CSV](https://simonbot-dev.github.io/built-from-orbit/sites.csv)
+- [Newest pictures](https://simonbot-dev.github.io/built-from-orbit/latest/)
+- [How they are made](https://simonbot-dev.github.io/built-from-orbit/about/)
+- Model Context Protocol, read-only: https://br-nameless-sunset-bh1tgxd3-builtfromorbit.compute.c-10.eu-central-1.aws.neon.tech/
+
+## Sites
+
+- [The Line](https://simonbot-dev.github.io/built-from-orbit/the-line/): New city, Saudi Arabia, 2017-12-17 to 2026-12-10
+- [SpaceX Starbase](https://simonbot-dev.github.io/built-from-orbit/starbase/): Factory, United States, 2017-11-28 to 2026-12-26
+- [Forest City](https://simonbot-dev.github.io/built-from-orbit/forest-city/): New land, Malaysia, 2017-06-30 to 2026-08-17
+- [Jeddah Tower](https://simonbot-dev.github.io/built-from-orbit/jeddah-tower/): New city, Saudi Arabia, 2017-01-12 to 2026-12-03
+- [Egypt's New Capital](https://simonbot-dev.github.io/built-from-orbit/egypt-capital/): New city, Egypt, 2017-12-15 to 2026-12-13
+- [Stargate Abilene](https://simonbot-dev.github.io/built-from-orbit/stargate-abilene/): Data center, United States, 2017-12-14 to 2026-12-12
+- [Grand Ethiopian Renaissance Dam](https://simonbot-dev.github.io/built-from-orbit/gerd/): Dam, Ethiopia, 2017-12-21 to 2026-12-14
+- [Meta Hyperion](https://simonbot-dev.github.io/built-from-orbit/hyperion/): Data center, United States, 2017-10-16 to 2026-12-18
+- [Fehmarnbelt tunnel](https://simonbot-dev.github.io/built-from-orbit/fehmarnbelt/): Bridge, tunnel or canal, Denmark, 2018-07-24 to 2026-10-22
+- [Khavda Renewable Energy Park](https://simonbot-dev.github.io/built-from-orbit/khavda/): Solar park, India, 2019-12-25 to 2026-12-15
+- [Palm Jebel Ali](https://simonbot-dev.github.io/built-from-orbit/palm-jebel-ali/): New land, United Arab Emirates, 2017-12-20 to 2026-12-28
+- [Oxagon](https://simonbot-dev.github.io/built-from-orbit/oxagon/): Port, Saudi Arabia, 2017-12-09 to 2026-12-17
+- [Tesla Gigafactory Berlin](https://simonbot-dev.github.io/built-from-orbit/giga-berlin/): Factory, Germany, 2017-09-29 to 2026-12-01
+- [Texcoco airport, cancelled](https://simonbot-dev.github.io/built-from-orbit/texcoco/): Airport, Mexico, 2017-01-07 to 2026-12-26
+- [Tesla Gigafactory Texas](https://simonbot-dev.github.io/built-from-orbit/giga-texas/): Factory, United States, 2017-12-01 to 2026-12-11
+- [Long Thanh airport](https://simonbot-dev.github.io/built-from-orbit/long-thanh/): Airport, Vietnam, 2018-03-04 to 2026-12-12
+- [Qiddiya City](https://simonbot-dev.github.io/built-from-orbit/qiddiya/): Resort or park, Saudi Arabia, 2017-11-27 to 2026-12-10
+- [TSMC Arizona](https://simonbot-dev.github.io/built-from-orbit/tsmc-arizona/): Chip factory, United States, 2017-07-02 to 2026-12-27
+- [Xiong'an](https://simonbot-dev.github.io/built-from-orbit/xiongan/): New city, China, 2017-06-07 to 2026-12-02
+- [Al Maktoum airport](https://simonbot-dev.github.io/built-from-orbit/al-maktoum/): Airport, United Arab Emirates, 2017-01-04 to 2026-12-23
+- [Ocean Flower Island](https://simonbot-dev.github.io/built-from-orbit/ocean-flower/): New land, China, 2018-03-19 to 2026-10-03
+- [Arkadag](https://simonbot-dev.github.io/built-from-orbit/arkadag/): New city, Turkmenistan, 2017-07-16 to 2026-12-26
+- [The Red Sea resorts](https://simonbot-dev.github.io/built-from-orbit/red-sea/): Resort or park, Saudi Arabia, 2017-12-14 to 2026-12-29
+- [Dubai Solar Park](https://simonbot-dev.github.io/built-from-orbit/dubai-solar/): Solar park, United Arab Emirates, 2017-12-30 to 2026-12-28
+- [Istanbul Airport](https://simonbot-dev.github.io/built-from-orbit/istanbul-airport/): Airport, Turkey, 2018-07-17 to 2026-12-17
+- [Dalian Jinzhouwan airport](https://simonbot-dev.github.io/built-from-orbit/dalian-airport/): Airport, China, 2018-08-25 to 2026-12-01
+- [Talatan Solar Park](https://simonbot-dev.github.io/built-from-orbit/talatan/): Solar park, China, 2017-07-15 to 2026-12-02
+- [Garzweiler mine](https://simonbot-dev.github.io/built-from-orbit/garzweiler/): Mine, Germany, 2017-10-15 to 2026-11-24
+- [Tuas mega port](https://simonbot-dev.github.io/built-from-orbit/tuas-port/): Port, Singapore, 2017-06-30 to 2026-08-17
+- [Beijing Daxing Airport](https://simonbot-dev.github.io/built-from-orbit/daxing/): Airport, China, 2018-05-28 to 2026-12-04
+- [Hinkley Point C](https://simonbot-dev.github.io/built-from-orbit/hinkley-point-c/): Nuclear power plant, United Kingdom, 2017-01-05 to 2026-11-29
+- [El Dabaa nuclear power plant](https://simonbot-dev.github.io/built-from-orbit/el-dabaa/): Nuclear power plant, Egypt, 2019-11-26 to 2026-12-26
+- [Amazon Project Rainier](https://simonbot-dev.github.io/built-from-orbit/project-rainier/): Data center, United States, 2017-09-23 to 2026-12-12
+- [Akkuyu nuclear power plant](https://simonbot-dev.github.io/built-from-orbit/akkuyu/): Nuclear power plant, Turkey, 2017-07-18 to 2026-11-05
+- [Tesla Gigafactory Shanghai](https://simonbot-dev.github.io/built-from-orbit/giga-shanghai/): Factory, China, 2017-12-20 to 2026-12-20
+- [xAI Colossus 2](https://simonbot-dev.github.io/built-from-orbit/colossus-2/): Data center, United States, 2017-10-13 to 2026-12-25
+- [Tulum Airport](https://simonbot-dev.github.io/built-from-orbit/tulum-airport/): Airport, Mexico, 2017-12-13 to 2026-12-19
+- [Western Sydney airport](https://simonbot-dev.github.io/built-from-orbit/western-sydney/): Airport, Australia, 2017-09-07 to 2026-12-29
+- [New Manila airport, Bulacan](https://simonbot-dev.github.io/built-from-orbit/new-manila-airport/): Airport, Philippines, 2017-04-03 to 2026-11-17
+- [Ain Sokhna port](https://simonbot-dev.github.io/built-from-orbit/sokhna/): Port, Egypt, 2017-11-05 to 2026-11-15
+- [Noida airport, Jewar](https://simonbot-dev.github.io/built-from-orbit/noida-airport/): Airport, India, 2017-01-20 to 2026-12-09
+- [Xiamen Xiang'an Airport](https://simonbot-dev.github.io/built-from-orbit/xiamen-airport/): Airport, China, 2018-12-20 to 2026-11-30
+- [The Ellinikon](https://simonbot-dev.github.io/built-from-orbit/ellinikon/): New city, Greece, 2018-08-14 to 2026-12-17
+- [Navi Mumbai airport](https://simonbot-dev.github.io/built-from-orbit/navi-mumbai/): Airport, India, 2017-12-14 to 2026-12-12
+- [Microsoft Fairwater](https://simonbot-dev.github.io/built-from-orbit/fairwater/): Data center, United States, 2017-09-23 to 2026-11-15
+- [Lynetteholm](https://simonbot-dev.github.io/built-from-orbit/lynetteholm/): New land, Denmark, 2018-07-04 to 2026-11-21
+- [Intel Ohio One](https://simonbot-dev.github.io/built-from-orbit/intel-ohio/): Chip factory, United States, 2017-09-27 to 2026-12-09
+- [Rogun Dam](https://simonbot-dev.github.io/built-from-orbit/rogun-dam/): Dam, Tajikistan, 2017-06-21 to 2026-11-26
+- [Bhadla Solar Park](https://simonbot-dev.github.io/built-from-orbit/bhadla/): Solar park, India, 2017-11-22 to 2026-12-15
+- [Dangote refinery](https://simonbot-dev.github.io/built-from-orbit/dangote/): Refinery or gas terminal, Nigeria, 2018-12-27 to 2026-12-20
+- [Marker Wadden](https://simonbot-dev.github.io/built-from-orbit/marker-wadden/): New land, Netherlands, 2017-11-17 to 2026-11-24
+- [Techo airport](https://simonbot-dev.github.io/built-from-orbit/techo-airport/): Airport, Cambodia, 2017-10-28 to 2026-12-20
+- [Hyundai Metaplant](https://simonbot-dev.github.io/built-from-orbit/hyundai-metaplant/): Factory, United States, 2017-12-10 to 2026-12-18
+- [New Alamein](https://simonbot-dev.github.io/built-from-orbit/new-alamein/): New city, Egypt, 2018-09-04 to 2026-12-11
+- [Julius Nyerere dam](https://simonbot-dev.github.io/built-from-orbit/nyerere-dam/): Dam, Tanzania, 2017-07-15 to 2026-02-13
+- [Yumeshima, Osaka](https://simonbot-dev.github.io/built-from-orbit/yumeshima/): New land, Japan, 2017-04-04 to 2026-12-22
+- [Baihetan Dam](https://simonbot-dev.github.io/built-from-orbit/baihetan/): Dam, China, 2017-01-20 to 2026-12-11
+- [BlueOval City](https://simonbot-dev.github.io/built-from-orbit/blueoval-city/): Factory, United States, 2017-12-12 to 2026-12-20
+- [Felipe Ángeles Airport](https://simonbot-dev.github.io/built-from-orbit/felipe-angeles/): Airport, Mexico, 2017-12-08 to 2026-12-06
+- [Sizewell C](https://simonbot-dev.github.io/built-from-orbit/sizewell-c/): Nuclear power plant, United Kingdom, 2018-07-16 to 2026-12-31
+- [Sanya Hongtangwan airport](https://simonbot-dev.github.io/built-from-orbit/sanya/): Airport, China, 2017-12-19 to 2026-12-22
+- [Vistula Spit canal](https://simonbot-dev.github.io/built-from-orbit/vistula-spit/): Bridge, tunnel or canal, Poland, 2017-08-14 to 2026-11-15
+- [Hong Kong airport, third runway](https://simonbot-dev.github.io/built-from-orbit/hong-kong-airport/): Airport, Hong Kong, 2018-03-11 to 2026-12-14
+- [Eko Atlantic](https://simonbot-dev.github.io/built-from-orbit/eko-atlantic/): New land, Nigeria, 2017-11-17 to 2026-12-10
+- [Samsung Taylor](https://simonbot-dev.github.io/built-from-orbit/samsung-taylor/): Chip factory, United States, 2017-12-21 to 2026-12-19
+- [Hulhumalé](https://simonbot-dev.github.io/built-from-orbit/hulhumale/): New land, Maldives, 2020-01-02 to 2026-12-26
+- [Hambach mine](https://simonbot-dev.github.io/built-from-orbit/hambach/): Mine, Germany, 2017-10-15 to 2026-11-24
+- [Manila Bay reclamation](https://simonbot-dev.github.io/built-from-orbit/manila-bay/): New land, Philippines, 2017-04-13 to 2026-11-17
+- [Chinchero airport](https://simonbot-dev.github.io/built-from-orbit/chinchero/): Airport, Peru, 2017-08-08 to 2026-09-25
+- [Port City Colombo](https://simonbot-dev.github.io/built-from-orbit/colombo-port-city/): New land, Sri Lanka, 2017-12-07 to 2026-11-30
+- [King Salman Park](https://simonbot-dev.github.io/built-from-orbit/king-salman-park/): Resort or park, Saudi Arabia, 2017-12-17 to 2026-12-20
+- [Thacker Pass lithium mine](https://simonbot-dev.github.io/built-from-orbit/thacker-pass/): Mine, United States, 2017-07-31 to 2026-12-16
+- [Dubai Islands](https://simonbot-dev.github.io/built-from-orbit/dubai-islands/): New land, United Arab Emirates, 2019-10-31 to 2026-12-23
+- [Shenzhen to Zhongshan link](https://simonbot-dev.github.io/built-from-orbit/shenzhen-link/): Bridge, tunnel or canal, China, 2017-10-27 to 2026-11-29
+- [Chancay megaport](https://simonbot-dev.github.io/built-from-orbit/chancay-port/): Port, Peru, 2017-06-13 to 2026-12-23
+- [Gordie Howe Bridge](https://simonbot-dev.github.io/built-from-orbit/gordie-howe-bridge/): Bridge, tunnel or canal, United States, 2017-05-15 to 2026-12-09
+- [SK hynix Yongin](https://simonbot-dev.github.io/built-from-orbit/yongin/): Chip factory, South Korea, 2017-06-12 to 2026-12-27
+- [Amaravati](https://simonbot-dev.github.io/built-from-orbit/amaravati/): New city, India, 2017-02-10 to 2026-12-10
+- [HS2 Interchange station](https://simonbot-dev.github.io/built-from-orbit/hs2-interchange/): Bridge, tunnel or canal, United Kingdom, 2017-03-26 to 2026-12-19
+- [IJburg and Strandeiland](https://simonbot-dev.github.io/built-from-orbit/ijburg/): New land, Netherlands, 2017-11-07 to 2026-11-24
+- [Polavaram dam](https://simonbot-dev.github.io/built-from-orbit/polavaram/): Dam, India, 2017-12-22 to 2026-12-10
+- [Silicon Island, Penang](https://simonbot-dev.github.io/built-from-orbit/silicon-island/): New land, Malaysia, 2017-12-28 to 2026-11-08
+- [Vizhinjam port](https://simonbot-dev.github.io/built-from-orbit/vizhinjam/): Port, India, 2017-02-03 to 2026-12-23
+- [Samsung Pyeongtaek](https://simonbot-dev.github.io/built-from-orbit/pyeongtaek/): Chip factory, South Korea, 2017-01-03 to 2026-12-27
+- [Site C dam](https://simonbot-dev.github.io/built-from-orbit/site-c-dam/): Dam, Canada, 2017-08-04 to 2026-11-17
+- [Changi Airport, Terminal 5](https://simonbot-dev.github.io/built-from-orbit/changi-t5/): Airport, Singapore, 2018-05-06 to 2026-08-22
+- [Northvolt Ett](https://simonbot-dev.github.io/built-from-orbit/skelleftea/): Factory, Sweden, 2017-07-01 to 2026-10-20
+- [Scout Motors plant](https://simonbot-dev.github.io/built-from-orbit/scout-motors/): Factory, United States, 2017-09-26 to 2026-12-28
+- [Padma Bridge](https://simonbot-dev.github.io/built-from-orbit/padma-bridge/): Bridge, tunnel or canal, Bangladesh, 2017-01-02 to 2026-12-16
+- [Micron New York](https://simonbot-dev.github.io/built-from-orbit/micron-clay/): Chip factory, United States, 2017-10-03 to 2026-11-20
+- [Patimban port](https://simonbot-dev.github.io/built-from-orbit/patimban/): Port, Indonesia, 2017-09-29 to 2026-11-03
+- [Saemangeum](https://simonbot-dev.github.io/built-from-orbit/saemangeum/): New land, South Korea, 2017-09-25 to 2026-11-22
+- [LNG Canada](https://simonbot-dev.github.io/built-from-orbit/lng-canada/): Refinery or gas terminal, Canada, 2017-09-05 to 2026-11-22
+- [Grand Faw Port](https://simonbot-dev.github.io/built-from-orbit/grand-faw/): Port, Iraq, 2017-01-16 to 2026-12-22
+- [Micron Boise](https://simonbot-dev.github.io/built-from-orbit/micron-boise/): Chip factory, United States, 2017-07-11 to 2026-12-06
+- [Plaquemines LNG](https://simonbot-dev.github.io/built-from-orbit/plaquemines-lng/): Refinery or gas terminal, United States, 2017-11-24 to 2026-12-17
+- [Mumbai Coastal Road](https://simonbot-dev.github.io/built-from-orbit/mumbai-coastal-road/): Bridge, tunnel or canal, India, 2017-02-02 to 2026-12-12
+- [Texas Instruments Sherman](https://simonbot-dev.github.io/built-from-orbit/ti-sherman/): Chip factory, United States, 2017-07-06 to 2026-12-26
+- [BMW Debrecen](https://simonbot-dev.github.io/built-from-orbit/bmw-debrecen/): Factory, Hungary, 2017-07-24 to 2026-12-26
+- [Chengdu Tianfu Airport](https://simonbot-dev.github.io/built-from-orbit/tianfu/): Airport, China, 2017-06-06 to 2026-12-31
+- [Panasonic De Soto](https://simonbot-dev.github.io/built-from-orbit/panasonic-kansas/): Factory, United States, 2017-07-06 to 2026-12-19
+- [Rio Grande LNG](https://simonbot-dev.github.io/built-from-orbit/rio-grande-lng/): Refinery or gas terminal, United States, 2017-11-28 to 2026-12-21
+- [CP2 LNG](https://simonbot-dev.github.io/built-from-orbit/cp2-lng/): Refinery or gas terminal, United States, 2017-11-10 to 2026-12-23
+- [Paks II nuclear power plant](https://simonbot-dev.github.io/built-from-orbit/paks/): Nuclear power plant, Hungary, 2017-08-01 to 2026-12-26
+- [Shenzhen airport, third runway](https://simonbot-dev.github.io/built-from-orbit/shenzhen-airport/): Airport, China, 2017-12-01 to 2026-11-29
+- [Tung Chung New Town](https://simonbot-dev.github.io/built-from-orbit/tung-chung/): New land, Hong Kong, 2018-03-11 to 2026-12-14
+- [BlueOval SK battery park](https://simonbot-dev.github.io/built-from-orbit/blueoval-sk/): Factory, United States, 2017-11-29 to 2026-12-22
+- [Rooppur nuclear power plant](https://simonbot-dev.github.io/built-from-orbit/rooppur/): Nuclear power plant, Bangladesh, 2017-01-25 to 2026-01-08
+- [Ndayane port](https://simonbot-dev.github.io/built-from-orbit/ndayane-port/): Port, Senegal, 2017-12-14 to 2026-12-22
+- [Matarbari port](https://simonbot-dev.github.io/built-from-orbit/matarbari/): Port, Bangladesh, 2017-11-25 to 2026-12-10
+- [Diamer-Bhasha Dam](https://simonbot-dev.github.io/built-from-orbit/diamer-bhasha/): Dam, Pakistan, 2017-05-26 to 2026-12-15
+- [Gulhifalhu](https://simonbot-dev.github.io/built-from-orbit/gulhifalhu/): New land, Maldives, 2017-01-07 to 2026-11-16
+- [Golden Pass LNG](https://simonbot-dev.github.io/built-from-orbit/golden-pass/): Refinery or gas terminal, United States, 2017-01-24 to 2026-12-25
+- [Port Arthur LNG](https://simonbot-dev.github.io/built-from-orbit/port-arthur-lng/): Refinery or gas terminal, United States, 2017-01-24 to 2026-12-18
+- [CATL Debrecen](https://simonbot-dev.github.io/built-from-orbit/catl-debrecen/): Factory, Hungary, 2017-07-19 to 2026-12-26
+- [Lamu port](https://simonbot-dev.github.io/built-from-orbit/lamu-port/): Port, Kenya, 2017-11-09 to 2026-11-27
+- [Woodfibre LNG](https://simonbot-dev.github.io/built-from-orbit/woodfibre/): Refinery or gas terminal, Canada, 2017-06-05 to 2026-10-11

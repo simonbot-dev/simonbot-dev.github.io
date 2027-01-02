@@ -1,0 +1,1658 @@
+bundesland,name,frage,datum,orte_oder_sichtungen
+Baden-Württemberg,Hasel,Wann blüht die Hasel?,02-02,580
+Baden-Württemberg,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-11,601
+Baden-Württemberg,Erle,Wann blüht die Erle?,02-25,468
+Baden-Württemberg,Huflattich,Wann blüht Huflattich?,03-06,576
+Baden-Württemberg,Kornelkirsche,Wann blüht die Kornelkirsche?,03-04,408
+Baden-Württemberg,Sal-Weide,Wann blühen Weidenkätzchen?,03-07,599
+Baden-Württemberg,Forsythie,Wann blüht die Forsythie?,03-15,564
+Baden-Württemberg,Buschwindröschen,Wann blühen Buschwindröschen?,03-20,572
+Baden-Württemberg,Schlehe,Wann blüht die Schlehe?,03-28,573
+Baden-Württemberg,Spitz-Ahorn,Wann blüht der Ahorn?,04-05,488
+Baden-Württemberg,Birke,Wann blüht die Birke?,04-11,278
+Baden-Württemberg,Löwenzahn,Wann blüht Löwenzahn?,04-01,601
+Baden-Württemberg,Süßkirsche,Wann ist Kirschblüte?,04-06,530
+Baden-Württemberg,Birne,Wann blühen Birnbäume?,04-09,540
+Baden-Württemberg,Apfel,Wann ist Apfelblüte?,04-16,561
+Baden-Württemberg,Raps,Wann blüht der Raps?,04-16,335
+Baden-Württemberg,Flieder,Wann blüht der Flieder?,04-25,601
+Baden-Württemberg,Rosskastanie,Wann blühen die Kastanien?,04-28,581
+Baden-Württemberg,Eberesche,Wann blüht die Eberesche?,05-04,477
+Baden-Württemberg,Weißdorn,Wann blüht der Weißdorn?,05-01,517
+Baden-Württemberg,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-10,540
+Baden-Württemberg,Robinie,Wann blüht die Robinie?,05-19,463
+Baden-Württemberg,Schwarzer Holunder,Wann blüht der Holunder?,05-19,600
+Baden-Württemberg,Hunds-Rose,Wann blühen Heckenrosen?,05-23,560
+Baden-Württemberg,Sommer-Linde,Wann blüht die Linde?,06-12,526
+Baden-Württemberg,Sonnenblume,Wann blühen Sonnenblumen?,07-07,84
+Baden-Württemberg,Beifuß,Wann blüht Beifuß?,07-21,202
+Baden-Württemberg,Heidekraut,Wann blüht die Heide?,08-10,379
+Baden-Württemberg,Herbstzeitlose,Wann blühen Herbstzeitlosen?,08-31,539
+Baden-Württemberg,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-25,494
+Baden-Württemberg,Birke,Wann werden die Birken grün?,04-08,566
+Baden-Württemberg,Rosskastanie,Wann werden Kastanien grün?,04-08,573
+Baden-Württemberg,Rotbuche,Wann werden die Buchen grün?,04-18,549
+Baden-Württemberg,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-23,518
+Baden-Württemberg,Esche,Wann bekommt die Esche Blätter?,04-28,496
+Baden-Württemberg,Rosskastanie,Wann verfärben sich Kastanien?,10-06,554
+Baden-Württemberg,Birke,Wann werden Birken gelb?,10-13,542
+Baden-Württemberg,Rotbuche,Wann verfärben sich Buchen?,10-15,555
+Baden-Württemberg,Stiel-Eiche,Wann verfärben sich Eichen?,10-21,517
+Baden-Württemberg,Lärche,Wann werden Lärchen gelb?,10-27,263
+Baden-Württemberg,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-22,271
+Baden-Württemberg,Rotbuche,Wann verlieren Buchen ihr Laub?,11-01,270
+Baden-Württemberg,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-09,256
+Baden-Württemberg,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-16,390
+Baden-Württemberg,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-22,401
+Baden-Württemberg,Sauerkirsche,Wann sind Sauerkirschen reif?,06-29,439
+Baden-Württemberg,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-23,269
+Baden-Württemberg,Stachelbeere,Wann sind Stachelbeeren reif?,06-27,473
+Baden-Württemberg,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,07-28,483
+Baden-Württemberg,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,09-30,507
+Baden-Württemberg,"Birne, frühe Sorten",Wann sind Birnen reif?,08-25,409
+Baden-Württemberg,Eberesche,Wann werden Vogelbeeren rot?,08-02,511
+Baden-Württemberg,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-15,561
+Baden-Württemberg,Hunds-Rose,Wann werden Hagebutten rot?,08-28,517
+Baden-Württemberg,Rosskastanie,Wann fallen die Kastanien?,09-18,553
+Baden-Württemberg,Stiel-Eiche,Wann fallen die Eicheln?,09-18,462
+Baden-Württemberg,Wintergerste,Wann wird Gerste geerntet?,07-07,390
+Baden-Württemberg,Raps,Wann wird Raps geerntet?,07-20,312
+Baden-Württemberg,Winterroggen,Wann wird Roggen geerntet?,07-26,343
+Baden-Württemberg,Winterweizen,Wann wird Weizen geerntet?,07-26,463
+Baden-Württemberg,Hafer,Wann wird Hafer geerntet?,08-02,448
+Baden-Württemberg,Mais,Wann wird Mais geerntet?,09-17,402
+Baden-Württemberg,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-15,246
+Baden-Württemberg,Wiese,Wann ist Heuernte?,06-06,562
+Baden-Württemberg,Wiese,Wann werden die Wiesen grün?,03-13,273
+Baden-Württemberg,Rauchschwalben,Wann kommen die Schwalben zurück?,04-16,18341
+Baden-Württemberg,Mehlschwalben,Wann kommen die Mehlschwalben?,05-06,17736
+Baden-Württemberg,Mauersegler,Wann kommen die Mauersegler?,05-05,15538
+Baden-Württemberg,Kuckucke,Wann ruft der Kuckuck?,04-15,6567
+Baden-Württemberg,Weißstörche,Wann kommen die Störche zurück?,02-03,16215
+Baden-Württemberg,Nachtigallen,Wann singt die Nachtigall?,04-14,7014
+Baden-Württemberg,Pirole,Wann kommt der Pirol?,04-30,3049
+Baden-Württemberg,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-19,31773
+Baden-Württemberg,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-14,10976
+Baden-Württemberg,Zilpzalpe,Wann kommt der Zilpzalp?,03-14,39425
+Baden-Württemberg,Fitisse,Wann kommt der Fitis?,04-03,3980
+Baden-Württemberg,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,03-31,42105
+Baden-Württemberg,Bachstelzen,Wann kommt die Bachstelze?,03-05,25359
+Baden-Württemberg,Feldlerchen,Wann singt die Feldlerche?,02-11,10267
+Baden-Württemberg,Singdrosseln,Wann singt die Singdrossel?,02-24,18208
+Baden-Württemberg,Kiebitze,Wann kommen die Kiebitze?,02-16,4583
+Baden-Württemberg,Neuntöter,Wann kommt der Neuntöter?,05-11,5641
+Baden-Württemberg,Rotmilane,Wann kommen die Rotmilane?,02-12,30727
+Baden-Württemberg,Teichrohrsänger,Wann kommt der Teichrohrsänger?,04-28,6486
+Baden-Württemberg,Kraniche,Wann ziehen die Kraniche?,10-22,2396
+Baden-Württemberg,Bergfinken,Wann kommen die Bergfinken?,10-09,7348
+Baden-Württemberg,Rotdrosseln,Wann kommen die Rotdrosseln?,10-11,1535
+Baden-Württemberg,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,10-21,18075
+Baden-Württemberg,Singschwäne,Wann kommen die Singschwäne?,11-19,817
+Baden-Württemberg,Erlenzeisige,Wann kommen die Erlenzeisige?,10-03,12630
+Baden-Württemberg,Maikäfer,Wann fliegen Maikäfer?,05-08,515
+Baden-Württemberg,Junikäfer,Wann fliegen Junikäfer?,06-26,209
+Baden-Württemberg,Hirschkäfer,Wann fliegen Hirschkäfer?,06-12,926
+Baden-Württemberg,Rosenkäfer,Wann fliegen Rosenkäfer?,05-21,1313
+Baden-Württemberg,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-07,3877
+Baden-Württemberg,Hornissen,Wann fliegen Hornissen?,08-24,4536
+Baden-Württemberg,Deutsche Wespen,Wann ist Wespenzeit?,08-17,481
+Baden-Württemberg,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-08,4261
+Baden-Württemberg,Gehörnte Mauerbienen,Wann schlüpfen Mauerbienen?,03-20,826
+Baden-Württemberg,Zitronenfalter,Wann fliegen Zitronenfalter?,03-30,6699
+Baden-Württemberg,Aurorafalter,Wann fliegt der Aurorafalter?,04-21,3344
+Baden-Württemberg,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-09,6355
+Baden-Württemberg,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-12,4583
+Baden-Württemberg,Admirale,Wann fliegt der Admiral?,07-21,7818
+Baden-Württemberg,Distelfalter,Wann kommen die Distelfalter?,06-17,2706
+Baden-Württemberg,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-27,1891
+Baden-Württemberg,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-01,3637
+Baden-Württemberg,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-04,5151
+Baden-Württemberg,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,08-29,1355
+Baden-Württemberg,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-23,1135
+Baden-Württemberg,Grüne Heupferde,Wann zirpen Heupferde?,08-05,2987
+Baden-Württemberg,Feldgrillen,Wann zirpen die Grillen?,05-22,3010
+Baden-Württemberg,Marmorierte Baumwanzen,Wann kommen Stinkwanzen ins Haus?,10-06,821
+Baden-Württemberg,Wespenspinnen,Wann sieht man Wespenspinnen?,08-18,1700
+Baden-Württemberg,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-09,32172
+Baden-Württemberg,Erdkröten,Wann ist Krötenwanderung?,03-27,2206
+Baden-Württemberg,Grasfrösche,Wann laichen Frösche?,03-24,1672
+Baden-Württemberg,Laubfrösche,Wann quaken Laubfrösche?,05-10,633
+Baden-Württemberg,Feuersalamander,Wann sieht man Feuersalamander?,05-02,1520
+Bayern,Hasel,Wann blüht die Hasel?,02-11,1023
+Bayern,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-16,1029
+Bayern,Erle,Wann blüht die Erle?,03-02,834
+Bayern,Huflattich,Wann blüht Huflattich?,03-11,1013
+Bayern,Kornelkirsche,Wann blüht die Kornelkirsche?,03-11,687
+Bayern,Sal-Weide,Wann blühen Weidenkätzchen?,03-14,1035
+Bayern,Forsythie,Wann blüht die Forsythie?,03-23,917
+Bayern,Buschwindröschen,Wann blühen Buschwindröschen?,03-24,995
+Bayern,Schlehe,Wann blüht die Schlehe?,04-04,1012
+Bayern,Spitz-Ahorn,Wann blüht der Ahorn?,04-09,877
+Bayern,Birke,Wann blüht die Birke?,04-15,460
+Bayern,Löwenzahn,Wann blüht Löwenzahn?,04-06,1046
+Bayern,Süßkirsche,Wann ist Kirschblüte?,04-12,954
+Bayern,Birne,Wann blühen Birnbäume?,04-15,961
+Bayern,Apfel,Wann ist Apfelblüte?,04-21,1005
+Bayern,Raps,Wann blüht der Raps?,04-19,528
+Bayern,Flieder,Wann blüht der Flieder?,04-29,1057
+Bayern,Rosskastanie,Wann blühen die Kastanien?,05-02,1014
+Bayern,Eberesche,Wann blüht die Eberesche?,05-06,884
+Bayern,Weißdorn,Wann blüht der Weißdorn?,05-05,913
+Bayern,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-09,969
+Bayern,Robinie,Wann blüht die Robinie?,05-23,755
+Bayern,Schwarzer Holunder,Wann blüht der Holunder?,05-23,1046
+Bayern,Hunds-Rose,Wann blühen Heckenrosen?,05-25,993
+Bayern,Sommer-Linde,Wann blüht die Linde?,06-16,949
+Bayern,Sonnenblume,Wann blühen Sonnenblumen?,07-10,94
+Bayern,Beifuß,Wann blüht Beifuß?,07-24,351
+Bayern,Heidekraut,Wann blüht die Heide?,08-09,836
+Bayern,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-03,847
+Bayern,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-29,875
+Bayern,Birke,Wann werden die Birken grün?,04-11,997
+Bayern,Rosskastanie,Wann werden Kastanien grün?,04-12,996
+Bayern,Rotbuche,Wann werden die Buchen grün?,04-21,913
+Bayern,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-27,914
+Bayern,Esche,Wann bekommt die Esche Blätter?,05-01,891
+Bayern,Rosskastanie,Wann verfärben sich Kastanien?,10-06,979
+Bayern,Birke,Wann werden Birken gelb?,10-10,969
+Bayern,Rotbuche,Wann verfärben sich Buchen?,10-13,917
+Bayern,Stiel-Eiche,Wann verfärben sich Eichen?,10-20,907
+Bayern,Lärche,Wann werden Lärchen gelb?,10-26,458
+Bayern,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-21,457
+Bayern,Rotbuche,Wann verlieren Buchen ihr Laub?,10-31,444
+Bayern,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-09,427
+Bayern,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-20,717
+Bayern,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-26,751
+Bayern,Sauerkirsche,Wann sind Sauerkirschen reif?,07-02,807
+Bayern,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-26,463
+Bayern,Stachelbeere,Wann sind Stachelbeeren reif?,07-02,923
+Bayern,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,08-01,831
+Bayern,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,10-02,913
+Bayern,"Birne, frühe Sorten",Wann sind Birnen reif?,08-31,731
+Bayern,Eberesche,Wann werden Vogelbeeren rot?,08-05,931
+Bayern,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-18,1000
+Bayern,Hunds-Rose,Wann werden Hagebutten rot?,08-29,932
+Bayern,Rosskastanie,Wann fallen die Kastanien?,09-20,979
+Bayern,Stiel-Eiche,Wann fallen die Eicheln?,09-18,848
+Bayern,Wintergerste,Wann wird Gerste geerntet?,07-08,634
+Bayern,Raps,Wann wird Raps geerntet?,07-22,477
+Bayern,Winterroggen,Wann wird Roggen geerntet?,07-29,649
+Bayern,Winterweizen,Wann wird Weizen geerntet?,07-28,726
+Bayern,Hafer,Wann wird Hafer geerntet?,08-03,708
+Bayern,Mais,Wann wird Mais geerntet?,09-18,658
+Bayern,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-15,464
+Bayern,Wiese,Wann ist Heuernte?,06-05,1011
+Bayern,Wiese,Wann werden die Wiesen grün?,03-19,445
+Bayern,Rauchschwalben,Wann kommen die Schwalben zurück?,04-10,22731
+Bayern,Mehlschwalben,Wann kommen die Mehlschwalben?,05-05,14764
+Bayern,Mauersegler,Wann kommen die Mauersegler?,05-05,13825
+Bayern,Kuckucke,Wann ruft der Kuckuck?,04-17,13777
+Bayern,Weißstörche,Wann kommen die Störche zurück?,02-03,14361
+Bayern,Nachtigallen,Wann singt die Nachtigall?,04-14,5493
+Bayern,Pirole,Wann kommt der Pirol?,04-30,5265
+Bayern,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-19,24904
+Bayern,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-12,8285
+Bayern,Zilpzalpe,Wann kommt der Zilpzalp?,03-15,39896
+Bayern,Fitisse,Wann kommt der Fitis?,04-05,8756
+Bayern,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-03,34520
+Bayern,Bachstelzen,Wann kommt die Bachstelze?,03-03,33193
+Bayern,Feldlerchen,Wann singt die Feldlerche?,02-09,16046
+Bayern,Singdrosseln,Wann singt die Singdrossel?,02-27,19442
+Bayern,Kiebitze,Wann kommen die Kiebitze?,02-17,12362
+Bayern,Neuntöter,Wann kommt der Neuntöter?,05-08,7507
+Bayern,Trauerschnäpper,Wann kommt der Trauerschnäpper?,04-17,3070
+Bayern,Rotmilane,Wann kommen die Rotmilane?,02-15,18396
+Bayern,Teichrohrsänger,Wann kommt der Teichrohrsänger?,04-26,7877
+Bayern,Kraniche,Wann ziehen die Kraniche?,11-02,3497
+Bayern,Bergfinken,Wann kommen die Bergfinken?,10-07,7044
+Bayern,Rotdrosseln,Wann kommen die Rotdrosseln?,10-16,2009
+Bayern,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,10-13,20383
+Bayern,Singschwäne,Wann kommen die Singschwäne?,11-30,795
+Bayern,Erlenzeisige,Wann kommen die Erlenzeisige?,10-05,17971
+Bayern,Maikäfer,Wann fliegen Maikäfer?,05-10,233
+Bayern,Junikäfer,Wann fliegen Junikäfer?,06-27,283
+Bayern,Hirschkäfer,Wann fliegen Hirschkäfer?,06-10,410
+Bayern,Rosenkäfer,Wann fliegen Rosenkäfer?,05-30,1268
+Bayern,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-08,3415
+Bayern,Hornissen,Wann fliegen Hornissen?,08-23,4322
+Bayern,Deutsche Wespen,Wann ist Wespenzeit?,08-13,287
+Bayern,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-09,3863
+Bayern,Gehörnte Mauerbienen,Wann schlüpfen Mauerbienen?,03-25,408
+Bayern,Zitronenfalter,Wann fliegen Zitronenfalter?,04-02,6631
+Bayern,Aurorafalter,Wann fliegt der Aurorafalter?,04-27,2254
+Bayern,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-12,6762
+Bayern,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-15,4630
+Bayern,Admirale,Wann fliegt der Admiral?,07-24,5638
+Bayern,Distelfalter,Wann kommen die Distelfalter?,06-18,2986
+Bayern,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-24,2118
+Bayern,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-03,2872
+Bayern,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-07,5725
+Bayern,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,08-28,877
+Bayern,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-19,1151
+Bayern,Grüne Heupferde,Wann zirpen Heupferde?,08-07,2284
+Bayern,Feldgrillen,Wann zirpen die Grillen?,05-26,1188
+Bayern,Marmorierte Baumwanzen,Wann kommen Stinkwanzen ins Haus?,10-08,426
+Bayern,Wespenspinnen,Wann sieht man Wespenspinnen?,08-18,1680
+Bayern,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-12,3972
+Bayern,Erdkröten,Wann ist Krötenwanderung?,03-28,1376
+Bayern,Grasfrösche,Wann laichen Frösche?,03-28,1045
+Bayern,Laubfrösche,Wann quaken Laubfrösche?,05-09,475
+Bayern,Feuersalamander,Wann sieht man Feuersalamander?,05-04,678
+Berlin,Hasel,Wann blüht die Hasel?,02-05,15
+Berlin,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-17,16
+Berlin,Erle,Wann blüht die Erle?,02-23,9
+Berlin,Huflattich,Wann blüht Huflattich?,03-15,10
+Berlin,Kornelkirsche,Wann blüht die Kornelkirsche?,03-05,8
+Berlin,Sal-Weide,Wann blühen Weidenkätzchen?,03-15,15
+Berlin,Forsythie,Wann blüht die Forsythie?,03-19,10
+Berlin,Buschwindröschen,Wann blühen Buschwindröschen?,03-28,9
+Berlin,Schlehe,Wann blüht die Schlehe?,04-01,8
+Berlin,Spitz-Ahorn,Wann blüht der Ahorn?,04-04,15
+Berlin,Birke,Wann blüht die Birke?,04-12,11
+Berlin,Löwenzahn,Wann blüht Löwenzahn?,04-05,16
+Berlin,Süßkirsche,Wann ist Kirschblüte?,04-12,12
+Berlin,Birne,Wann blühen Birnbäume?,04-13,13
+Berlin,Apfel,Wann ist Apfelblüte?,04-19,15
+Berlin,Flieder,Wann blüht der Flieder?,04-26,17
+Berlin,Rosskastanie,Wann blühen die Kastanien?,04-29,18
+Berlin,Eberesche,Wann blüht die Eberesche?,05-03,14
+Berlin,Weißdorn,Wann blüht der Weißdorn?,05-02,10
+Berlin,Robinie,Wann blüht die Robinie?,05-19,12
+Berlin,Schwarzer Holunder,Wann blüht der Holunder?,05-18,16
+Berlin,Hunds-Rose,Wann blühen Heckenrosen?,05-24,14
+Berlin,Sommer-Linde,Wann blüht die Linde?,06-08,15
+Berlin,Heidekraut,Wann blüht die Heide?,08-10,8
+Berlin,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-21,13
+Berlin,Birke,Wann werden die Birken grün?,04-08,17
+Berlin,Rosskastanie,Wann werden Kastanien grün?,04-09,17
+Berlin,Rotbuche,Wann werden die Buchen grün?,04-19,10
+Berlin,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-22,13
+Berlin,Esche,Wann bekommt die Esche Blätter?,04-25,8
+Berlin,Rosskastanie,Wann verfärben sich Kastanien?,10-02,13
+Berlin,Birke,Wann werden Birken gelb?,10-13,16
+Berlin,Rotbuche,Wann verfärben sich Buchen?,10-20,9
+Berlin,Stiel-Eiche,Wann verfärben sich Eichen?,10-19,14
+Berlin,Lärche,Wann werden Lärchen gelb?,11-04,8
+Berlin,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-18,11
+Berlin,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-04,10
+Berlin,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-19,8
+Berlin,Sauerkirsche,Wann sind Sauerkirschen reif?,07-02,14
+Berlin,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-21,9
+Berlin,Stachelbeere,Wann sind Stachelbeeren reif?,06-27,12
+Berlin,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,07-29,12
+Berlin,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,09-28,12
+Berlin,"Birne, frühe Sorten",Wann sind Birnen reif?,08-22,9
+Berlin,Eberesche,Wann werden Vogelbeeren rot?,07-28,14
+Berlin,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-15,16
+Berlin,Hunds-Rose,Wann werden Hagebutten rot?,08-24,12
+Berlin,Rosskastanie,Wann fallen die Kastanien?,09-18,15
+Berlin,Stiel-Eiche,Wann fallen die Eicheln?,09-13,12
+Berlin,Rauchschwalben,Wann kommen die Schwalben zurück?,04-21,4993
+Berlin,Mehlschwalben,Wann kommen die Mehlschwalben?,05-12,2847
+Berlin,Mauersegler,Wann kommen die Mauersegler?,05-08,6411
+Berlin,Kuckucke,Wann ruft der Kuckuck?,04-29,2081
+Berlin,Nachtigallen,Wann singt die Nachtigall?,04-19,4492
+Berlin,Pirole,Wann kommt der Pirol?,05-03,875
+Berlin,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-26,3044
+Berlin,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-13,3471
+Berlin,Zilpzalpe,Wann kommt der Zilpzalp?,03-25,7512
+Berlin,Fitisse,Wann kommt der Fitis?,04-09,1723
+Berlin,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-05,8154
+Berlin,Bachstelzen,Wann kommt die Bachstelze?,03-13,3948
+Berlin,Feldlerchen,Wann singt die Feldlerche?,02-18,2986
+Berlin,Singdrosseln,Wann singt die Singdrossel?,03-07,5291
+Berlin,Neuntöter,Wann kommt der Neuntöter?,05-18,1830
+Berlin,Rotmilane,Wann kommen die Rotmilane?,03-11,922
+Berlin,Teichrohrsänger,Wann kommt der Teichrohrsänger?,05-03,1813
+Berlin,Kraniche,Wann ziehen die Kraniche?,10-20,3862
+Berlin,Rotdrosseln,Wann kommen die Rotdrosseln?,10-10,1027
+Berlin,Blässgänse,Wann kommen die Wildgänse?,10-01,907
+Berlin,Erlenzeisige,Wann kommen die Erlenzeisige?,10-14,2851
+Berlin,Rosenkäfer,Wann fliegen Rosenkäfer?,05-25,420
+Berlin,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-07,2353
+Berlin,Hornissen,Wann fliegen Hornissen?,08-24,1482
+Berlin,Deutsche Wespen,Wann ist Wespenzeit?,08-25,253
+Berlin,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-09,1035
+Berlin,Gehörnte Mauerbienen,Wann schlüpfen Mauerbienen?,03-25,261
+Berlin,Zitronenfalter,Wann fliegen Zitronenfalter?,03-29,1276
+Berlin,Aurorafalter,Wann fliegt der Aurorafalter?,05-01,372
+Berlin,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-12,1135
+Berlin,Admirale,Wann fliegt der Admiral?,07-22,1176
+Berlin,Distelfalter,Wann kommen die Distelfalter?,06-20,472
+Berlin,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-26,236
+Berlin,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-03,416
+Berlin,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-11,413
+Berlin,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,08-30,323
+Berlin,Grüne Heupferde,Wann zirpen Heupferde?,08-08,550
+Berlin,Marmorierte Baumwanzen,Wann kommen Stinkwanzen ins Haus?,10-15,583
+Berlin,Wespenspinnen,Wann sieht man Wespenspinnen?,08-16,239
+Berlin,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-12,404
+Berlin,Erdkröten,Wann ist Krötenwanderung?,04-06,775
+Brandenburg,Hasel,Wann blüht die Hasel?,02-06,304
+Brandenburg,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-15,331
+Brandenburg,Erle,Wann blüht die Erle?,02-27,200
+Brandenburg,Huflattich,Wann blüht Huflattich?,03-18,246
+Brandenburg,Kornelkirsche,Wann blüht die Kornelkirsche?,03-11,79
+Brandenburg,Sal-Weide,Wann blühen Weidenkätzchen?,03-16,291
+Brandenburg,Forsythie,Wann blüht die Forsythie?,03-21,125
+Brandenburg,Buschwindröschen,Wann blühen Buschwindröschen?,03-30,217
+Brandenburg,Schlehe,Wann blüht die Schlehe?,04-06,205
+Brandenburg,Spitz-Ahorn,Wann blüht der Ahorn?,04-08,232
+Brandenburg,Birke,Wann blüht die Birke?,04-14,176
+Brandenburg,Löwenzahn,Wann blüht Löwenzahn?,04-07,319
+Brandenburg,Süßkirsche,Wann ist Kirschblüte?,04-13,309
+Brandenburg,Birne,Wann blühen Birnbäume?,04-16,307
+Brandenburg,Apfel,Wann ist Apfelblüte?,04-21,316
+Brandenburg,Raps,Wann blüht der Raps?,04-20,221
+Brandenburg,Flieder,Wann blüht der Flieder?,04-29,315
+Brandenburg,Rosskastanie,Wann blühen die Kastanien?,05-02,301
+Brandenburg,Eberesche,Wann blüht die Eberesche?,05-05,212
+Brandenburg,Weißdorn,Wann blüht der Weißdorn?,05-05,227
+Brandenburg,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-13,212
+Brandenburg,Robinie,Wann blüht die Robinie?,05-22,273
+Brandenburg,Schwarzer Holunder,Wann blüht der Holunder?,05-22,314
+Brandenburg,Hunds-Rose,Wann blühen Heckenrosen?,05-23,250
+Brandenburg,Sommer-Linde,Wann blüht die Linde?,06-09,297
+Brandenburg,Sonnenblume,Wann blühen Sonnenblumen?,07-08,43
+Brandenburg,Beifuß,Wann blüht Beifuß?,07-21,91
+Brandenburg,Heidekraut,Wann blüht die Heide?,08-09,255
+Brandenburg,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-05,96
+Brandenburg,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-26,308
+Brandenburg,Birke,Wann werden die Birken grün?,04-11,314
+Brandenburg,Rosskastanie,Wann werden Kastanien grün?,04-14,314
+Brandenburg,Rotbuche,Wann werden die Buchen grün?,04-22,184
+Brandenburg,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-26,255
+Brandenburg,Esche,Wann bekommt die Esche Blätter?,04-29,148
+Brandenburg,Rosskastanie,Wann verfärben sich Kastanien?,10-06,292
+Brandenburg,Birke,Wann werden Birken gelb?,10-11,300
+Brandenburg,Rotbuche,Wann verfärben sich Buchen?,10-17,180
+Brandenburg,Stiel-Eiche,Wann verfärben sich Eichen?,10-21,266
+Brandenburg,Lärche,Wann werden Lärchen gelb?,10-27,101
+Brandenburg,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-23,199
+Brandenburg,Rotbuche,Wann verlieren Buchen ihr Laub?,11-04,122
+Brandenburg,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-08,157
+Brandenburg,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-12,243
+Brandenburg,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-19,183
+Brandenburg,Sauerkirsche,Wann sind Sauerkirschen reif?,07-01,298
+Brandenburg,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-22,112
+Brandenburg,Stachelbeere,Wann sind Stachelbeeren reif?,07-02,293
+Brandenburg,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,07-26,269
+Brandenburg,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,09-28,264
+Brandenburg,"Birne, frühe Sorten",Wann sind Birnen reif?,08-23,214
+Brandenburg,Eberesche,Wann werden Vogelbeeren rot?,07-29,246
+Brandenburg,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-18,308
+Brandenburg,Hunds-Rose,Wann werden Hagebutten rot?,08-28,233
+Brandenburg,Rosskastanie,Wann fallen die Kastanien?,09-18,299
+Brandenburg,Stiel-Eiche,Wann fallen die Eicheln?,09-15,254
+Brandenburg,Wintergerste,Wann wird Gerste geerntet?,07-02,195
+Brandenburg,Raps,Wann wird Raps geerntet?,07-19,217
+Brandenburg,Winterroggen,Wann wird Roggen geerntet?,07-20,246
+Brandenburg,Winterweizen,Wann wird Weizen geerntet?,07-25,127
+Brandenburg,Hafer,Wann wird Hafer geerntet?,07-27,120
+Brandenburg,Mais,Wann wird Mais geerntet?,09-13,216
+Brandenburg,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-21,142
+Brandenburg,Wiese,Wann ist Heuernte?,06-06,289
+Brandenburg,Wiese,Wann werden die Wiesen grün?,03-20,84
+Brandenburg,Rauchschwalben,Wann kommen die Schwalben zurück?,04-20,10670
+Brandenburg,Mehlschwalben,Wann kommen die Mehlschwalben?,05-05,5208
+Brandenburg,Mauersegler,Wann kommen die Mauersegler?,05-06,4925
+Brandenburg,Kuckucke,Wann ruft der Kuckuck?,04-26,5584
+Brandenburg,Nachtigallen,Wann singt die Nachtigall?,04-18,5746
+Brandenburg,Pirole,Wann kommt der Pirol?,05-03,4256
+Brandenburg,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-26,7084
+Brandenburg,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-18,4775
+Brandenburg,Zilpzalpe,Wann kommt der Zilpzalp?,03-22,9966
+Brandenburg,Fitisse,Wann kommt der Fitis?,04-08,3022
+Brandenburg,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-06,8910
+Brandenburg,Bachstelzen,Wann kommt die Bachstelze?,03-13,9104
+Brandenburg,Feldlerchen,Wann singt die Feldlerche?,02-18,7010
+Brandenburg,Singdrosseln,Wann singt die Singdrossel?,03-07,5578
+Brandenburg,Kiebitze,Wann kommen die Kiebitze?,02-16,3430
+Brandenburg,Neuntöter,Wann kommt der Neuntöter?,05-14,3668
+Brandenburg,Trauerschnäpper,Wann kommt der Trauerschnäpper?,04-20,1366
+Brandenburg,Rotmilane,Wann kommen die Rotmilane?,02-20,8964
+Brandenburg,Teichrohrsänger,Wann kommt der Teichrohrsänger?,05-19,2263
+Brandenburg,Kraniche,Wann ziehen die Kraniche?,10-31,13374
+Brandenburg,Bergfinken,Wann kommen die Bergfinken?,10-04,1434
+Brandenburg,Rotdrosseln,Wann kommen die Rotdrosseln?,10-23,998
+Brandenburg,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,11-11,3650
+Brandenburg,Blässgänse,Wann kommen die Wildgänse?,10-01,2415
+Brandenburg,Singschwäne,Wann kommen die Singschwäne?,11-16,940
+Brandenburg,Erlenzeisige,Wann kommen die Erlenzeisige?,09-30,5806
+Brandenburg,Rosenkäfer,Wann fliegen Rosenkäfer?,05-29,372
+Brandenburg,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-08,1193
+Brandenburg,Hornissen,Wann fliegen Hornissen?,08-21,2124
+Brandenburg,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-10,1802
+Brandenburg,Zitronenfalter,Wann fliegen Zitronenfalter?,04-05,2034
+Brandenburg,Aurorafalter,Wann fliegt der Aurorafalter?,04-30,510
+Brandenburg,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-16,1992
+Brandenburg,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-26,571
+Brandenburg,Admirale,Wann fliegt der Admiral?,07-25,1765
+Brandenburg,Distelfalter,Wann kommen die Distelfalter?,06-16,639
+Brandenburg,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-30,498
+Brandenburg,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-04,633
+Brandenburg,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-10,1202
+Brandenburg,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-14,318
+Brandenburg,Grüne Heupferde,Wann zirpen Heupferde?,08-08,1171
+Brandenburg,Feldgrillen,Wann zirpen die Grillen?,05-25,496
+Brandenburg,Wespenspinnen,Wann sieht man Wespenspinnen?,08-16,486
+Brandenburg,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-08,208
+Brandenburg,Erdkröten,Wann ist Krötenwanderung?,04-04,317
+Bremen,Hasel,Wann blüht die Hasel?,01-28,11
+Bremen,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-08,12
+Bremen,Erle,Wann blüht die Erle?,02-23,8
+Bremen,Huflattich,Wann blüht Huflattich?,03-14,10
+Bremen,Kornelkirsche,Wann blüht die Kornelkirsche?,02-26,10
+Bremen,Sal-Weide,Wann blühen Weidenkätzchen?,03-11,10
+Bremen,Forsythie,Wann blüht die Forsythie?,03-15,11
+Bremen,Buschwindröschen,Wann blühen Buschwindröschen?,03-26,11
+Bremen,Schlehe,Wann blüht die Schlehe?,03-30,10
+Bremen,Spitz-Ahorn,Wann blüht der Ahorn?,04-03,9
+Bremen,Löwenzahn,Wann blüht Löwenzahn?,04-04,11
+Bremen,Süßkirsche,Wann ist Kirschblüte?,04-11,9
+Bremen,Birne,Wann blühen Birnbäume?,04-13,9
+Bremen,Apfel,Wann ist Apfelblüte?,04-19,9
+Bremen,Flieder,Wann blüht der Flieder?,04-28,12
+Bremen,Rosskastanie,Wann blühen die Kastanien?,04-30,11
+Bremen,Eberesche,Wann blüht die Eberesche?,05-03,10
+Bremen,Weißdorn,Wann blüht der Weißdorn?,05-02,10
+Bremen,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-09,8
+Bremen,Robinie,Wann blüht die Robinie?,05-23,9
+Bremen,Schwarzer Holunder,Wann blüht der Holunder?,05-21,12
+Bremen,Hunds-Rose,Wann blühen Heckenrosen?,05-21,11
+Bremen,Sommer-Linde,Wann blüht die Linde?,06-13,9
+Bremen,Heidekraut,Wann blüht die Heide?,08-06,9
+Bremen,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-22,8
+Bremen,Birke,Wann werden die Birken grün?,04-11,11
+Bremen,Rosskastanie,Wann werden Kastanien grün?,04-09,12
+Bremen,Rotbuche,Wann werden die Buchen grün?,04-20,10
+Bremen,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-25,10
+Bremen,Esche,Wann bekommt die Esche Blätter?,04-30,9
+Bremen,Rosskastanie,Wann verfärben sich Kastanien?,10-09,10
+Bremen,Birke,Wann werden Birken gelb?,10-14,10
+Bremen,Rotbuche,Wann verfärben sich Buchen?,10-18,9
+Bremen,Stiel-Eiche,Wann verfärben sich Eichen?,10-25,9
+Bremen,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-20,8
+Bremen,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-22,8
+Bremen,Sauerkirsche,Wann sind Sauerkirschen reif?,07-03,9
+Bremen,Stachelbeere,Wann sind Stachelbeeren reif?,07-02,9
+Bremen,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,07-31,9
+Bremen,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,10-13,9
+Bremen,Eberesche,Wann werden Vogelbeeren rot?,07-24,10
+Bremen,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-19,10
+Bremen,Hunds-Rose,Wann werden Hagebutten rot?,08-16,9
+Bremen,Rosskastanie,Wann fallen die Kastanien?,09-17,10
+Bremen,Stiel-Eiche,Wann fallen die Eicheln?,09-16,9
+Bremen,Rauchschwalben,Wann kommen die Schwalben zurück?,04-25,1128
+Bremen,Zilpzalpe,Wann kommt der Zilpzalp?,03-17,2351
+Bremen,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-10,1494
+Bremen,Bachstelzen,Wann kommt die Bachstelze?,03-13,1004
+Bremen,Singdrosseln,Wann singt die Singdrossel?,03-03,888
+Bremen,Kiebitze,Wann kommen die Kiebitze?,02-21,735
+Bremen,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-14,314
+Hamburg,Hasel,Wann blüht die Hasel?,02-01,12
+Hamburg,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-11,13
+Hamburg,Erle,Wann blüht die Erle?,02-24,11
+Hamburg,Huflattich,Wann blüht Huflattich?,03-20,12
+Hamburg,Kornelkirsche,Wann blüht die Kornelkirsche?,03-03,11
+Hamburg,Sal-Weide,Wann blühen Weidenkätzchen?,03-17,11
+Hamburg,Forsythie,Wann blüht die Forsythie?,03-18,13
+Hamburg,Buschwindröschen,Wann blühen Buschwindröschen?,03-29,12
+Hamburg,Schlehe,Wann blüht die Schlehe?,04-04,10
+Hamburg,Spitz-Ahorn,Wann blüht der Ahorn?,04-06,11
+Hamburg,Löwenzahn,Wann blüht Löwenzahn?,04-04,13
+Hamburg,Süßkirsche,Wann ist Kirschblüte?,04-14,11
+Hamburg,Birne,Wann blühen Birnbäume?,04-15,12
+Hamburg,Apfel,Wann ist Apfelblüte?,04-22,12
+Hamburg,Flieder,Wann blüht der Flieder?,05-01,13
+Hamburg,Rosskastanie,Wann blühen die Kastanien?,05-02,13
+Hamburg,Eberesche,Wann blüht die Eberesche?,05-07,13
+Hamburg,Weißdorn,Wann blüht der Weißdorn?,05-07,11
+Hamburg,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-14,12
+Hamburg,Robinie,Wann blüht die Robinie?,05-26,10
+Hamburg,Schwarzer Holunder,Wann blüht der Holunder?,05-24,13
+Hamburg,Hunds-Rose,Wann blühen Heckenrosen?,05-22,11
+Hamburg,Sommer-Linde,Wann blüht die Linde?,06-16,12
+Hamburg,Heidekraut,Wann blüht die Heide?,08-02,10
+Hamburg,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-28,10
+Hamburg,Birke,Wann werden die Birken grün?,04-09,13
+Hamburg,Rosskastanie,Wann werden Kastanien grün?,04-07,13
+Hamburg,Rotbuche,Wann werden die Buchen grün?,04-23,11
+Hamburg,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-25,13
+Hamburg,Esche,Wann bekommt die Esche Blätter?,05-01,11
+Hamburg,Rosskastanie,Wann verfärben sich Kastanien?,10-06,11
+Hamburg,Birke,Wann werden Birken gelb?,10-11,13
+Hamburg,Rotbuche,Wann verfärben sich Buchen?,10-19,10
+Hamburg,Stiel-Eiche,Wann verfärben sich Eichen?,10-23,12
+Hamburg,Sauerkirsche,Wann sind Sauerkirschen reif?,07-03,8
+Hamburg,Stachelbeere,Wann sind Stachelbeeren reif?,07-03,8
+Hamburg,Eberesche,Wann werden Vogelbeeren rot?,07-30,11
+Hamburg,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-22,12
+Hamburg,Hunds-Rose,Wann werden Hagebutten rot?,08-16,11
+Hamburg,Rosskastanie,Wann fallen die Kastanien?,09-17,12
+Hamburg,Stiel-Eiche,Wann fallen die Eicheln?,09-17,10
+Hamburg,Wiese,Wann ist Heuernte?,06-08,10
+Hamburg,Rauchschwalben,Wann kommen die Schwalben zurück?,04-20,1285
+Hamburg,Mehlschwalben,Wann kommen die Mehlschwalben?,05-05,880
+Hamburg,Mauersegler,Wann kommen die Mauersegler?,05-05,1340
+Hamburg,Kuckucke,Wann ruft der Kuckuck?,04-28,768
+Hamburg,Zilpzalpe,Wann kommt der Zilpzalp?,03-19,4373
+Hamburg,Fitisse,Wann kommt der Fitis?,04-09,912
+Hamburg,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-02,3279
+Hamburg,Bachstelzen,Wann kommt die Bachstelze?,03-14,1374
+Hamburg,Singdrosseln,Wann singt die Singdrossel?,03-04,2451
+Hamburg,Kraniche,Wann ziehen die Kraniche?,10-08,2135
+Hamburg,Rotdrosseln,Wann kommen die Rotdrosseln?,10-08,954
+Hamburg,Erlenzeisige,Wann kommen die Erlenzeisige?,10-01,1641
+Hamburg,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-08,1086
+Hamburg,Hornissen,Wann fliegen Hornissen?,08-17,1078
+Hamburg,Zitronenfalter,Wann fliegen Zitronenfalter?,04-10,1800
+Hamburg,Aurorafalter,Wann fliegt der Aurorafalter?,05-04,1032
+Hamburg,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-19,1575
+Hamburg,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-17,675
+Hamburg,Admirale,Wann fliegt der Admiral?,07-20,1357
+Hamburg,Distelfalter,Wann kommen die Distelfalter?,06-14,681
+Hamburg,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-07,386
+Hamburg,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,09-10,363
+Hamburg,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-17,445
+Hamburg,Grüne Heupferde,Wann zirpen Heupferde?,07-29,1002
+Hamburg,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-12,243
+Hamburg,Erdkröten,Wann ist Krötenwanderung?,04-02,4352
+Hamburg,Grasfrösche,Wann laichen Frösche?,04-04,2785
+Hamburg,Laubfrösche,Wann quaken Laubfrösche?,05-10,466
+Hessen,Hasel,Wann blüht die Hasel?,02-02,493
+Hessen,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-11,500
+Hessen,Erle,Wann blüht die Erle?,02-27,340
+Hessen,Huflattich,Wann blüht Huflattich?,03-11,472
+Hessen,Kornelkirsche,Wann blüht die Kornelkirsche?,03-07,256
+Hessen,Sal-Weide,Wann blühen Weidenkätzchen?,03-13,499
+Hessen,Forsythie,Wann blüht die Forsythie?,03-17,454
+Hessen,Buschwindröschen,Wann blühen Buschwindröschen?,03-25,389
+Hessen,Schlehe,Wann blüht die Schlehe?,04-02,499
+Hessen,Spitz-Ahorn,Wann blüht der Ahorn?,04-06,397
+Hessen,Birke,Wann blüht die Birke?,04-12,196
+Hessen,Löwenzahn,Wann blüht Löwenzahn?,04-03,413
+Hessen,Süßkirsche,Wann ist Kirschblüte?,04-11,488
+Hessen,Birne,Wann blühen Birnbäume?,04-14,475
+Hessen,Apfel,Wann ist Apfelblüte?,04-19,485
+Hessen,Raps,Wann blüht der Raps?,04-19,273
+Hessen,Flieder,Wann blüht der Flieder?,04-28,506
+Hessen,Rosskastanie,Wann blühen die Kastanien?,05-01,480
+Hessen,Eberesche,Wann blüht die Eberesche?,05-05,364
+Hessen,Weißdorn,Wann blüht der Weißdorn?,05-02,463
+Hessen,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-08,456
+Hessen,Robinie,Wann blüht die Robinie?,05-23,330
+Hessen,Schwarzer Holunder,Wann blüht der Holunder?,05-22,503
+Hessen,Hunds-Rose,Wann blühen Heckenrosen?,05-23,396
+Hessen,Sommer-Linde,Wann blüht die Linde?,06-14,432
+Hessen,Sonnenblume,Wann blühen Sonnenblumen?,07-09,16
+Hessen,Beifuß,Wann blüht Beifuß?,07-23,153
+Hessen,Heidekraut,Wann blüht die Heide?,08-08,423
+Hessen,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-03,432
+Hessen,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-25,442
+Hessen,Birke,Wann werden die Birken grün?,04-08,479
+Hessen,Rosskastanie,Wann werden Kastanien grün?,04-10,478
+Hessen,Rotbuche,Wann werden die Buchen grün?,04-17,466
+Hessen,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-25,451
+Hessen,Esche,Wann bekommt die Esche Blätter?,04-29,337
+Hessen,Rosskastanie,Wann verfärben sich Kastanien?,10-05,461
+Hessen,Birke,Wann werden Birken gelb?,10-11,455
+Hessen,Rotbuche,Wann verfärben sich Buchen?,10-13,460
+Hessen,Stiel-Eiche,Wann verfärben sich Eichen?,10-21,448
+Hessen,Lärche,Wann werden Lärchen gelb?,10-26,187
+Hessen,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-21,198
+Hessen,Rotbuche,Wann verlieren Buchen ihr Laub?,10-30,191
+Hessen,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-09,195
+Hessen,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-19,358
+Hessen,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-26,397
+Hessen,Sauerkirsche,Wann sind Sauerkirschen reif?,07-03,419
+Hessen,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-23,195
+Hessen,Stachelbeere,Wann sind Stachelbeeren reif?,06-29,447
+Hessen,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,08-01,387
+Hessen,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,09-30,434
+Hessen,"Birne, frühe Sorten",Wann sind Birnen reif?,08-30,345
+Hessen,Eberesche,Wann werden Vogelbeeren rot?,07-30,377
+Hessen,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-15,465
+Hessen,Hunds-Rose,Wann werden Hagebutten rot?,08-29,372
+Hessen,Rosskastanie,Wann fallen die Kastanien?,09-18,458
+Hessen,Stiel-Eiche,Wann fallen die Eicheln?,09-18,404
+Hessen,Wintergerste,Wann wird Gerste geerntet?,07-08,350
+Hessen,Raps,Wann wird Raps geerntet?,07-23,242
+Hessen,Winterroggen,Wann wird Roggen geerntet?,07-29,352
+Hessen,Winterweizen,Wann wird Weizen geerntet?,07-28,370
+Hessen,Hafer,Wann wird Hafer geerntet?,08-02,361
+Hessen,Mais,Wann wird Mais geerntet?,09-19,282
+Hessen,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-14,227
+Hessen,Wiese,Wann ist Heuernte?,06-06,472
+Hessen,Wiese,Wann werden die Wiesen grün?,03-15,185
+Hessen,Rauchschwalben,Wann kommen die Schwalben zurück?,04-05,14203
+Hessen,Mehlschwalben,Wann kommen die Mehlschwalben?,05-05,15193
+Hessen,Mauersegler,Wann kommen die Mauersegler?,05-03,13984
+Hessen,Kuckucke,Wann ruft der Kuckuck?,04-14,15293
+Hessen,Weißstörche,Wann kommen die Störche zurück?,01-27,21984
+Hessen,Nachtigallen,Wann singt die Nachtigall?,04-14,7594
+Hessen,Pirole,Wann kommt der Pirol?,04-28,2851
+Hessen,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-18,20989
+Hessen,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-14,6778
+Hessen,Zilpzalpe,Wann kommt der Zilpzalp?,03-15,27699
+Hessen,Fitisse,Wann kommt der Fitis?,04-05,4919
+Hessen,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-02,24380
+Hessen,Bachstelzen,Wann kommt die Bachstelze?,03-06,21011
+Hessen,Feldlerchen,Wann singt die Feldlerche?,02-10,12150
+Hessen,Singdrosseln,Wann singt die Singdrossel?,02-28,15507
+Hessen,Kiebitze,Wann kommen die Kiebitze?,02-19,7895
+Hessen,Neuntöter,Wann kommt der Neuntöter?,05-11,4971
+Hessen,Trauerschnäpper,Wann kommt der Trauerschnäpper?,04-10,2659
+Hessen,Rotmilane,Wann kommen die Rotmilane?,02-15,27543
+Hessen,Teichrohrsänger,Wann kommt der Teichrohrsänger?,04-29,3316
+Hessen,Kraniche,Wann ziehen die Kraniche?,10-29,45474
+Hessen,Bergfinken,Wann kommen die Bergfinken?,10-04,3422
+Hessen,Rotdrosseln,Wann kommen die Rotdrosseln?,10-14,2319
+Hessen,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,10-21,15474
+Hessen,Blässgänse,Wann kommen die Wildgänse?,10-21,2331
+Hessen,Maikäfer,Wann fliegen Maikäfer?,05-07,344
+Hessen,Junikäfer,Wann fliegen Junikäfer?,06-24,286
+Hessen,Hirschkäfer,Wann fliegen Hirschkäfer?,06-14,1790
+Hessen,Rosenkäfer,Wann fliegen Rosenkäfer?,05-20,1205
+Hessen,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-08,3097
+Hessen,Hornissen,Wann fliegen Hornissen?,08-25,5281
+Hessen,Deutsche Wespen,Wann ist Wespenzeit?,08-15,619
+Hessen,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-10,3791
+Hessen,Gehörnte Mauerbienen,Wann schlüpfen Mauerbienen?,03-25,1415
+Hessen,Zitronenfalter,Wann fliegen Zitronenfalter?,03-29,7562
+Hessen,Aurorafalter,Wann fliegt der Aurorafalter?,04-24,3365
+Hessen,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-14,7755
+Hessen,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-21,4848
+Hessen,Admirale,Wann fliegt der Admiral?,07-21,6641
+Hessen,Distelfalter,Wann kommen die Distelfalter?,06-20,2072
+Hessen,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-21,1494
+Hessen,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-02,1927
+Hessen,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-05,4708
+Hessen,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,08-26,382
+Hessen,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-21,1258
+Hessen,Grüne Heupferde,Wann zirpen Heupferde?,08-07,2153
+Hessen,Feldgrillen,Wann zirpen die Grillen?,05-22,642
+Hessen,Marmorierte Baumwanzen,Wann kommen Stinkwanzen ins Haus?,10-08,520
+Hessen,Wespenspinnen,Wann sieht man Wespenspinnen?,08-17,1183
+Hessen,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-12,12047
+Hessen,Erdkröten,Wann ist Krötenwanderung?,03-25,2840
+Hessen,Grasfrösche,Wann laichen Frösche?,03-23,1182
+Hessen,Laubfrösche,Wann quaken Laubfrösche?,05-10,571
+Hessen,Feuersalamander,Wann sieht man Feuersalamander?,05-02,2869
+Mecklenburg-Vorpommern,Hasel,Wann blüht die Hasel?,02-11,262
+Mecklenburg-Vorpommern,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-14,271
+Mecklenburg-Vorpommern,Erle,Wann blüht die Erle?,03-01,179
+Mecklenburg-Vorpommern,Huflattich,Wann blüht Huflattich?,03-22,243
+Mecklenburg-Vorpommern,Kornelkirsche,Wann blüht die Kornelkirsche?,03-15,84
+Mecklenburg-Vorpommern,Sal-Weide,Wann blühen Weidenkätzchen?,03-21,259
+Mecklenburg-Vorpommern,Forsythie,Wann blüht die Forsythie?,03-24,93
+Mecklenburg-Vorpommern,Buschwindröschen,Wann blühen Buschwindröschen?,03-30,240
+Mecklenburg-Vorpommern,Schlehe,Wann blüht die Schlehe?,04-12,248
+Mecklenburg-Vorpommern,Spitz-Ahorn,Wann blüht der Ahorn?,04-13,185
+Mecklenburg-Vorpommern,Birke,Wann blüht die Birke?,04-19,153
+Mecklenburg-Vorpommern,Löwenzahn,Wann blüht Löwenzahn?,04-10,267
+Mecklenburg-Vorpommern,Süßkirsche,Wann ist Kirschblüte?,04-18,243
+Mecklenburg-Vorpommern,Birne,Wann blühen Birnbäume?,04-22,248
+Mecklenburg-Vorpommern,Apfel,Wann ist Apfelblüte?,04-27,255
+Mecklenburg-Vorpommern,Raps,Wann blüht der Raps?,04-23,226
+Mecklenburg-Vorpommern,Flieder,Wann blüht der Flieder?,05-04,262
+Mecklenburg-Vorpommern,Rosskastanie,Wann blühen die Kastanien?,05-06,253
+Mecklenburg-Vorpommern,Eberesche,Wann blüht die Eberesche?,05-10,184
+Mecklenburg-Vorpommern,Weißdorn,Wann blüht der Weißdorn?,05-09,223
+Mecklenburg-Vorpommern,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-17,194
+Mecklenburg-Vorpommern,Robinie,Wann blüht die Robinie?,05-29,181
+Mecklenburg-Vorpommern,Schwarzer Holunder,Wann blüht der Holunder?,05-27,264
+Mecklenburg-Vorpommern,Hunds-Rose,Wann blühen Heckenrosen?,05-27,224
+Mecklenburg-Vorpommern,Sommer-Linde,Wann blüht die Linde?,06-16,229
+Mecklenburg-Vorpommern,Sonnenblume,Wann blühen Sonnenblumen?,07-14,16
+Mecklenburg-Vorpommern,Beifuß,Wann blüht Beifuß?,07-22,72
+Mecklenburg-Vorpommern,Heidekraut,Wann blüht die Heide?,08-07,178
+Mecklenburg-Vorpommern,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-06,95
+Mecklenburg-Vorpommern,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-30,254
+Mecklenburg-Vorpommern,Birke,Wann werden die Birken grün?,04-16,256
+Mecklenburg-Vorpommern,Rosskastanie,Wann werden Kastanien grün?,04-17,257
+Mecklenburg-Vorpommern,Rotbuche,Wann werden die Buchen grün?,04-24,232
+Mecklenburg-Vorpommern,Stiel-Eiche,Wann bekommen Eichen Blätter?,05-01,225
+Mecklenburg-Vorpommern,Esche,Wann bekommt die Esche Blätter?,05-06,162
+Mecklenburg-Vorpommern,Rosskastanie,Wann verfärben sich Kastanien?,10-05,249
+Mecklenburg-Vorpommern,Birke,Wann werden Birken gelb?,10-09,244
+Mecklenburg-Vorpommern,Rotbuche,Wann verfärben sich Buchen?,10-15,215
+Mecklenburg-Vorpommern,Stiel-Eiche,Wann verfärben sich Eichen?,10-23,229
+Mecklenburg-Vorpommern,Lärche,Wann werden Lärchen gelb?,10-28,75
+Mecklenburg-Vorpommern,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-23,191
+Mecklenburg-Vorpommern,Rotbuche,Wann verlieren Buchen ihr Laub?,11-02,145
+Mecklenburg-Vorpommern,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-10,146
+Mecklenburg-Vorpommern,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-19,182
+Mecklenburg-Vorpommern,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-26,157
+Mecklenburg-Vorpommern,Sauerkirsche,Wann sind Sauerkirschen reif?,07-07,248
+Mecklenburg-Vorpommern,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-30,83
+Mecklenburg-Vorpommern,Stachelbeere,Wann sind Stachelbeeren reif?,07-06,250
+Mecklenburg-Vorpommern,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,08-01,215
+Mecklenburg-Vorpommern,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,10-02,230
+Mecklenburg-Vorpommern,"Birne, frühe Sorten",Wann sind Birnen reif?,08-27,164
+Mecklenburg-Vorpommern,Eberesche,Wann werden Vogelbeeren rot?,07-31,203
+Mecklenburg-Vorpommern,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-23,259
+Mecklenburg-Vorpommern,Hunds-Rose,Wann werden Hagebutten rot?,08-29,198
+Mecklenburg-Vorpommern,Rosskastanie,Wann fallen die Kastanien?,09-19,253
+Mecklenburg-Vorpommern,Stiel-Eiche,Wann fallen die Eicheln?,09-21,224
+Mecklenburg-Vorpommern,Wintergerste,Wann wird Gerste geerntet?,07-06,183
+Mecklenburg-Vorpommern,Raps,Wann wird Raps geerntet?,07-26,222
+Mecklenburg-Vorpommern,Winterroggen,Wann wird Roggen geerntet?,07-28,199
+Mecklenburg-Vorpommern,Winterweizen,Wann wird Weizen geerntet?,07-31,142
+Mecklenburg-Vorpommern,Hafer,Wann wird Hafer geerntet?,08-02,122
+Mecklenburg-Vorpommern,Mais,Wann wird Mais geerntet?,09-16,183
+Mecklenburg-Vorpommern,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-16,191
+Mecklenburg-Vorpommern,Wiese,Wann ist Heuernte?,06-09,244
+Mecklenburg-Vorpommern,Wiese,Wann werden die Wiesen grün?,03-21,68
+Mecklenburg-Vorpommern,Rauchschwalben,Wann kommen die Schwalben zurück?,04-15,9107
+Mecklenburg-Vorpommern,Mehlschwalben,Wann kommen die Mehlschwalben?,05-04,5649
+Mecklenburg-Vorpommern,Mauersegler,Wann kommen die Mauersegler?,05-06,2836
+Mecklenburg-Vorpommern,Kuckucke,Wann ruft der Kuckuck?,04-25,3787
+Mecklenburg-Vorpommern,Nachtigallen,Wann singt die Nachtigall?,04-18,1559
+Mecklenburg-Vorpommern,Pirole,Wann kommt der Pirol?,05-16,1107
+Mecklenburg-Vorpommern,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-26,4761
+Mecklenburg-Vorpommern,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-15,4154
+Mecklenburg-Vorpommern,Zilpzalpe,Wann kommt der Zilpzalp?,03-22,7028
+Mecklenburg-Vorpommern,Fitisse,Wann kommt der Fitis?,04-10,2792
+Mecklenburg-Vorpommern,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-10,5279
+Mecklenburg-Vorpommern,Bachstelzen,Wann kommt die Bachstelze?,03-08,8994
+Mecklenburg-Vorpommern,Feldlerchen,Wann singt die Feldlerche?,02-16,5316
+Mecklenburg-Vorpommern,Singdrosseln,Wann singt die Singdrossel?,03-09,3636
+Mecklenburg-Vorpommern,Kiebitze,Wann kommen die Kiebitze?,02-17,4038
+Mecklenburg-Vorpommern,Neuntöter,Wann kommt der Neuntöter?,05-11,2515
+Mecklenburg-Vorpommern,Rotmilane,Wann kommen die Rotmilane?,02-16,6387
+Mecklenburg-Vorpommern,Teichrohrsänger,Wann kommt der Teichrohrsänger?,05-20,2421
+Mecklenburg-Vorpommern,Bergfinken,Wann kommen die Bergfinken?,10-02,1400
+Mecklenburg-Vorpommern,Rotdrosseln,Wann kommen die Rotdrosseln?,10-23,1322
+Mecklenburg-Vorpommern,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,11-11,3530
+Mecklenburg-Vorpommern,Blässgänse,Wann kommen die Wildgänse?,10-03,2424
+Mecklenburg-Vorpommern,Singschwäne,Wann kommen die Singschwäne?,11-13,1558
+Mecklenburg-Vorpommern,Erlenzeisige,Wann kommen die Erlenzeisige?,09-22,4010
+Mecklenburg-Vorpommern,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-12,496
+Mecklenburg-Vorpommern,Hornissen,Wann fliegen Hornissen?,08-25,694
+Mecklenburg-Vorpommern,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-13,362
+Mecklenburg-Vorpommern,Zitronenfalter,Wann fliegen Zitronenfalter?,04-07,1102
+Mecklenburg-Vorpommern,Aurorafalter,Wann fliegt der Aurorafalter?,05-09,368
+Mecklenburg-Vorpommern,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-22,1516
+Mecklenburg-Vorpommern,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-24,845
+Mecklenburg-Vorpommern,Admirale,Wann fliegt der Admiral?,07-23,1477
+Mecklenburg-Vorpommern,Distelfalter,Wann kommen die Distelfalter?,06-16,575
+Mecklenburg-Vorpommern,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-30,211
+Mecklenburg-Vorpommern,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-10,246
+Mecklenburg-Vorpommern,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-13,624
+Mecklenburg-Vorpommern,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-15,211
+Mecklenburg-Vorpommern,Grüne Heupferde,Wann zirpen Heupferde?,08-09,323
+Mecklenburg-Vorpommern,Wespenspinnen,Wann sieht man Wespenspinnen?,08-19,209
+Mecklenburg-Vorpommern,Erdkröten,Wann ist Krötenwanderung?,04-09,484
+Niedersachsen,Hasel,Wann blüht die Hasel?,01-31,730
+Niedersachsen,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-08,791
+Niedersachsen,Erle,Wann blüht die Erle?,02-25,635
+Niedersachsen,Huflattich,Wann blüht Huflattich?,03-15,697
+Niedersachsen,Kornelkirsche,Wann blüht die Kornelkirsche?,03-02,459
+Niedersachsen,Sal-Weide,Wann blühen Weidenkätzchen?,03-14,753
+Niedersachsen,Forsythie,Wann blüht die Forsythie?,03-17,767
+Niedersachsen,Buschwindröschen,Wann blühen Buschwindröschen?,03-26,692
+Niedersachsen,Schlehe,Wann blüht die Schlehe?,04-03,672
+Niedersachsen,Spitz-Ahorn,Wann blüht der Ahorn?,04-08,612
+Niedersachsen,Birke,Wann blüht die Birke?,04-14,329
+Niedersachsen,Löwenzahn,Wann blüht Löwenzahn?,04-05,761
+Niedersachsen,Süßkirsche,Wann ist Kirschblüte?,04-12,729
+Niedersachsen,Birne,Wann blühen Birnbäume?,04-15,715
+Niedersachsen,Apfel,Wann ist Apfelblüte?,04-21,762
+Niedersachsen,Raps,Wann blüht der Raps?,04-18,411
+Niedersachsen,Flieder,Wann blüht der Flieder?,04-30,788
+Niedersachsen,Rosskastanie,Wann blühen die Kastanien?,05-01,778
+Niedersachsen,Eberesche,Wann blüht die Eberesche?,05-05,695
+Niedersachsen,Weißdorn,Wann blüht der Weißdorn?,05-04,695
+Niedersachsen,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-10,670
+Niedersachsen,Robinie,Wann blüht die Robinie?,05-25,525
+Niedersachsen,Schwarzer Holunder,Wann blüht der Holunder?,05-22,774
+Niedersachsen,Hunds-Rose,Wann blühen Heckenrosen?,05-24,699
+Niedersachsen,Sommer-Linde,Wann blüht die Linde?,06-14,670
+Niedersachsen,Sonnenblume,Wann blühen Sonnenblumen?,07-17,31
+Niedersachsen,Beifuß,Wann blüht Beifuß?,07-21,258
+Niedersachsen,Heidekraut,Wann blüht die Heide?,08-05,662
+Niedersachsen,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-04,264
+Niedersachsen,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-25,681
+Niedersachsen,Birke,Wann werden die Birken grün?,04-10,746
+Niedersachsen,Rosskastanie,Wann werden Kastanien grün?,04-10,768
+Niedersachsen,Rotbuche,Wann werden die Buchen grün?,04-20,688
+Niedersachsen,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-25,719
+Niedersachsen,Esche,Wann bekommt die Esche Blätter?,05-01,648
+Niedersachsen,Rosskastanie,Wann verfärben sich Kastanien?,10-05,741
+Niedersachsen,Birke,Wann werden Birken gelb?,10-08,730
+Niedersachsen,Rotbuche,Wann verfärben sich Buchen?,10-15,671
+Niedersachsen,Stiel-Eiche,Wann verfärben sich Eichen?,10-22,711
+Niedersachsen,Lärche,Wann werden Lärchen gelb?,10-25,307
+Niedersachsen,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-23,339
+Niedersachsen,Rotbuche,Wann verlieren Buchen ihr Laub?,11-02,318
+Niedersachsen,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-10,329
+Niedersachsen,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-21,541
+Niedersachsen,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-27,540
+Niedersachsen,Sauerkirsche,Wann sind Sauerkirschen reif?,07-05,662
+Niedersachsen,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-25,329
+Niedersachsen,Stachelbeere,Wann sind Stachelbeeren reif?,06-30,684
+Niedersachsen,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,08-01,640
+Niedersachsen,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,10-02,679
+Niedersachsen,"Birne, frühe Sorten",Wann sind Birnen reif?,08-28,519
+Niedersachsen,Eberesche,Wann werden Vogelbeeren rot?,07-28,709
+Niedersachsen,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-19,724
+Niedersachsen,Hunds-Rose,Wann werden Hagebutten rot?,08-24,651
+Niedersachsen,Rosskastanie,Wann fallen die Kastanien?,09-18,747
+Niedersachsen,Stiel-Eiche,Wann fallen die Eicheln?,09-16,676
+Niedersachsen,Wintergerste,Wann wird Gerste geerntet?,07-08,567
+Niedersachsen,Raps,Wann wird Raps geerntet?,07-23,377
+Niedersachsen,Winterroggen,Wann wird Roggen geerntet?,07-28,564
+Niedersachsen,Winterweizen,Wann wird Weizen geerntet?,07-30,490
+Niedersachsen,Hafer,Wann wird Hafer geerntet?,08-02,566
+Niedersachsen,Mais,Wann wird Mais geerntet?,09-25,452
+Niedersachsen,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-15,501
+Niedersachsen,Wiese,Wann ist Heuernte?,06-04,728
+Niedersachsen,Wiese,Wann werden die Wiesen grün?,03-15,318
+Niedersachsen,Rauchschwalben,Wann kommen die Schwalben zurück?,04-17,23641
+Niedersachsen,Mehlschwalben,Wann kommen die Mehlschwalben?,05-05,18435
+Niedersachsen,Mauersegler,Wann kommen die Mauersegler?,05-04,13034
+Niedersachsen,Kuckucke,Wann ruft der Kuckuck?,04-26,9706
+Niedersachsen,Weißstörche,Wann kommen die Störche zurück?,02-18,20916
+Niedersachsen,Nachtigallen,Wann singt die Nachtigall?,04-18,4831
+Niedersachsen,Pirole,Wann kommt der Pirol?,05-17,1945
+Niedersachsen,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-24,18075
+Niedersachsen,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-18,7503
+Niedersachsen,Zilpzalpe,Wann kommt der Zilpzalp?,03-18,38402
+Niedersachsen,Fitisse,Wann kommt der Fitis?,04-07,8886
+Niedersachsen,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-07,24541
+Niedersachsen,Bachstelzen,Wann kommt die Bachstelze?,03-11,30434
+Niedersachsen,Feldlerchen,Wann singt die Feldlerche?,02-14,13878
+Niedersachsen,Singdrosseln,Wann singt die Singdrossel?,03-01,22109
+Niedersachsen,Kiebitze,Wann kommen die Kiebitze?,02-12,14316
+Niedersachsen,Neuntöter,Wann kommt der Neuntöter?,05-20,4473
+Niedersachsen,Trauerschnäpper,Wann kommt der Trauerschnäpper?,04-18,2671
+Niedersachsen,Rotmilane,Wann kommen die Rotmilane?,02-18,22379
+Niedersachsen,Teichrohrsänger,Wann kommt der Teichrohrsänger?,05-20,3681
+Niedersachsen,Kraniche,Wann ziehen die Kraniche?,10-24,19433
+Niedersachsen,Bergfinken,Wann kommen die Bergfinken?,10-01,7183
+Niedersachsen,Rotdrosseln,Wann kommen die Rotdrosseln?,10-05,5278
+Niedersachsen,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,10-18,15679
+Niedersachsen,Blässgänse,Wann kommen die Wildgänse?,10-06,9356
+Niedersachsen,Singschwäne,Wann kommen die Singschwäne?,11-15,2113
+Niedersachsen,Erlenzeisige,Wann kommen die Erlenzeisige?,09-27,14412
+Niedersachsen,Maikäfer,Wann fliegen Maikäfer?,05-14,408
+Niedersachsen,Hirschkäfer,Wann fliegen Hirschkäfer?,06-15,437
+Niedersachsen,Rosenkäfer,Wann fliegen Rosenkäfer?,05-30,765
+Niedersachsen,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-09,3685
+Niedersachsen,Hornissen,Wann fliegen Hornissen?,08-24,4777
+Niedersachsen,Deutsche Wespen,Wann ist Wespenzeit?,08-13,489
+Niedersachsen,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-12,1980
+Niedersachsen,Gehörnte Mauerbienen,Wann schlüpfen Mauerbienen?,03-25,451
+Niedersachsen,Zitronenfalter,Wann fliegen Zitronenfalter?,04-03,7300
+Niedersachsen,Aurorafalter,Wann fliegt der Aurorafalter?,04-30,2268
+Niedersachsen,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-20,7446
+Niedersachsen,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-22,3092
+Niedersachsen,Admirale,Wann fliegt der Admiral?,07-24,6707
+Niedersachsen,Distelfalter,Wann kommen die Distelfalter?,06-18,2634
+Niedersachsen,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-28,908
+Niedersachsen,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-06,942
+Niedersachsen,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-06,3814
+Niedersachsen,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,08-28,660
+Niedersachsen,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-22,1692
+Niedersachsen,Grüne Heupferde,Wann zirpen Heupferde?,08-07,2068
+Niedersachsen,Marmorierte Baumwanzen,Wann kommen Stinkwanzen ins Haus?,10-07,232
+Niedersachsen,Wespenspinnen,Wann sieht man Wespenspinnen?,08-18,1768
+Niedersachsen,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-12,1565
+Niedersachsen,Erdkröten,Wann ist Krötenwanderung?,03-25,3081
+Niedersachsen,Grasfrösche,Wann laichen Frösche?,03-30,1494
+Niedersachsen,Laubfrösche,Wann quaken Laubfrösche?,05-07,690
+Niedersachsen,Feuersalamander,Wann sieht man Feuersalamander?,05-11,967
+Nordrhein-Westfalen,Hasel,Wann blüht die Hasel?,01-26,564
+Nordrhein-Westfalen,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-06,596
+Nordrhein-Westfalen,Erle,Wann blüht die Erle?,02-20,482
+Nordrhein-Westfalen,Huflattich,Wann blüht Huflattich?,03-07,567
+Nordrhein-Westfalen,Kornelkirsche,Wann blüht die Kornelkirsche?,02-24,399
+Nordrhein-Westfalen,Sal-Weide,Wann blühen Weidenkätzchen?,03-09,573
+Nordrhein-Westfalen,Forsythie,Wann blüht die Forsythie?,03-12,559
+Nordrhein-Westfalen,Buschwindröschen,Wann blühen Buschwindröschen?,03-23,532
+Nordrhein-Westfalen,Schlehe,Wann blüht die Schlehe?,03-28,539
+Nordrhein-Westfalen,Spitz-Ahorn,Wann blüht der Ahorn?,04-03,464
+Nordrhein-Westfalen,Birke,Wann blüht die Birke?,04-10,248
+Nordrhein-Westfalen,Löwenzahn,Wann blüht Löwenzahn?,04-02,570
+Nordrhein-Westfalen,Süßkirsche,Wann ist Kirschblüte?,04-08,561
+Nordrhein-Westfalen,Birne,Wann blühen Birnbäume?,04-09,544
+Nordrhein-Westfalen,Apfel,Wann ist Apfelblüte?,04-16,566
+Nordrhein-Westfalen,Raps,Wann blüht der Raps?,04-15,224
+Nordrhein-Westfalen,Flieder,Wann blüht der Flieder?,04-25,581
+Nordrhein-Westfalen,Rosskastanie,Wann blühen die Kastanien?,04-28,575
+Nordrhein-Westfalen,Eberesche,Wann blüht die Eberesche?,05-01,516
+Nordrhein-Westfalen,Weißdorn,Wann blüht der Weißdorn?,04-29,532
+Nordrhein-Westfalen,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-08,503
+Nordrhein-Westfalen,Robinie,Wann blüht die Robinie?,05-20,414
+Nordrhein-Westfalen,Schwarzer Holunder,Wann blüht der Holunder?,05-19,581
+Nordrhein-Westfalen,Hunds-Rose,Wann blühen Heckenrosen?,05-21,538
+Nordrhein-Westfalen,Sommer-Linde,Wann blüht die Linde?,06-12,507
+Nordrhein-Westfalen,Sonnenblume,Wann blühen Sonnenblumen?,07-18,24
+Nordrhein-Westfalen,Beifuß,Wann blüht Beifuß?,07-18,211
+Nordrhein-Westfalen,Heidekraut,Wann blüht die Heide?,08-08,437
+Nordrhein-Westfalen,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-03,249
+Nordrhein-Westfalen,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-22,515
+Nordrhein-Westfalen,Birke,Wann werden die Birken grün?,04-07,559
+Nordrhein-Westfalen,Rosskastanie,Wann werden Kastanien grün?,04-07,566
+Nordrhein-Westfalen,Rotbuche,Wann werden die Buchen grün?,04-19,536
+Nordrhein-Westfalen,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-22,539
+Nordrhein-Westfalen,Esche,Wann bekommt die Esche Blätter?,04-29,497
+Nordrhein-Westfalen,Rosskastanie,Wann verfärben sich Kastanien?,10-06,546
+Nordrhein-Westfalen,Birke,Wann werden Birken gelb?,10-11,537
+Nordrhein-Westfalen,Rotbuche,Wann verfärben sich Buchen?,10-16,522
+Nordrhein-Westfalen,Stiel-Eiche,Wann verfärben sich Eichen?,10-23,526
+Nordrhein-Westfalen,Lärche,Wann werden Lärchen gelb?,10-26,223
+Nordrhein-Westfalen,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-23,247
+Nordrhein-Westfalen,Rotbuche,Wann verlieren Buchen ihr Laub?,11-03,236
+Nordrhein-Westfalen,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-10,240
+Nordrhein-Westfalen,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-19,396
+Nordrhein-Westfalen,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-25,399
+Nordrhein-Westfalen,Sauerkirsche,Wann sind Sauerkirschen reif?,07-03,504
+Nordrhein-Westfalen,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-22,246
+Nordrhein-Westfalen,Stachelbeere,Wann sind Stachelbeeren reif?,06-26,505
+Nordrhein-Westfalen,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,07-28,468
+Nordrhein-Westfalen,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,09-30,504
+Nordrhein-Westfalen,"Birne, frühe Sorten",Wann sind Birnen reif?,08-26,401
+Nordrhein-Westfalen,Eberesche,Wann werden Vogelbeeren rot?,07-27,535
+Nordrhein-Westfalen,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-14,538
+Nordrhein-Westfalen,Hunds-Rose,Wann werden Hagebutten rot?,08-25,489
+Nordrhein-Westfalen,Rosskastanie,Wann fallen die Kastanien?,09-16,546
+Nordrhein-Westfalen,Stiel-Eiche,Wann fallen die Eicheln?,09-16,492
+Nordrhein-Westfalen,Wintergerste,Wann wird Gerste geerntet?,07-06,425
+Nordrhein-Westfalen,Raps,Wann wird Raps geerntet?,07-21,198
+Nordrhein-Westfalen,Winterroggen,Wann wird Roggen geerntet?,07-26,400
+Nordrhein-Westfalen,Winterweizen,Wann wird Weizen geerntet?,07-27,402
+Nordrhein-Westfalen,Hafer,Wann wird Hafer geerntet?,08-01,411
+Nordrhein-Westfalen,Mais,Wann wird Mais geerntet?,09-23,324
+Nordrhein-Westfalen,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-14,270
+Nordrhein-Westfalen,Wiese,Wann ist Heuernte?,06-05,543
+Nordrhein-Westfalen,Wiese,Wann werden die Wiesen grün?,03-12,219
+Nordrhein-Westfalen,Rauchschwalben,Wann kommen die Schwalben zurück?,04-04,16239
+Nordrhein-Westfalen,Mehlschwalben,Wann kommen die Mehlschwalben?,05-05,15518
+Nordrhein-Westfalen,Mauersegler,Wann kommen die Mauersegler?,05-03,21070
+Nordrhein-Westfalen,Kuckucke,Wann ruft der Kuckuck?,04-21,4636
+Nordrhein-Westfalen,Weißstörche,Wann kommen die Störche zurück?,02-22,11078
+Nordrhein-Westfalen,Nachtigallen,Wann singt die Nachtigall?,04-16,2765
+Nordrhein-Westfalen,Pirole,Wann kommt der Pirol?,05-19,1163
+Nordrhein-Westfalen,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-23,16148
+Nordrhein-Westfalen,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-19,5888
+Nordrhein-Westfalen,Zilpzalpe,Wann kommt der Zilpzalp?,03-13,38723
+Nordrhein-Westfalen,Fitisse,Wann kommt der Fitis?,04-05,6603
+Nordrhein-Westfalen,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-03,29613
+Nordrhein-Westfalen,Bachstelzen,Wann kommt die Bachstelze?,03-09,24118
+Nordrhein-Westfalen,Feldlerchen,Wann singt die Feldlerche?,02-14,7030
+Nordrhein-Westfalen,Singdrosseln,Wann singt die Singdrossel?,02-22,26353
+Nordrhein-Westfalen,Kiebitze,Wann kommen die Kiebitze?,02-13,10519
+Nordrhein-Westfalen,Neuntöter,Wann kommt der Neuntöter?,05-08,2556
+Nordrhein-Westfalen,Trauerschnäpper,Wann kommt der Trauerschnäpper?,04-13,1707
+Nordrhein-Westfalen,Rotmilane,Wann kommen die Rotmilane?,02-20,14089
+Nordrhein-Westfalen,Teichrohrsänger,Wann kommt der Teichrohrsänger?,05-20,2472
+Nordrhein-Westfalen,Kraniche,Wann ziehen die Kraniche?,10-30,26309
+Nordrhein-Westfalen,Bergfinken,Wann kommen die Bergfinken?,10-07,4700
+Nordrhein-Westfalen,Rotdrosseln,Wann kommen die Rotdrosseln?,10-08,4133
+Nordrhein-Westfalen,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,10-16,10555
+Nordrhein-Westfalen,Blässgänse,Wann kommen die Wildgänse?,10-05,5312
+Nordrhein-Westfalen,Maikäfer,Wann fliegen Maikäfer?,05-08,510
+Nordrhein-Westfalen,Junikäfer,Wann fliegen Junikäfer?,06-23,264
+Nordrhein-Westfalen,Hirschkäfer,Wann fliegen Hirschkäfer?,06-20,1237
+Nordrhein-Westfalen,Rosenkäfer,Wann fliegen Rosenkäfer?,05-21,799
+Nordrhein-Westfalen,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-08,6239
+Nordrhein-Westfalen,Hornissen,Wann fliegen Hornissen?,08-22,8049
+Nordrhein-Westfalen,Deutsche Wespen,Wann ist Wespenzeit?,08-21,1039
+Nordrhein-Westfalen,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-08,1327
+Nordrhein-Westfalen,Gehörnte Mauerbienen,Wann schlüpfen Mauerbienen?,03-28,1519
+Nordrhein-Westfalen,Zitronenfalter,Wann fliegen Zitronenfalter?,03-29,11879
+Nordrhein-Westfalen,Aurorafalter,Wann fliegt der Aurorafalter?,04-23,3154
+Nordrhein-Westfalen,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-09,13076
+Nordrhein-Westfalen,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-28,5618
+Nordrhein-Westfalen,Admirale,Wann fliegt der Admiral?,07-13,13119
+Nordrhein-Westfalen,Distelfalter,Wann kommen die Distelfalter?,06-28,3530
+Nordrhein-Westfalen,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-21,2015
+Nordrhein-Westfalen,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-07,500
+Nordrhein-Westfalen,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,07-27,8065
+Nordrhein-Westfalen,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,08-30,2374
+Nordrhein-Westfalen,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-18,1481
+Nordrhein-Westfalen,Grüne Heupferde,Wann zirpen Heupferde?,08-07,2257
+Nordrhein-Westfalen,Marmorierte Baumwanzen,Wann kommen Stinkwanzen ins Haus?,10-06,1966
+Nordrhein-Westfalen,Wespenspinnen,Wann sieht man Wespenspinnen?,08-16,2429
+Nordrhein-Westfalen,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-13,18733
+Nordrhein-Westfalen,Erdkröten,Wann ist Krötenwanderung?,03-19,2475
+Nordrhein-Westfalen,Grasfrösche,Wann laichen Frösche?,03-24,1411
+Nordrhein-Westfalen,Feuersalamander,Wann sieht man Feuersalamander?,05-07,983
+Rheinland-Pfalz,Hasel,Wann blüht die Hasel?,01-29,340
+Rheinland-Pfalz,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-07,351
+Rheinland-Pfalz,Erle,Wann blüht die Erle?,02-26,264
+Rheinland-Pfalz,Huflattich,Wann blüht Huflattich?,03-08,322
+Rheinland-Pfalz,Kornelkirsche,Wann blüht die Kornelkirsche?,03-03,214
+Rheinland-Pfalz,Sal-Weide,Wann blühen Weidenkätzchen?,03-09,341
+Rheinland-Pfalz,Forsythie,Wann blüht die Forsythie?,03-14,330
+Rheinland-Pfalz,Buschwindröschen,Wann blühen Buschwindröschen?,03-24,323
+Rheinland-Pfalz,Schlehe,Wann blüht die Schlehe?,03-27,342
+Rheinland-Pfalz,Spitz-Ahorn,Wann blüht der Ahorn?,04-05,254
+Rheinland-Pfalz,Birke,Wann blüht die Birke?,04-12,144
+Rheinland-Pfalz,Löwenzahn,Wann blüht Löwenzahn?,03-30,342
+Rheinland-Pfalz,Süßkirsche,Wann ist Kirschblüte?,04-07,335
+Rheinland-Pfalz,Birne,Wann blühen Birnbäume?,04-10,329
+Rheinland-Pfalz,Apfel,Wann ist Apfelblüte?,04-17,338
+Rheinland-Pfalz,Raps,Wann blüht der Raps?,04-15,158
+Rheinland-Pfalz,Flieder,Wann blüht der Flieder?,04-25,346
+Rheinland-Pfalz,Rosskastanie,Wann blühen die Kastanien?,04-29,330
+Rheinland-Pfalz,Eberesche,Wann blüht die Eberesche?,05-04,270
+Rheinland-Pfalz,Weißdorn,Wann blüht der Weißdorn?,04-30,313
+Rheinland-Pfalz,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-09,297
+Rheinland-Pfalz,Robinie,Wann blüht die Robinie?,05-20,271
+Rheinland-Pfalz,Schwarzer Holunder,Wann blüht der Holunder?,05-18,341
+Rheinland-Pfalz,Hunds-Rose,Wann blühen Heckenrosen?,05-22,332
+Rheinland-Pfalz,Sommer-Linde,Wann blüht die Linde?,06-13,290
+Rheinland-Pfalz,Sonnenblume,Wann blühen Sonnenblumen?,07-05,30
+Rheinland-Pfalz,Beifuß,Wann blüht Beifuß?,07-22,120
+Rheinland-Pfalz,Heidekraut,Wann blüht die Heide?,08-09,278
+Rheinland-Pfalz,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-01,282
+Rheinland-Pfalz,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-24,303
+Rheinland-Pfalz,Birke,Wann werden die Birken grün?,04-07,318
+Rheinland-Pfalz,Rosskastanie,Wann werden Kastanien grün?,04-07,322
+Rheinland-Pfalz,Rotbuche,Wann werden die Buchen grün?,04-18,298
+Rheinland-Pfalz,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-24,297
+Rheinland-Pfalz,Esche,Wann bekommt die Esche Blätter?,04-28,253
+Rheinland-Pfalz,Rosskastanie,Wann verfärben sich Kastanien?,10-04,317
+Rheinland-Pfalz,Birke,Wann werden Birken gelb?,10-11,311
+Rheinland-Pfalz,Rotbuche,Wann verfärben sich Buchen?,10-13,300
+Rheinland-Pfalz,Stiel-Eiche,Wann verfärben sich Eichen?,10-20,299
+Rheinland-Pfalz,Lärche,Wann werden Lärchen gelb?,10-24,133
+Rheinland-Pfalz,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-22,141
+Rheinland-Pfalz,Rotbuche,Wann verlieren Buchen ihr Laub?,11-01,138
+Rheinland-Pfalz,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-09,131
+Rheinland-Pfalz,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-16,257
+Rheinland-Pfalz,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-24,279
+Rheinland-Pfalz,Sauerkirsche,Wann sind Sauerkirschen reif?,06-28,297
+Rheinland-Pfalz,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-22,149
+Rheinland-Pfalz,Stachelbeere,Wann sind Stachelbeeren reif?,06-27,314
+Rheinland-Pfalz,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,07-30,282
+Rheinland-Pfalz,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,09-29,318
+Rheinland-Pfalz,"Birne, frühe Sorten",Wann sind Birnen reif?,08-27,246
+Rheinland-Pfalz,Eberesche,Wann werden Vogelbeeren rot?,07-30,295
+Rheinland-Pfalz,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-13,325
+Rheinland-Pfalz,Hunds-Rose,Wann werden Hagebutten rot?,08-26,308
+Rheinland-Pfalz,Rosskastanie,Wann fallen die Kastanien?,09-17,318
+Rheinland-Pfalz,Stiel-Eiche,Wann fallen die Eicheln?,09-17,265
+Rheinland-Pfalz,Wintergerste,Wann wird Gerste geerntet?,07-10,259
+Rheinland-Pfalz,Raps,Wann wird Raps geerntet?,07-21,142
+Rheinland-Pfalz,Winterroggen,Wann wird Roggen geerntet?,07-29,268
+Rheinland-Pfalz,Winterweizen,Wann wird Weizen geerntet?,07-27,287
+Rheinland-Pfalz,Hafer,Wann wird Hafer geerntet?,08-02,276
+Rheinland-Pfalz,Mais,Wann wird Mais geerntet?,09-19,182
+Rheinland-Pfalz,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-14,131
+Rheinland-Pfalz,Wiese,Wann ist Heuernte?,06-09,306
+Rheinland-Pfalz,Wiese,Wann werden die Wiesen grün?,03-15,127
+Rheinland-Pfalz,Rauchschwalben,Wann kommen die Schwalben zurück?,04-10,11893
+Rheinland-Pfalz,Mehlschwalben,Wann kommen die Mehlschwalben?,05-05,9699
+Rheinland-Pfalz,Mauersegler,Wann kommen die Mauersegler?,05-01,9726
+Rheinland-Pfalz,Kuckucke,Wann ruft der Kuckuck?,04-14,5336
+Rheinland-Pfalz,Weißstörche,Wann kommen die Störche zurück?,02-12,9737
+Rheinland-Pfalz,Nachtigallen,Wann singt die Nachtigall?,04-13,8273
+Rheinland-Pfalz,Pirole,Wann kommt der Pirol?,04-27,3758
+Rheinland-Pfalz,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-17,22016
+Rheinland-Pfalz,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-19,4229
+Rheinland-Pfalz,Zilpzalpe,Wann kommt der Zilpzalp?,03-14,21996
+Rheinland-Pfalz,Fitisse,Wann kommt der Fitis?,04-04,2993
+Rheinland-Pfalz,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,03-31,22256
+Rheinland-Pfalz,Bachstelzen,Wann kommt die Bachstelze?,03-05,18586
+Rheinland-Pfalz,Feldlerchen,Wann singt die Feldlerche?,02-14,11077
+Rheinland-Pfalz,Singdrosseln,Wann singt die Singdrossel?,02-25,11390
+Rheinland-Pfalz,Kiebitze,Wann kommen die Kiebitze?,02-18,4086
+Rheinland-Pfalz,Neuntöter,Wann kommt der Neuntöter?,05-11,5422
+Rheinland-Pfalz,Trauerschnäpper,Wann kommt der Trauerschnäpper?,04-14,1196
+Rheinland-Pfalz,Rotmilane,Wann kommen die Rotmilane?,02-16,19026
+Rheinland-Pfalz,Teichrohrsänger,Wann kommt der Teichrohrsänger?,04-26,2985
+Rheinland-Pfalz,Kraniche,Wann ziehen die Kraniche?,10-22,14163
+Rheinland-Pfalz,Bergfinken,Wann kommen die Bergfinken?,10-05,3868
+Rheinland-Pfalz,Rotdrosseln,Wann kommen die Rotdrosseln?,10-16,1735
+Rheinland-Pfalz,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,10-30,8716
+Rheinland-Pfalz,Maikäfer,Wann fliegen Maikäfer?,05-07,293
+Rheinland-Pfalz,Junikäfer,Wann fliegen Junikäfer?,06-25,272
+Rheinland-Pfalz,Hirschkäfer,Wann fliegen Hirschkäfer?,06-13,2087
+Rheinland-Pfalz,Rosenkäfer,Wann fliegen Rosenkäfer?,05-19,1922
+Rheinland-Pfalz,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-07,3712
+Rheinland-Pfalz,Hornissen,Wann fliegen Hornissen?,08-22,4291
+Rheinland-Pfalz,Deutsche Wespen,Wann ist Wespenzeit?,08-17,363
+Rheinland-Pfalz,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-06,3533
+Rheinland-Pfalz,Gehörnte Mauerbienen,Wann schlüpfen Mauerbienen?,03-21,1028
+Rheinland-Pfalz,Zitronenfalter,Wann fliegen Zitronenfalter?,04-03,12757
+Rheinland-Pfalz,Aurorafalter,Wann fliegt der Aurorafalter?,04-20,6105
+Rheinland-Pfalz,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-09,12589
+Rheinland-Pfalz,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-15,6530
+Rheinland-Pfalz,Admirale,Wann fliegt der Admiral?,07-17,11728
+Rheinland-Pfalz,Distelfalter,Wann kommen die Distelfalter?,06-15,4609
+Rheinland-Pfalz,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-18,3103
+Rheinland-Pfalz,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,06-30,6571
+Rheinland-Pfalz,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-03,5929
+Rheinland-Pfalz,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,08-27,847
+Rheinland-Pfalz,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-26,3033
+Rheinland-Pfalz,Grüne Heupferde,Wann zirpen Heupferde?,08-04,3287
+Rheinland-Pfalz,Feldgrillen,Wann zirpen die Grillen?,05-16,1071
+Rheinland-Pfalz,Marmorierte Baumwanzen,Wann kommen Stinkwanzen ins Haus?,10-09,756
+Rheinland-Pfalz,Wespenspinnen,Wann sieht man Wespenspinnen?,08-14,1875
+Rheinland-Pfalz,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-11,8353
+Rheinland-Pfalz,Erdkröten,Wann ist Krötenwanderung?,03-16,2754
+Rheinland-Pfalz,Grasfrösche,Wann laichen Frösche?,03-21,1264
+Rheinland-Pfalz,Laubfrösche,Wann quaken Laubfrösche?,05-07,891
+Rheinland-Pfalz,Feuersalamander,Wann sieht man Feuersalamander?,05-06,3649
+Saarland,Hasel,Wann blüht die Hasel?,01-25,56
+Saarland,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-03,61
+Saarland,Erle,Wann blüht die Erle?,02-22,50
+Saarland,Huflattich,Wann blüht Huflattich?,03-06,53
+Saarland,Kornelkirsche,Wann blüht die Kornelkirsche?,03-01,40
+Saarland,Sal-Weide,Wann blühen Weidenkätzchen?,03-06,58
+Saarland,Forsythie,Wann blüht die Forsythie?,03-13,55
+Saarland,Buschwindröschen,Wann blühen Buschwindröschen?,03-21,54
+Saarland,Schlehe,Wann blüht die Schlehe?,03-26,54
+Saarland,Spitz-Ahorn,Wann blüht der Ahorn?,04-03,45
+Saarland,Birke,Wann blüht die Birke?,04-11,24
+Saarland,Löwenzahn,Wann blüht Löwenzahn?,03-30,58
+Saarland,Süßkirsche,Wann ist Kirschblüte?,04-05,57
+Saarland,Birne,Wann blühen Birnbäume?,04-08,54
+Saarland,Apfel,Wann ist Apfelblüte?,04-15,59
+Saarland,Raps,Wann blüht der Raps?,04-13,30
+Saarland,Flieder,Wann blüht der Flieder?,04-23,58
+Saarland,Rosskastanie,Wann blühen die Kastanien?,04-27,55
+Saarland,Eberesche,Wann blüht die Eberesche?,04-29,48
+Saarland,Weißdorn,Wann blüht der Weißdorn?,04-27,55
+Saarland,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-08,52
+Saarland,Robinie,Wann blüht die Robinie?,05-19,49
+Saarland,Schwarzer Holunder,Wann blüht der Holunder?,05-16,56
+Saarland,Hunds-Rose,Wann blühen Heckenrosen?,05-20,55
+Saarland,Sommer-Linde,Wann blüht die Linde?,06-07,47
+Saarland,Beifuß,Wann blüht Beifuß?,07-20,21
+Saarland,Heidekraut,Wann blüht die Heide?,08-04,41
+Saarland,Herbstzeitlose,Wann blühen Herbstzeitlosen?,08-31,42
+Saarland,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-22,52
+Saarland,Birke,Wann werden die Birken grün?,04-04,55
+Saarland,Rosskastanie,Wann werden Kastanien grün?,04-07,55
+Saarland,Rotbuche,Wann werden die Buchen grün?,04-16,55
+Saarland,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-21,52
+Saarland,Esche,Wann bekommt die Esche Blätter?,04-25,43
+Saarland,Rosskastanie,Wann verfärben sich Kastanien?,10-06,56
+Saarland,Birke,Wann werden Birken gelb?,10-12,53
+Saarland,Rotbuche,Wann verfärben sich Buchen?,10-15,54
+Saarland,Stiel-Eiche,Wann verfärben sich Eichen?,10-20,52
+Saarland,Lärche,Wann werden Lärchen gelb?,10-20,26
+Saarland,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-24,25
+Saarland,Rotbuche,Wann verlieren Buchen ihr Laub?,11-03,23
+Saarland,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-09,24
+Saarland,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-14,45
+Saarland,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-22,48
+Saarland,Sauerkirsche,Wann sind Sauerkirschen reif?,06-22,49
+Saarland,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-19,27
+Saarland,Stachelbeere,Wann sind Stachelbeeren reif?,06-25,50
+Saarland,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,07-27,51
+Saarland,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,10-01,52
+Saarland,"Birne, frühe Sorten",Wann sind Birnen reif?,08-26,47
+Saarland,Eberesche,Wann werden Vogelbeeren rot?,07-28,50
+Saarland,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-09,56
+Saarland,Hunds-Rose,Wann werden Hagebutten rot?,08-22,51
+Saarland,Rosskastanie,Wann fallen die Kastanien?,09-15,54
+Saarland,Stiel-Eiche,Wann fallen die Eicheln?,09-14,49
+Saarland,Wintergerste,Wann wird Gerste geerntet?,07-11,41
+Saarland,Raps,Wann wird Raps geerntet?,07-19,26
+Saarland,Winterroggen,Wann wird Roggen geerntet?,07-27,40
+Saarland,Winterweizen,Wann wird Weizen geerntet?,07-24,47
+Saarland,Hafer,Wann wird Hafer geerntet?,08-02,45
+Saarland,Mais,Wann wird Mais geerntet?,09-17,37
+Saarland,Wiese,Wann ist Heuernte?,06-10,54
+Saarland,Wiese,Wann werden die Wiesen grün?,03-10,22
+Saarland,Mauersegler,Wann kommen die Mauersegler?,05-05,1043
+Saarland,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-25,1377
+Saarland,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-18,814
+Saarland,Zilpzalpe,Wann kommt der Zilpzalp?,03-15,2119
+Saarland,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-02,2052
+Saarland,Bachstelzen,Wann kommt die Bachstelze?,03-11,984
+Saarland,Singdrosseln,Wann singt die Singdrossel?,02-22,1155
+Saarland,Rotmilane,Wann kommen die Rotmilane?,02-12,1276
+Saarland,Kraniche,Wann ziehen die Kraniche?,11-16,1879
+Saarland,Erlenzeisige,Wann kommen die Erlenzeisige?,10-08,802
+Saarland,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-13,509
+Saarland,Hornissen,Wann fliegen Hornissen?,08-19,483
+Saarland,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-08,306
+Saarland,Zitronenfalter,Wann fliegen Zitronenfalter?,03-27,629
+Saarland,Aurorafalter,Wann fliegt der Aurorafalter?,04-18,264
+Saarland,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-08,546
+Saarland,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-16,280
+Saarland,Admirale,Wann fliegt der Admiral?,07-18,463
+Saarland,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,06-27,263
+Saarland,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-04,404
+Saarland,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,09-07,324
+Saarland,Grüne Heupferde,Wann zirpen Heupferde?,08-09,313
+Saarland,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-11,465
+Saarland,Grasfrösche,Wann laichen Frösche?,03-29,218
+Sachsen-Anhalt,Hasel,Wann blüht die Hasel?,02-04,298
+Sachsen-Anhalt,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-13,314
+Sachsen-Anhalt,Erle,Wann blüht die Erle?,02-28,191
+Sachsen-Anhalt,Huflattich,Wann blüht Huflattich?,03-15,286
+Sachsen-Anhalt,Kornelkirsche,Wann blüht die Kornelkirsche?,03-08,110
+Sachsen-Anhalt,Sal-Weide,Wann blühen Weidenkätzchen?,03-15,293
+Sachsen-Anhalt,Forsythie,Wann blüht die Forsythie?,03-17,114
+Sachsen-Anhalt,Buschwindröschen,Wann blühen Buschwindröschen?,03-29,244
+Sachsen-Anhalt,Schlehe,Wann blüht die Schlehe?,04-03,263
+Sachsen-Anhalt,Spitz-Ahorn,Wann blüht der Ahorn?,04-08,235
+Sachsen-Anhalt,Birke,Wann blüht die Birke?,04-13,176
+Sachsen-Anhalt,Löwenzahn,Wann blüht Löwenzahn?,04-04,311
+Sachsen-Anhalt,Süßkirsche,Wann ist Kirschblüte?,04-12,300
+Sachsen-Anhalt,Birne,Wann blühen Birnbäume?,04-14,299
+Sachsen-Anhalt,Apfel,Wann ist Apfelblüte?,04-20,306
+Sachsen-Anhalt,Raps,Wann blüht der Raps?,04-19,260
+Sachsen-Anhalt,Flieder,Wann blüht der Flieder?,04-28,308
+Sachsen-Anhalt,Rosskastanie,Wann blühen die Kastanien?,05-01,305
+Sachsen-Anhalt,Eberesche,Wann blüht die Eberesche?,05-06,222
+Sachsen-Anhalt,Weißdorn,Wann blüht der Weißdorn?,05-03,257
+Sachsen-Anhalt,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-15,228
+Sachsen-Anhalt,Robinie,Wann blüht die Robinie?,05-22,258
+Sachsen-Anhalt,Schwarzer Holunder,Wann blüht der Holunder?,05-20,309
+Sachsen-Anhalt,Hunds-Rose,Wann blühen Heckenrosen?,05-23,280
+Sachsen-Anhalt,Sommer-Linde,Wann blüht die Linde?,06-09,301
+Sachsen-Anhalt,Sonnenblume,Wann blühen Sonnenblumen?,07-10,39
+Sachsen-Anhalt,Beifuß,Wann blüht Beifuß?,07-23,96
+Sachsen-Anhalt,Heidekraut,Wann blüht die Heide?,08-08,203
+Sachsen-Anhalt,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-07,132
+Sachsen-Anhalt,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-26,304
+Sachsen-Anhalt,Birke,Wann werden die Birken grün?,04-10,307
+Sachsen-Anhalt,Rosskastanie,Wann werden Kastanien grün?,04-12,309
+Sachsen-Anhalt,Rotbuche,Wann werden die Buchen grün?,04-21,219
+Sachsen-Anhalt,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-26,254
+Sachsen-Anhalt,Esche,Wann bekommt die Esche Blätter?,04-30,188
+Sachsen-Anhalt,Rosskastanie,Wann verfärben sich Kastanien?,10-03,305
+Sachsen-Anhalt,Birke,Wann werden Birken gelb?,10-09,303
+Sachsen-Anhalt,Rotbuche,Wann verfärben sich Buchen?,10-14,213
+Sachsen-Anhalt,Stiel-Eiche,Wann verfärben sich Eichen?,10-21,265
+Sachsen-Anhalt,Lärche,Wann werden Lärchen gelb?,10-27,103
+Sachsen-Anhalt,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-20,236
+Sachsen-Anhalt,Rotbuche,Wann verlieren Buchen ihr Laub?,11-01,141
+Sachsen-Anhalt,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-09,172
+Sachsen-Anhalt,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-13,261
+Sachsen-Anhalt,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-22,239
+Sachsen-Anhalt,Sauerkirsche,Wann sind Sauerkirschen reif?,07-03,297
+Sachsen-Anhalt,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-24,108
+Sachsen-Anhalt,Stachelbeere,Wann sind Stachelbeeren reif?,07-01,295
+Sachsen-Anhalt,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,07-28,274
+Sachsen-Anhalt,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,09-26,285
+Sachsen-Anhalt,"Birne, frühe Sorten",Wann sind Birnen reif?,08-22,256
+Sachsen-Anhalt,Eberesche,Wann werden Vogelbeeren rot?,08-02,252
+Sachsen-Anhalt,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-17,306
+Sachsen-Anhalt,Hunds-Rose,Wann werden Hagebutten rot?,08-29,258
+Sachsen-Anhalt,Rosskastanie,Wann fallen die Kastanien?,09-16,305
+Sachsen-Anhalt,Stiel-Eiche,Wann fallen die Eicheln?,09-18,251
+Sachsen-Anhalt,Wintergerste,Wann wird Gerste geerntet?,07-02,266
+Sachsen-Anhalt,Raps,Wann wird Raps geerntet?,07-19,253
+Sachsen-Anhalt,Winterroggen,Wann wird Roggen geerntet?,07-21,239
+Sachsen-Anhalt,Winterweizen,Wann wird Weizen geerntet?,07-26,226
+Sachsen-Anhalt,Hafer,Wann wird Hafer geerntet?,07-30,157
+Sachsen-Anhalt,Mais,Wann wird Mais geerntet?,09-14,243
+Sachsen-Anhalt,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-12,262
+Sachsen-Anhalt,Wiese,Wann ist Heuernte?,06-06,269
+Sachsen-Anhalt,Wiese,Wann werden die Wiesen grün?,03-17,89
+Sachsen-Anhalt,Rauchschwalben,Wann kommen die Schwalben zurück?,04-14,5238
+Sachsen-Anhalt,Mehlschwalben,Wann kommen die Mehlschwalben?,05-04,3536
+Sachsen-Anhalt,Mauersegler,Wann kommen die Mauersegler?,05-04,3415
+Sachsen-Anhalt,Kuckucke,Wann ruft der Kuckuck?,04-24,2615
+Sachsen-Anhalt,Nachtigallen,Wann singt die Nachtigall?,04-15,2496
+Sachsen-Anhalt,Pirole,Wann kommt der Pirol?,05-16,1973
+Sachsen-Anhalt,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-22,4836
+Sachsen-Anhalt,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-12,2668
+Sachsen-Anhalt,Zilpzalpe,Wann kommt der Zilpzalp?,03-17,5045
+Sachsen-Anhalt,Fitisse,Wann kommt der Fitis?,04-05,1089
+Sachsen-Anhalt,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-03,4408
+Sachsen-Anhalt,Bachstelzen,Wann kommt die Bachstelze?,03-10,5045
+Sachsen-Anhalt,Feldlerchen,Wann singt die Feldlerche?,02-16,2417
+Sachsen-Anhalt,Singdrosseln,Wann singt die Singdrossel?,03-01,2819
+Sachsen-Anhalt,Kiebitze,Wann kommen die Kiebitze?,03-03,1200
+Sachsen-Anhalt,Neuntöter,Wann kommt der Neuntöter?,05-12,1958
+Sachsen-Anhalt,Rotmilane,Wann kommen die Rotmilane?,02-10,7957
+Sachsen-Anhalt,Teichrohrsänger,Wann kommt der Teichrohrsänger?,05-20,854
+Sachsen-Anhalt,Kraniche,Wann ziehen die Kraniche?,10-22,3368
+Sachsen-Anhalt,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,11-05,1790
+Sachsen-Anhalt,Blässgänse,Wann kommen die Wildgänse?,10-09,793
+Sachsen-Anhalt,Erlenzeisige,Wann kommen die Erlenzeisige?,09-26,1665
+Sachsen-Anhalt,Rosenkäfer,Wann fliegen Rosenkäfer?,05-23,266
+Sachsen-Anhalt,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-09,543
+Sachsen-Anhalt,Hornissen,Wann fliegen Hornissen?,08-21,787
+Sachsen-Anhalt,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-09,1343
+Sachsen-Anhalt,Zitronenfalter,Wann fliegen Zitronenfalter?,04-02,817
+Sachsen-Anhalt,Aurorafalter,Wann fliegt der Aurorafalter?,05-01,477
+Sachsen-Anhalt,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-13,1228
+Sachsen-Anhalt,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-25,455
+Sachsen-Anhalt,Admirale,Wann fliegt der Admiral?,07-23,927
+Sachsen-Anhalt,Distelfalter,Wann kommen die Distelfalter?,06-22,457
+Sachsen-Anhalt,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-30,233
+Sachsen-Anhalt,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-02,610
+Sachsen-Anhalt,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-09,1025
+Sachsen-Anhalt,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-18,260
+Sachsen-Anhalt,Grüne Heupferde,Wann zirpen Heupferde?,08-10,520
+Sachsen-Anhalt,Wespenspinnen,Wann sieht man Wespenspinnen?,08-19,305
+Sachsen-Anhalt,Erdkröten,Wann ist Krötenwanderung?,04-01,258
+Sachsen-Anhalt,Feuersalamander,Wann sieht man Feuersalamander?,05-07,225
+Sachsen,Hasel,Wann blüht die Hasel?,02-08,267
+Sachsen,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-18,302
+Sachsen,Erle,Wann blüht die Erle?,03-03,190
+Sachsen,Huflattich,Wann blüht Huflattich?,03-17,292
+Sachsen,Kornelkirsche,Wann blüht die Kornelkirsche?,03-09,132
+Sachsen,Sal-Weide,Wann blühen Weidenkätzchen?,03-17,291
+Sachsen,Forsythie,Wann blüht die Forsythie?,03-22,141
+Sachsen,Buschwindröschen,Wann blühen Buschwindröschen?,03-27,287
+Sachsen,Schlehe,Wann blüht die Schlehe?,04-06,191
+Sachsen,Spitz-Ahorn,Wann blüht der Ahorn?,04-10,247
+Sachsen,Birke,Wann blüht die Birke?,04-14,220
+Sachsen,Löwenzahn,Wann blüht Löwenzahn?,04-09,297
+Sachsen,Süßkirsche,Wann ist Kirschblüte?,04-14,291
+Sachsen,Birne,Wann blühen Birnbäume?,04-17,282
+Sachsen,Apfel,Wann ist Apfelblüte?,04-23,291
+Sachsen,Raps,Wann blüht der Raps?,04-22,234
+Sachsen,Flieder,Wann blüht der Flieder?,05-01,297
+Sachsen,Rosskastanie,Wann blühen die Kastanien?,05-04,292
+Sachsen,Eberesche,Wann blüht die Eberesche?,05-06,234
+Sachsen,Weißdorn,Wann blüht der Weißdorn?,05-06,245
+Sachsen,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-12,277
+Sachsen,Robinie,Wann blüht die Robinie?,05-23,210
+Sachsen,Schwarzer Holunder,Wann blüht der Holunder?,05-22,296
+Sachsen,Hunds-Rose,Wann blühen Heckenrosen?,05-26,252
+Sachsen,Sommer-Linde,Wann blüht die Linde?,06-14,285
+Sachsen,Sonnenblume,Wann blühen Sonnenblumen?,07-10,28
+Sachsen,Beifuß,Wann blüht Beifuß?,07-25,116
+Sachsen,Heidekraut,Wann blüht die Heide?,08-07,246
+Sachsen,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-09,116
+Sachsen,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-28,291
+Sachsen,Birke,Wann werden die Birken grün?,04-11,297
+Sachsen,Rosskastanie,Wann werden Kastanien grün?,04-15,292
+Sachsen,Rotbuche,Wann werden die Buchen grün?,04-23,253
+Sachsen,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-28,265
+Sachsen,Esche,Wann bekommt die Esche Blätter?,05-03,213
+Sachsen,Rosskastanie,Wann verfärben sich Kastanien?,10-05,293
+Sachsen,Birke,Wann werden Birken gelb?,10-08,296
+Sachsen,Rotbuche,Wann verfärben sich Buchen?,10-14,248
+Sachsen,Stiel-Eiche,Wann verfärben sich Eichen?,10-20,276
+Sachsen,Lärche,Wann werden Lärchen gelb?,10-28,132
+Sachsen,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-22,246
+Sachsen,Rotbuche,Wann verlieren Buchen ihr Laub?,10-31,199
+Sachsen,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-07,211
+Sachsen,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-18,231
+Sachsen,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-26,240
+Sachsen,Sauerkirsche,Wann sind Sauerkirschen reif?,07-07,283
+Sachsen,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-28,131
+Sachsen,Stachelbeere,Wann sind Stachelbeeren reif?,07-05,284
+Sachsen,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,07-31,255
+Sachsen,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,09-29,261
+Sachsen,"Birne, frühe Sorten",Wann sind Birnen reif?,08-25,233
+Sachsen,Eberesche,Wann werden Vogelbeeren rot?,08-02,257
+Sachsen,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-19,297
+Sachsen,Hunds-Rose,Wann werden Hagebutten rot?,08-29,217
+Sachsen,Rosskastanie,Wann fallen die Kastanien?,09-19,287
+Sachsen,Stiel-Eiche,Wann fallen die Eicheln?,09-17,254
+Sachsen,Wintergerste,Wann wird Gerste geerntet?,07-08,207
+Sachsen,Raps,Wann wird Raps geerntet?,07-22,222
+Sachsen,Winterroggen,Wann wird Roggen geerntet?,07-27,214
+Sachsen,Winterweizen,Wann wird Weizen geerntet?,07-31,179
+Sachsen,Hafer,Wann wird Hafer geerntet?,08-03,147
+Sachsen,Mais,Wann wird Mais geerntet?,09-17,147
+Sachsen,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-17,123
+Sachsen,Wiese,Wann ist Heuernte?,06-05,279
+Sachsen,Wiese,Wann werden die Wiesen grün?,03-20,121
+Sachsen,Rauchschwalben,Wann kommen die Schwalben zurück?,04-17,7370
+Sachsen,Mehlschwalben,Wann kommen die Mehlschwalben?,05-05,4899
+Sachsen,Mauersegler,Wann kommen die Mauersegler?,05-06,6981
+Sachsen,Kuckucke,Wann ruft der Kuckuck?,04-25,3598
+Sachsen,Nachtigallen,Wann singt die Nachtigall?,04-17,3206
+Sachsen,Pirole,Wann kommt der Pirol?,04-30,2256
+Sachsen,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-27,8310
+Sachsen,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-16,4494
+Sachsen,Zilpzalpe,Wann kommt der Zilpzalp?,03-18,11482
+Sachsen,Fitisse,Wann kommt der Fitis?,04-07,2190
+Sachsen,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-05,10361
+Sachsen,Bachstelzen,Wann kommt die Bachstelze?,03-10,9742
+Sachsen,Feldlerchen,Wann singt die Feldlerche?,02-15,4487
+Sachsen,Singdrosseln,Wann singt die Singdrossel?,03-04,7402
+Sachsen,Kiebitze,Wann kommen die Kiebitze?,02-18,1617
+Sachsen,Neuntöter,Wann kommt der Neuntöter?,05-08,2293
+Sachsen,Trauerschnäpper,Wann kommt der Trauerschnäpper?,04-22,1435
+Sachsen,Rotmilane,Wann kommen die Rotmilane?,02-17,8873
+Sachsen,Teichrohrsänger,Wann kommt der Teichrohrsänger?,04-29,1421
+Sachsen,Kraniche,Wann ziehen die Kraniche?,11-01,3971
+Sachsen,Bergfinken,Wann kommen die Bergfinken?,10-02,1966
+Sachsen,Rotdrosseln,Wann kommen die Rotdrosseln?,10-11,990
+Sachsen,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,10-31,4683
+Sachsen,Blässgänse,Wann kommen die Wildgänse?,10-05,1320
+Sachsen,Erlenzeisige,Wann kommen die Erlenzeisige?,09-28,6856
+Sachsen,Maikäfer,Wann fliegen Maikäfer?,05-12,245
+Sachsen,Junikäfer,Wann fliegen Junikäfer?,07-02,400
+Sachsen,Rosenkäfer,Wann fliegen Rosenkäfer?,05-30,1334
+Sachsen,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-08,3102
+Sachsen,Hornissen,Wann fliegen Hornissen?,08-20,3049
+Sachsen,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-08,2437
+Sachsen,Gehörnte Mauerbienen,Wann schlüpfen Mauerbienen?,03-28,744
+Sachsen,Zitronenfalter,Wann fliegen Zitronenfalter?,04-02,4632
+Sachsen,Aurorafalter,Wann fliegt der Aurorafalter?,05-01,2154
+Sachsen,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-18,5799
+Sachsen,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-24,1885
+Sachsen,Admirale,Wann fliegt der Admiral?,07-26,4066
+Sachsen,Distelfalter,Wann kommen die Distelfalter?,06-17,1864
+Sachsen,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,07-29,1061
+Sachsen,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-11,2185
+Sachsen,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-12,2431
+Sachsen,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,08-31,679
+Sachsen,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-22,1036
+Sachsen,Grüne Heupferde,Wann zirpen Heupferde?,08-04,2536
+Sachsen,Feldgrillen,Wann zirpen die Grillen?,05-23,967
+Sachsen,Marmorierte Baumwanzen,Wann kommen Stinkwanzen ins Haus?,10-18,392
+Sachsen,Wespenspinnen,Wann sieht man Wespenspinnen?,08-19,644
+Sachsen,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-10,403
+Sachsen,Erdkröten,Wann ist Krötenwanderung?,04-04,487
+Sachsen,Grasfrösche,Wann laichen Frösche?,04-09,286
+Schleswig-Holstein,Hasel,Wann blüht die Hasel?,02-06,261
+Schleswig-Holstein,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-08,290
+Schleswig-Holstein,Erle,Wann blüht die Erle?,03-01,238
+Schleswig-Holstein,Huflattich,Wann blüht Huflattich?,03-21,268
+Schleswig-Holstein,Kornelkirsche,Wann blüht die Kornelkirsche?,03-09,155
+Schleswig-Holstein,Sal-Weide,Wann blühen Weidenkätzchen?,03-20,273
+Schleswig-Holstein,Forsythie,Wann blüht die Forsythie?,03-24,286
+Schleswig-Holstein,Buschwindröschen,Wann blühen Buschwindröschen?,03-28,270
+Schleswig-Holstein,Schlehe,Wann blüht die Schlehe?,04-10,265
+Schleswig-Holstein,Spitz-Ahorn,Wann blüht der Ahorn?,04-14,219
+Schleswig-Holstein,Birke,Wann blüht die Birke?,04-18,106
+Schleswig-Holstein,Löwenzahn,Wann blüht Löwenzahn?,04-09,278
+Schleswig-Holstein,Süßkirsche,Wann ist Kirschblüte?,04-18,240
+Schleswig-Holstein,Birne,Wann blühen Birnbäume?,04-22,247
+Schleswig-Holstein,Apfel,Wann ist Apfelblüte?,04-29,270
+Schleswig-Holstein,Raps,Wann blüht der Raps?,04-22,206
+Schleswig-Holstein,Flieder,Wann blüht der Flieder?,05-06,288
+Schleswig-Holstein,Rosskastanie,Wann blühen die Kastanien?,05-06,286
+Schleswig-Holstein,Eberesche,Wann blüht die Eberesche?,05-10,250
+Schleswig-Holstein,Weißdorn,Wann blüht der Weißdorn?,05-10,268
+Schleswig-Holstein,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-14,248
+Schleswig-Holstein,Robinie,Wann blüht die Robinie?,05-31,162
+Schleswig-Holstein,Schwarzer Holunder,Wann blüht der Holunder?,05-28,282
+Schleswig-Holstein,Hunds-Rose,Wann blühen Heckenrosen?,05-27,267
+Schleswig-Holstein,Sommer-Linde,Wann blüht die Linde?,06-21,245
+Schleswig-Holstein,Beifuß,Wann blüht Beifuß?,07-24,96
+Schleswig-Holstein,Heidekraut,Wann blüht die Heide?,08-07,186
+Schleswig-Holstein,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-06,121
+Schleswig-Holstein,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-29,247
+Schleswig-Holstein,Birke,Wann werden die Birken grün?,04-15,271
+Schleswig-Holstein,Rosskastanie,Wann werden Kastanien grün?,04-15,281
+Schleswig-Holstein,Rotbuche,Wann werden die Buchen grün?,04-22,255
+Schleswig-Holstein,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-30,257
+Schleswig-Holstein,Esche,Wann bekommt die Esche Blätter?,05-06,250
+Schleswig-Holstein,Rosskastanie,Wann verfärben sich Kastanien?,10-05,272
+Schleswig-Holstein,Birke,Wann werden Birken gelb?,10-07,253
+Schleswig-Holstein,Rotbuche,Wann verfärben sich Buchen?,10-14,247
+Schleswig-Holstein,Stiel-Eiche,Wann verfärben sich Eichen?,10-21,249
+Schleswig-Holstein,Lärche,Wann werden Lärchen gelb?,10-26,93
+Schleswig-Holstein,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-22,112
+Schleswig-Holstein,Rotbuche,Wann verlieren Buchen ihr Laub?,10-31,106
+Schleswig-Holstein,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-09,101
+Schleswig-Holstein,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-28,157
+Schleswig-Holstein,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,07-01,153
+Schleswig-Holstein,Sauerkirsche,Wann sind Sauerkirschen reif?,07-11,233
+Schleswig-Holstein,Rote Johannisbeere,Wann sind Johannisbeeren reif?,07-02,105
+Schleswig-Holstein,Stachelbeere,Wann sind Stachelbeeren reif?,07-06,249
+Schleswig-Holstein,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,08-08,209
+Schleswig-Holstein,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,10-07,240
+Schleswig-Holstein,"Birne, frühe Sorten",Wann sind Birnen reif?,09-02,169
+Schleswig-Holstein,Eberesche,Wann werden Vogelbeeren rot?,08-01,255
+Schleswig-Holstein,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-28,269
+Schleswig-Holstein,Hunds-Rose,Wann werden Hagebutten rot?,08-25,242
+Schleswig-Holstein,Rosskastanie,Wann fallen die Kastanien?,09-20,273
+Schleswig-Holstein,Stiel-Eiche,Wann fallen die Eicheln?,09-20,239
+Schleswig-Holstein,Wintergerste,Wann wird Gerste geerntet?,07-12,195
+Schleswig-Holstein,Raps,Wann wird Raps geerntet?,07-27,193
+Schleswig-Holstein,Winterroggen,Wann wird Roggen geerntet?,08-02,185
+Schleswig-Holstein,Winterweizen,Wann wird Weizen geerntet?,08-02,189
+Schleswig-Holstein,Hafer,Wann wird Hafer geerntet?,08-07,197
+Schleswig-Holstein,Mais,Wann wird Mais geerntet?,09-28,164
+Schleswig-Holstein,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-18,179
+Schleswig-Holstein,Wiese,Wann ist Heuernte?,06-09,256
+Schleswig-Holstein,Wiese,Wann werden die Wiesen grün?,03-18,100
+Schleswig-Holstein,Rauchschwalben,Wann kommen die Schwalben zurück?,04-15,13545
+Schleswig-Holstein,Mehlschwalben,Wann kommen die Mehlschwalben?,05-04,8214
+Schleswig-Holstein,Mauersegler,Wann kommen die Mauersegler?,05-07,3820
+Schleswig-Holstein,Kuckucke,Wann ruft der Kuckuck?,05-01,4773
+Schleswig-Holstein,Weißstörche,Wann kommen die Störche zurück?,03-05,3437
+Schleswig-Holstein,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-27,3842
+Schleswig-Holstein,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-17,4236
+Schleswig-Holstein,Zilpzalpe,Wann kommt der Zilpzalp?,03-20,16737
+Schleswig-Holstein,Fitisse,Wann kommt der Fitis?,04-11,4388
+Schleswig-Holstein,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-09,10389
+Schleswig-Holstein,Bachstelzen,Wann kommt die Bachstelze?,03-12,16334
+Schleswig-Holstein,Feldlerchen,Wann singt die Feldlerche?,02-14,6139
+Schleswig-Holstein,Singdrosseln,Wann singt die Singdrossel?,03-04,9917
+Schleswig-Holstein,Kiebitze,Wann kommen die Kiebitze?,02-21,11727
+Schleswig-Holstein,Neuntöter,Wann kommt der Neuntöter?,05-16,1645
+Schleswig-Holstein,Trauerschnäpper,Wann kommt der Trauerschnäpper?,04-19,794
+Schleswig-Holstein,Rotmilane,Wann kommen die Rotmilane?,02-21,3477
+Schleswig-Holstein,Teichrohrsänger,Wann kommt der Teichrohrsänger?,05-20,2741
+Schleswig-Holstein,Kraniche,Wann ziehen die Kraniche?,11-05,11244
+Schleswig-Holstein,Bergfinken,Wann kommen die Bergfinken?,10-02,3818
+Schleswig-Holstein,Rotdrosseln,Wann kommen die Rotdrosseln?,10-06,3846
+Schleswig-Holstein,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,10-18,5025
+Schleswig-Holstein,Blässgänse,Wann kommen die Wildgänse?,10-06,3838
+Schleswig-Holstein,Singschwäne,Wann kommen die Singschwäne?,11-14,2131
+Schleswig-Holstein,Erlenzeisige,Wann kommen die Erlenzeisige?,10-01,6035
+Schleswig-Holstein,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-11,1469
+Schleswig-Holstein,Hornissen,Wann fliegen Hornissen?,08-22,1358
+Schleswig-Holstein,Zitronenfalter,Wann fliegen Zitronenfalter?,04-04,2264
+Schleswig-Holstein,Aurorafalter,Wann fliegt der Aurorafalter?,05-07,972
+Schleswig-Holstein,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-25,2553
+Schleswig-Holstein,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-24,1767
+Schleswig-Holstein,Admirale,Wann fliegt der Admiral?,07-26,2903
+Schleswig-Holstein,Distelfalter,Wann kommen die Distelfalter?,06-16,1270
+Schleswig-Holstein,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-02,1143
+Schleswig-Holstein,Buchsbaumzünsler,Wann fliegt der Buchsbaumzünsler?,09-06,266
+Schleswig-Holstein,Gebänderte Prachtlibellen,Wann fliegen die ersten Libellen?,06-23,352
+Schleswig-Holstein,Grüne Heupferde,Wann zirpen Heupferde?,08-10,371
+Schleswig-Holstein,Wespenspinnen,Wann sieht man Wespenspinnen?,08-22,379
+Schleswig-Holstein,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-10,340
+Schleswig-Holstein,Erdkröten,Wann ist Krötenwanderung?,04-03,857
+Schleswig-Holstein,Grasfrösche,Wann laichen Frösche?,04-05,705
+Thüringen,Hasel,Wann blüht die Hasel?,02-09,336
+Thüringen,Schneeglöckchen,Wann blühen Schneeglöckchen?,02-17,343
+Thüringen,Erle,Wann blüht die Erle?,03-03,240
+Thüringen,Huflattich,Wann blüht Huflattich?,03-16,336
+Thüringen,Kornelkirsche,Wann blüht die Kornelkirsche?,03-13,147
+Thüringen,Sal-Weide,Wann blühen Weidenkätzchen?,03-18,334
+Thüringen,Forsythie,Wann blüht die Forsythie?,03-24,175
+Thüringen,Buschwindröschen,Wann blühen Buschwindröschen?,03-28,320
+Thüringen,Schlehe,Wann blüht die Schlehe?,04-07,306
+Thüringen,Spitz-Ahorn,Wann blüht der Ahorn?,04-12,268
+Thüringen,Birke,Wann blüht die Birke?,04-16,224
+Thüringen,Löwenzahn,Wann blüht Löwenzahn?,04-08,343
+Thüringen,Süßkirsche,Wann ist Kirschblüte?,04-15,330
+Thüringen,Birne,Wann blühen Birnbäume?,04-19,320
+Thüringen,Apfel,Wann ist Apfelblüte?,04-24,330
+Thüringen,Raps,Wann blüht der Raps?,04-24,268
+Thüringen,Flieder,Wann blüht der Flieder?,05-02,339
+Thüringen,Rosskastanie,Wann blühen die Kastanien?,05-06,337
+Thüringen,Eberesche,Wann blüht die Eberesche?,05-11,290
+Thüringen,Weißdorn,Wann blüht der Weißdorn?,05-06,304
+Thüringen,Wiesen-Fuchsschwanz,Wann blühen die ersten Gräser?,05-17,280
+Thüringen,Robinie,Wann blüht die Robinie?,05-28,229
+Thüringen,Schwarzer Holunder,Wann blüht der Holunder?,05-26,340
+Thüringen,Hunds-Rose,Wann blühen Heckenrosen?,05-28,316
+Thüringen,Sommer-Linde,Wann blüht die Linde?,06-16,322
+Thüringen,Sonnenblume,Wann blühen Sonnenblumen?,07-12,36
+Thüringen,Beifuß,Wann blüht Beifuß?,07-27,143
+Thüringen,Heidekraut,Wann blüht die Heide?,08-07,241
+Thüringen,Herbstzeitlose,Wann blühen Herbstzeitlosen?,09-09,247
+Thüringen,Stachelbeere,Wann treiben die ersten Sträucher aus?,03-30,334
+Thüringen,Birke,Wann werden die Birken grün?,04-13,339
+Thüringen,Rosskastanie,Wann werden Kastanien grün?,04-17,337
+Thüringen,Rotbuche,Wann werden die Buchen grün?,04-23,296
+Thüringen,Stiel-Eiche,Wann bekommen Eichen Blätter?,04-30,286
+Thüringen,Esche,Wann bekommt die Esche Blätter?,05-04,246
+Thüringen,Rosskastanie,Wann verfärben sich Kastanien?,10-04,331
+Thüringen,Birke,Wann werden Birken gelb?,10-08,329
+Thüringen,Rotbuche,Wann verfärben sich Buchen?,10-12,285
+Thüringen,Stiel-Eiche,Wann verfärben sich Eichen?,10-20,293
+Thüringen,Lärche,Wann werden Lärchen gelb?,10-27,155
+Thüringen,Rosskastanie,Wann verlieren Kastanien ihr Laub?,10-20,272
+Thüringen,Rotbuche,Wann verlieren Buchen ihr Laub?,10-31,229
+Thüringen,Stiel-Eiche,Wann verlieren Eichen ihr Laub?,11-07,216
+Thüringen,"Süßkirsche, frühe Sorten",Wann sind Kirschen reif?,06-20,282
+Thüringen,"Süßkirsche, späte Sorten",Wann sind späte Kirschen reif?,06-28,282
+Thüringen,Sauerkirsche,Wann sind Sauerkirschen reif?,07-07,321
+Thüringen,Rote Johannisbeere,Wann sind Johannisbeeren reif?,06-29,173
+Thüringen,Stachelbeere,Wann sind Stachelbeeren reif?,07-07,328
+Thüringen,"Apfel, frühe Sorten",Wann sind die ersten Äpfel reif?,08-03,295
+Thüringen,"Apfel, späte Sorten",Wann sind späte Äpfel reif?,09-29,297
+Thüringen,"Birne, frühe Sorten",Wann sind Birnen reif?,08-29,237
+Thüringen,Eberesche,Wann werden Vogelbeeren rot?,08-07,304
+Thüringen,Schwarzer Holunder,Wann werden Holunderbeeren schwarz?,08-21,340
+Thüringen,Hunds-Rose,Wann werden Hagebutten rot?,09-02,302
+Thüringen,Rosskastanie,Wann fallen die Kastanien?,09-20,330
+Thüringen,Stiel-Eiche,Wann fallen die Eicheln?,09-21,264
+Thüringen,Wintergerste,Wann wird Gerste geerntet?,07-10,234
+Thüringen,Raps,Wann wird Raps geerntet?,07-26,259
+Thüringen,Winterroggen,Wann wird Roggen geerntet?,08-02,225
+Thüringen,Winterweizen,Wann wird Weizen geerntet?,08-03,230
+Thüringen,Hafer,Wann wird Hafer geerntet?,08-10,191
+Thüringen,Mais,Wann wird Mais geerntet?,09-18,206
+Thüringen,Zuckerrübe,Wann werden Zuckerrüben geerntet?,10-20,184
+Thüringen,Wiese,Wann ist Heuernte?,06-09,318
+Thüringen,Wiese,Wann werden die Wiesen grün?,03-22,153
+Thüringen,Rauchschwalben,Wann kommen die Schwalben zurück?,04-10,4404
+Thüringen,Mehlschwalben,Wann kommen die Mehlschwalben?,05-04,5353
+Thüringen,Mauersegler,Wann kommen die Mauersegler?,05-04,3880
+Thüringen,Kuckucke,Wann ruft der Kuckuck?,04-24,1558
+Thüringen,Weißstörche,Wann kommen die Störche zurück?,02-09,1204
+Thüringen,Nachtigallen,Wann singt die Nachtigall?,04-18,1248
+Thüringen,Hausrotschwänze,Wann kommt der Hausrotschwanz?,03-23,6401
+Thüringen,Gartenrotschwänze,Wann kommt der Gartenrotschwanz?,04-17,3251
+Thüringen,Zilpzalpe,Wann kommt der Zilpzalp?,03-21,7215
+Thüringen,Fitisse,Wann kommt der Fitis?,04-08,1324
+Thüringen,Mönchsgrasmücken,Wann singt die Mönchsgrasmücke?,04-07,6186
+Thüringen,Bachstelzen,Wann kommt die Bachstelze?,03-09,6411
+Thüringen,Feldlerchen,Wann singt die Feldlerche?,02-17,3556
+Thüringen,Singdrosseln,Wann singt die Singdrossel?,03-03,4685
+Thüringen,Kiebitze,Wann kommen die Kiebitze?,02-17,739
+Thüringen,Neuntöter,Wann kommt der Neuntöter?,05-08,1433
+Thüringen,Rotmilane,Wann kommen die Rotmilane?,02-15,6852
+Thüringen,Teichrohrsänger,Wann kommt der Teichrohrsänger?,05-21,820
+Thüringen,Kraniche,Wann ziehen die Kraniche?,11-01,2298
+Thüringen,Bergfinken,Wann kommen die Bergfinken?,10-06,1133
+Thüringen,Rotdrosseln,Wann kommen die Rotdrosseln?,10-16,1123
+Thüringen,Wacholderdrosseln,Wann kommen die Wacholderdrosseln?,10-23,4561
+Thüringen,Erlenzeisige,Wann kommen die Erlenzeisige?,09-28,4565
+Thüringen,Rosenkäfer,Wann fliegen Rosenkäfer?,05-30,344
+Thüringen,Asiatische Marienkäfer,Wann sieht man Marienkäfer?,06-08,698
+Thüringen,Hornissen,Wann fliegen Hornissen?,08-26,906
+Thüringen,Blaue Holzbienen,Wann fliegt die Holzbiene?,08-10,1157
+Thüringen,Zitronenfalter,Wann fliegen Zitronenfalter?,04-10,1212
+Thüringen,Aurorafalter,Wann fliegt der Aurorafalter?,05-07,712
+Thüringen,Tagpfauenaugen,Wann fliegt das Tagpfauenauge?,07-18,1826
+Thüringen,Kleine Füchse,Wann fliegt der Kleine Fuchs?,06-22,1174
+Thüringen,Admirale,Wann fliegt der Admiral?,07-17,1248
+Thüringen,Distelfalter,Wann kommen die Distelfalter?,06-20,503
+Thüringen,Schwalbenschwänze,Wann fliegt der Schwalbenschwanz?,08-02,422
+Thüringen,Schachbrettfalter,Wann fliegt der Schachbrettfalter?,07-09,774
+Thüringen,Taubenschwänzchen,Wann kommen Taubenschwänzchen?,08-09,980
+Thüringen,Grüne Heupferde,Wann zirpen Heupferde?,08-09,574
+Thüringen,Wespenspinnen,Wann sieht man Wespenspinnen?,08-18,447
+Thüringen,Nosferatu-Spinnen,Wann kommen Nosferatu-Spinnen ins Haus?,09-12,347
+Thüringen,Erdkröten,Wann ist Krötenwanderung?,04-06,565
+Thüringen,Grasfrösche,Wann laichen Frösche?,04-04,246

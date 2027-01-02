@@ -1,0 +1,1441 @@
+name,kind,state,since,refused_from,reason,replacement,installs_365_days
+icu4c@78,formula,deprecated,2026-10-30,2027-10-30,is a versioned formula,,1963156
+gemini-cli,formula,disabled,2026-12-18,2026-12-18,is not supported upstream,antigravity-cli,648721
+node@22,formula,deprecated,2026-10-30,2027-10-30,is in maintenance and will be end-of-life on 2027-04-30,,410361
+python@3.10,formula,deprecated,2026-10-01,2027-10-01,is deprecated upstream,,279381
+docker-completion,formula,deprecated,2026-05-31,2027-05-31,is deprecated upstream,docker,251569
+postgresql@14,formula,disabled,2026-11-30,2026-11-30,is not supported upstream,,130695
+chromedriver,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,112233
+icu4c@77,formula,disabled,2026-10-30,2026-10-30,is a versioned formula,,101410
+node@20,formula,disabled,2026-10-28,2026-10-28,is not supported upstream,,95015
+openjdk@11,formula,deprecated,2023-09-30,2032-01-31,is not maintained upstream,,79253
+wine-stable,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,74555
+gstreamer-runtime,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,69770
+python@3.9,formula,disabled,2026-10-15,2026-10-15,is deprecated upstream,,67533
+mysql@8.0,formula,deprecated,2026-04-30,2027-04-30,is not supported upstream,,66629
+tree-sitter@0.25,formula,deprecated,2026-08-31,2027-08-31,is deprecated upstream,,50634
+codex-app,cask,deprecated,2026-07-12,,is discontinued upstream,chatgpt,50348
+qt@5,formula,deprecated,2026-05-19,2027-05-19,is not supported upstream,,46248
+tcl-tk@8,formula,deprecated,2026-10-12,2028-01-01,is not maintained upstream,tcl-tk,44988
+linux-headers@5.15,formula,deprecated,2026-12-31,2027-12-31,is not maintained upstream,,42981
+chromium,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,38279
+rar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,35427
+arc,cask,disabled,2026-12-22,2026-12-22,is discontinued upstream,,32938
+whisky,cask,disabled,2026-12-14,2026-12-14,is not maintained upstream,,31956
+php@8.2,formula,deprecated,2026-12-31,2027-12-31,is not supported upstream,,27480
+pcre,formula,deprecated,,2030-06-22,is not maintained upstream,pcre2,26026
+dotnet@8,formula,deprecated,2026-11-10,2027-11-10,is not supported upstream,,23502
+periphery,formula,deprecated,2026-08-12,2027-08-12,has an archived upstream repository,,22472
+icu4c@76,formula,disabled,2026-03-29,2026-03-29,is a versioned formula,,21972
+git-flow,formula,disabled,2026-12-19,2026-12-19,has an archived upstream repository,git-flow-next,21805
+openscad,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,21404
+lua@5.4,formula,deprecated,2026-08-26,2027-08-26,is not supported upstream,,21234
+dotnet-sdk@8,cask,deprecated,,2027-11-10,is not maintained upstream,,20251
+dotnet@9,formula,deprecated,2026-11-10,2027-11-10,is not supported upstream,,20095
+go@1.25,formula,deprecated,2026-08-25,2027-08-25,is not supported upstream,,19900
+python-tk@3.11,formula,deprecated,2026-10-04,2028-01-01,needs EOL Tcl/Tk 8.6,,19734
+expect,formula,deprecated,2026-10-12,2028-01-01,is not maintained upstream,,19277
+mark-text,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,18867
+bluebubbles,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,18617
+alacritty,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,17755
+docker-machine,formula,deprecated,,2027-06-30,is deprecated upstream,,17241
+freeimage,formula,deprecated,2026-01-10,2027-01-10,has outstanding CVEs and requires patches to build,,17004
+minio,formula,deprecated,2026-02-17,2027-02-17,has an archived upstream repository,,16671
+qbittorrent,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,16446
+openjdk@8,formula,deprecated,2022-03-13,2030-12-31,is not maintained upstream,,16257
+intellij-idea-ce,cask,disabled,2026-12-09,2026-12-09,is discontinued upstream,intellij-idea,15548
+speedtest-cli,formula,deprecated,2026-01-18,2027-01-18,is not maintained upstream,,14086
+macdown,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14058
+flameshot,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,13965
+openlens,cask,deprecated,2026-11-06,,is discontinued upstream,,13923
+fdk-aac,formula,disabled,2026-09-13,2026-09-13,does not meet the license policy,,12758
+tea,formula,deprecated,2026-12-12,2027-12-12,has an archived upstream repository,gitea-cli,11867
+aider,formula,deprecated,2026-12-28,2027-12-28,is not maintained upstream,,11580
+imagemagick@6,formula,deprecated,2026-05-01,2029-04-01,is end of life and only receives security updates,,11394
+go@1.24,formula,deprecated,2026-02-11,2027-02-11,is not supported upstream,,11342
+protobuf@29,formula,deprecated,2026-03-31,2027-03-31,is a versioned formula,,11027
+ruby@3.2,formula,deprecated,2026-05-07,2027-05-07,is not supported upstream,,10933
+php@8.1,formula,disabled,2026-12-31,2026-12-31,is not supported upstream,,10905
+clang-format@11,formula,deprecated,2026-02-18,2027-02-18,is not maintained upstream,clang-format,10649
+talhelper,formula,deprecated,2026-08-26,2027-08-26,has an archived upstream repository,,9831
+hydra,formula,deprecated,2026-12-12,2027-12-12,has an archived upstream repository,,8929
+python-tk@3.10,formula,deprecated,2026-10-01,2027-10-01,is deprecated upstream,,8908
+mysql-client@8.0,formula,deprecated,,2027-04-30,is not supported upstream,,8595
+pyqt@5,formula,deprecated,2026-05-19,2027-05-19,is for end-of-life Qt 5,,8515
+kimi-cli,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,kimi-code,7869
+localstack,formula,deprecated,2026-04-12,2027-04-12,is not maintained upstream,,7756
+rain,formula,deprecated,2026-08-08,2027-02-08,has an archived upstream repository,,7421
+aws-vault-binary,cask,deprecated,2026-11-08,,is discontinued upstream,aws-vault,7253
+dotnet-sdk@9,cask,deprecated,,2027-11-10,is not maintained upstream,,7189
+darktable,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,7024
+code-server,formula,deprecated,2026-04-11,2027-04-11,uses non-FOSS copilot packages since 4.113.0,,6609
+wine@staging,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,6304
+pycharm-ce,cask,disabled,2026-12-09,2026-12-09,is discontinued upstream,pycharm,6303
+chatgpt-atlas,cask,disabled,2026-08-26,2026-08-26,is discontinued upstream,,6143
+minio-mc,formula,deprecated,2026-07-17,2027-07-17,has an archived upstream repository,,5859
+gstreamer-development,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,5205
+poppler-qt5,formula,deprecated,2026-05-19,2027-05-19,is for end-of-life Qt 5,,5201
+qq,cask,disabled,2026-12-02,2026-12-02,"requires a signed download URL, which is not supported by Homebrew",,5171
+librecad,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,5095
+gtk+,formula,deprecated,2026-08-28,2027-08-28,is not supported upstream,,4818
+copilot,formula,deprecated,2026-07-06,2027-07-06,has an archived upstream repository,,4804
+tomatobar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4743
+openssl@3.0,formula,deprecated,2026-09-07,2027-03-07,is not supported upstream,,4717
+stolendata-mpv,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4497
+appium-inspector,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4419
+gnuradio,formula,deprecated,2026-05-19,,needs end-of-life Qt 5. gr-qtgui support will be removed after 2026-11-19,,4325
+metasploit,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4083
+barrier,cask,disabled,2026-05-14,2026-05-14,is not maintained upstream,,3978
+libsass,formula,deprecated,2026-04-02,2027-04-02,has an archived upstream repository,,3605
+gswitch,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3461
+llvm@14,formula,deprecated,,2027-04-15,is a versioned formula,,3443
+python-tk@3.9,formula,disabled,2026-10-15,2026-10-15,is deprecated upstream,,3383
+youtube-downloader,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3379
+ruby@3.1,formula,disabled,2026-05-07,2026-05-07,is not supported upstream,,3369
+xld,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3148
+qview,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3135
+mariadb@10.6,formula,deprecated,2026-06-01,2027-06-01,is not supported upstream,,3053
+impactor,cask,deprecated,2026-12-07,,is discontinued upstream,,3029
+copyq,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2977
+cline,formula,deprecated,2026-05-18,2027-05-18,uses non-FOSS @anthropic-ai/claude-agent-sdk and pre-built binaries,,2938
+protobuf@21,formula,disabled,2026-01-08,2026-01-08,is a versioned formula,,2924
+smcfancontrol,cask,deprecated,2026-12-07,,is not maintained upstream,,2863
+ui-tars,cask,deprecated,2026-11-14,,is discontinued upstream,,2857
+jd-gui,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2809
+makemkv,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2804
+llvm@17,formula,deprecated,,2027-04-15,is a versioned formula,,2754
+opencv@4,formula,deprecated,2026-10-09,2027-07-09,is not supported upstream,,2721
+qlstephen,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,2714
+wine@devel,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2713
+love,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2693
+openemu,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2529
+sioyek,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2440
+v2rayu,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2376
+texstudio,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2353
+ilspy,cask,disabled,2026-07-27,2026-07-27,is not maintained upstream,,2347
+ytmdesktop-youtube-music,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2319
+oracle-jdk@21,cask,deprecated,2026-11-08,,no longer meets the criteria for acceptable casks,,2317
+hyper,cask,deprecated,2026-11-08,,is discontinued upstream,,2271
+go@1.23,formula,disabled,2026-08-12,2026-08-12,is not supported upstream,,2254
+terrascan,formula,deprecated,2026-05-23,2027-05-23,has an archived upstream repository,,2234
+pypy,formula,deprecated,2026-09-29,2027-03-29,is Python 2 and needs vulnerable versions of pip and setuptools,,2231
+filebrowser,formula,deprecated,2026-11-02,2027-05-02,has an archived upstream repository,,2211
+go@1.22,formula,disabled,2026-02-16,2026-02-16,is not supported upstream,,2196
+espeak,formula,disabled,2026-11-13,2026-11-13,is not maintained upstream,espeak-ng,2160
+platypus,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2138
+ayugram,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2100
+gradle@7,formula,disabled,2026-07-31,2026-07-31,is not maintained upstream,,2006
+double-commander,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2000
+horos,cask,disabled,2026-12-11,2026-12-11,is no longer available upstream,,1991
+fontforge-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1986
+stretchly,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1942
+zenmap,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1880
+awscli@1,formula,deprecated,2026-07-15,2027-07-15,is deprecated upstream,awscli,1859
+klayout,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,1850
+freetube,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1833
+openlp,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1831
+gdisk,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1819
+legcord,cask,deprecated,2026-11-08,,is discontinued upstream,discord,1814
+cool-retro-term,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1784
+sqlite-analyzer,formula,deprecated,2026-10-17,2027-10-17,is deprecated upstream,,1780
+angry-ip-scanner,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1780
+ffmpeg@5,formula,deprecated,2026-09-02,2027-09-02,is a versioned formula,,1722
+dupeguru,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1720
+gollama,formula,deprecated,2026-12-14,2027-12-14,has an archived upstream repository,,1699
+awsume,formula,deprecated,2026-09-11,2027-09-11,is deprecated upstream,awscli,1681
+qlcolorcode,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,1677
+fedora-media-writer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1671
+ghdl,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1666
+helium,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1647
+promtail,formula,disabled,2026-03-02,2026-03-02,has a removed upstream repository,,1628
+distroav,cask,disabled,2026-11-14,2026-11-14,the package is not compatible with Homebrew's installation parameters,,1592
+fly,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1546
+logitech-options,cask,disabled,2026-12-12,2026-12-12,is discontinued upstream,logi-options+,1521
+mbedtls@2,formula,disabled,2026-03-31,2026-03-31,is not supported upstream,,1509
+vagrant-manager,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1509
+mqtt-explorer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1464
+brooklyn,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,1444
+boost@1.85,formula,disabled,2026-04-05,2026-04-05,is a versioned formula,,1427
+disk-inventory-x,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1389
+terraformer,formula,deprecated,2026-06-08,2027-06-08,has an archived upstream repository,,1354
+qutebrowser,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1331
+conan@1,formula,disabled,2026-10-27,2026-10-27,is not supported upstream,,1320
+phoneinfoga,formula,deprecated,2026-02-18,2027-02-18,is not maintained upstream,,1311
+coolterm,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1308
+sbom-tool,formula,deprecated,2026-11-10,2027-11-10,needs end-of-life .NET 8,,1284
+graalvm-jdk@21,cask,deprecated,2026-11-08,,no longer meets the criteria for acceptable casks,,1245
+electron,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1236
+ffmpeg@2.8,formula,deprecated,2026-01-17,2027-01-17,is a versioned formula,,1222
+logisim-evolution,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1208
+xpra,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1199
+yamlfix,formula,deprecated,2026-10-25,2027-10-25,is not maintained upstream,,1186
+gerbv,formula,deprecated,2026-08-28,2027-08-28,needs EOL `gtk+`,,1169
+tmate,formula,disabled,2026-12-11,2026-12-11,is not maintained upstream,,1164
+kubernetes-cli@1.35,formula,deprecated,,2027-02-28,is deprecated upstream,,1150
+digikam,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1147
+far2l,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1129
+bob-app,cask,disabled,2026-04-16,2026-04-16,is now exclusively distributed on the Mac App Store,,1116
+sonarr,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1109
+cargo-sweep,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,,1099
+prowlarr,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1081
+macupdater,cask,deprecated,2026-01-01,,is discontinued upstream,,1080
+pypy3.10,formula,disabled,2026-09-22,2026-09-22,is deprecated upstream,,1075
+azure-data-studio,cask,disabled,2026-02-28,2026-02-28,is discontinued upstream,,1073
+sassc,formula,deprecated,2026-04-02,2027-04-02,has an archived upstream repository,,1062
+gzdoom,cask,deprecated,2026-12-16,,is discontinued upstream,,1061
+gwyddion,formula,deprecated,2026-08-28,2027-08-28,needs EOL `gtk+`,,1059
+x2goclient,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1058
+radarr,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1055
+dosbox-x-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1052
+glooctl,formula,deprecated,2026-12-31,2027-12-31,is deprecated upstream,,1042
+orca,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1031
+pidgin,formula,deprecated,2026-08-28,2027-08-28,needs EOL `gtk+` and `tcl-tk@8`,,1022
+qwt-qt5,formula,deprecated,2026-05-19,2027-05-19,is for end-of-life Qt 5,,1018
+imhex,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,990
+jupyter-notebook-ql,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,983
+openkey,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,973
+flycast,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,968
+redis@6.2,formula,disabled,2026-04-24,2026-04-24,is not supported upstream,,961
+diffmerge,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,950
+whatsapp@beta,cask,disabled,2026-12-23,2026-12-23,is discontinued upstream,whatsapp,950
+chmlib,formula,disabled,2026-12-14,2026-12-14,has a removed upstream repository,,949
+glance-chamburr,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,944
+webviewscreensaver,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,943
+openoffice,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,940
+pnpm@9,formula,deprecated,2026-08-06,2027-02-06,is not supported upstream,,935
+windterm,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,925
+autoenv,formula,deprecated,2026-11-23,2027-11-23,was built with a source file whose checksum has changed since,,918
+sparkle,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,909
+transmission-remote-gui,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,891
+pot,cask,deprecated,2026-11-08,,is discontinued upstream,,889
+postgresql@13,formula,disabled,2026-03-01,2026-03-01,is not supported upstream,,886
+xsv,formula,disabled,2026-04-27,2026-04-27,has an archived upstream repository,,875
+btcli,formula,deprecated,2026-07-19,2027-01-19,has a removed upstream repository,bittensor,874
+aws-console,formula,deprecated,2026-08-08,2027-02-08,has an archived upstream repository,,872
+grok,formula,deprecated,2026-01-11,2027-01-11,is not maintained upstream,,854
+avidemux,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,850
+msty,cask,deprecated,2026-01-02,,is discontinued upstream,mstystudio,835
+unetbootin,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,830
+nanobot,formula,deprecated,2026-10-24,2027-01-24,has an archived upstream repository,,818
+kubernetes-cli@1.34,formula,disabled,2026-10-27,2026-10-27,is deprecated upstream,,814
+cpprestsdk,formula,deprecated,2026-06-12,2027-06-12,has an archived upstream repository,,807
+xournal++,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,805
+percona-server@8.0,formula,deprecated,2026-04-01,2027-04-01,is not supported upstream,,798
+webpquicklook,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,790
+rke,formula,deprecated,2026-07-31,2027-07-31,is deprecated upstream,,780
+capslocknodelay,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,774
+urh,formula,deprecated,2026-07-17,2027-07-17,has an archived upstream repository,,766
+ammonite-repl,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,scala-cli,760
+browserosaurus,cask,disabled,2026-08-30,2026-08-30,is discontinued upstream,,760
+affinity-designer,cask,disabled,2026-11-01,2026-11-01,is discontinued upstream,affinity,753
+opencore-configurator,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,753
+affinity-photo,cask,disabled,2026-11-01,2026-11-01,is discontinued upstream,affinity,752
+pidof,formula,disabled,2026-01-12,2026-01-12,has a removed upstream repository,,732
+ace-link,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,730
+deluge,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,710
+c0re100-qbittorrent,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,699
+brewlet,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,695
+fdk-aac-encoder,formula,disabled,2026-09-13,2026-09-13,needs `fdk-aac` which does not meet the license policy,,692
+kubernetes-cli@1.33,formula,disabled,2026-06-28,2026-06-28,is deprecated upstream,,692
+brew-cask-completion,formula,disabled,2026-05-17,2026-05-17,is now natively supported by `brew`,,689
+katrain,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,676
+texmaker,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,668
+lockrun,formula,deprecated,2026-01-05,2027-01-05,is not available via HTTPS,,667
+tla+-toolbox,cask,disabled,2026-12-08,2026-12-08,does not pass the macOS Gatekeeper check,,657
+lazyjj,formula,disabled,2026-12-09,2026-12-09,does not build,,642
+amitv87-pip,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,629
+pypy3.11,formula,deprecated,2026-10-02,2027-10-02,is planned for EOL in next release (8.0.1) and uses EOL Tcl/Tk 8.6,,622
+dafny,formula,deprecated,2026-11-10,2027-11-10,needs end-of-life .NET 8,,617
+pomotroid,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,616
+python-argcomplete,formula,disabled,2026-08-13,2026-08-13,does not meet homebrew/core's requirements for Python library formulae,,615
+enjoyable,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,613
+quicklook-csv,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,610
+etcd-cpp-apiv3,formula,deprecated,2026-06-12,2027-06-12,needs deprecated cpprestsdk,,608
+koodo-reader,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,606
+melonds,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,605
+via,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,605
+renpy,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,593
+dezoomify-rs,formula,deprecated,2026-11-22,2027-11-22,has an archived upstream repository,dezoomify-cli,590
+oclint,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,589
+maestral,cask,deprecated,2026-11-08,,is discontinued upstream,,588
+synergy-core,formula,deprecated,2026-10-25,2027-10-25,has a removed upstream repository,,584
+grafanactl,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,gcx,583
+structurizr-cli,formula,deprecated,2026-02-17,2027-02-17,has an archived upstream repository,,568
+rustcast,cask,deprecated,2026-11-08,,is discontinued upstream,,565
+pcb2gcode,formula,deprecated,2026-08-28,2027-08-28,uses deprecated `gerbv` which needs EOL `gtk+`,,564
+finalshell,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,564
+lyx,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,563
+redis-pro,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,563
+hackintool,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,562
+caprine,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,559
+grizzly,formula,deprecated,2026-02-17,2027-02-17,has an archived upstream repository,grafanactl,556
+smplayer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,556
+openrgb,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,550
+mods,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,,545
+vial,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,543
+webots,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,531
+qownnotes,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,528
+erlang@26,formula,deprecated,2026-05-27,2027-05-27,is not supported upstream,,520
+gittyup,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,517
+whoozle-android-file-transfer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,515
+libfuse@2,formula,deprecated,2026-06-21,2027-06-21,is not maintained upstream,,514
+terramaid,formula,deprecated,2026-07-04,2027-01-04,was built with a source file whose checksum has changed since,,510
+rnnoise,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,508
+termshark,formula,disabled,2026-01-03,2026-01-03,is not maintained upstream,,504
+bloodhound,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,504
+bot-framework-emulator,cask,deprecated,2026-05-02,,is discontinued upstream,,498
+universal-android-debloater,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,498
+tuxguitar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,496
+cdktf,formula,disabled,2026-12-10,2026-12-10,is not maintained upstream,,492
+asix-ax88179,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,490
+gcc@9,formula,deprecated,,2027-04-30,is not supported upstream,,489
+usr-sse2-rdm,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,480
+abcde,formula,disabled,2026-12-08,2026-12-08,is not maintained upstream,,473
+opensearch-dashboards,formula,deprecated,2026-10-28,,needs deprecated `node@22`,,467
+checkra1n,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,465
+wormhole,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,461
+saoimageds9,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,459
+zsh-git-prompt,formula,deprecated,2026-10-01,2027-04-01,is not maintained upstream,,454
+zig@0.14,formula,deprecated,2026-08-19,2027-08-19,is not supported upstream,,451
+dmd,formula,disabled,2026-09-25,2026-09-25,"is unsupported, https://docs.brew.sh/Support-Tiers#future-macos-support",,448
+keepassx,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,446
+soduto,cask,disabled,2026-12-23,2026-12-23,is discontinued upstream,,446
+aria2d,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,445
+leaf,formula,deprecated,2026-08-23,2027-08-23,is not maintained upstream,,443
+xsane,formula,deprecated,2026-08-28,2027-08-28,needs EOL `gtk+`,,443
+lmms,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,440
+gas-mask,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,439
+happy-coder,formula,deprecated,2026-07-11,2027-07-11,uses non-FOSS @anthropic-ai/claude-agent-sdk since 1.1.5,,437
+djview,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,436
+openskills,formula,deprecated,2026-10-30,2027-10-30,is not maintained upstream,,434
+min,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,431
+evkey,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,423
+gcc@10,formula,deprecated,,2027-04-30,is not supported upstream,,422
+teleport-suite@17,cask,disabled,2026-08-01,2026-08-01,is discontinued upstream,,419
+instalooter,formula,deprecated,2026-07-10,2027-07-10,is not maintained upstream,instaloader,418
+ykpers,formula,disabled,2026-11-22,2026-11-22,is not maintained upstream,ykman,418
+salesforce-mcp,formula,deprecated,2026-12-15,2027-12-15,has an archived upstream repository,,417
+firebase-admin,cask,disabled,2026-06-01,2026-06-01,is not maintained upstream,,417
+mumble,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,417
+nrlquaker-winbox,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,416
+aftman,formula,disabled,2026-07-19,2026-07-19,has an archived upstream repository,mise,415
+proctools,formula,deprecated,2026-05-17,2027-05-17,is not maintained upstream,,410
+rockxy,cask,disabled,2026-12-07,2026-12-07,is no longer available upstream,,410
+serverless,formula,disabled,2025-12-31,2025-12-31,uses proprietary licensed software in v4,,407
+libsoup@2,formula,disabled,2026-09-05,2026-09-05,is not supported upstream,,406
+webtorrent-cli,formula,disabled,2026-10-28,2026-10-28,uses deprecated node@20,,405
+ffmpeg2theora,formula,deprecated,2026-04-06,2027-04-06,is not maintained upstream,,403
+gtk-gnutella,formula,deprecated,2026-08-28,2027-08-28,needs EOL `gtk+`,,399
+unoconv,formula,disabled,2026-04-27,2026-04-27,has an archived upstream repository,unoserver,399
+goocanvas,formula,deprecated,2026-06-09,2027-06-09,has an archived upstream repository,,397
+nextcloud-vfs,cask,deprecated,2026-04-01,,is discontinued upstream,nextcloud,397
+airspy,formula,deprecated,2026-05-30,2027-05-30,has code relicensed to non-FOSS after 1.0.10,,396
+percona-xtrabackup@8.0,formula,deprecated,2026-04-01,2027-04-01,is not supported upstream,,395
+container-ps,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,391
+affinity-publisher,cask,disabled,2026-11-01,2026-11-01,is discontinued upstream,affinity,387
+openssl@3.6,formula,deprecated,2026-11-01,2027-11-01,is not maintained upstream,,386
+michaelvillar-timer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,386
+ultimate-vocal-remover,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,386
+magicavoxel,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,376
+quick-lint-js,formula,deprecated,2026-10-29,2027-10-29,has an archived upstream repository,,372
+agent-tars,cask,deprecated,2026-11-14,,is discontinued upstream,,372
+screenpipe,formula,disabled,2026-08-25,2026-08-25,does not build,,370
+gtkglext,formula,deprecated,2026-03-14,2027-03-14,has an archived upstream repository,,368
+fpc-laz,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,365
+frappe-books,cask,deprecated,2026-11-08,,is discontinued upstream,,364
+font-zed-mono,cask,deprecated,2026-04-04,,is discontinued upstream,,358
+atuin-desktop,cask,deprecated,2026-11-08,,is discontinued upstream,,356
+imagej,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,356
+pixelorama,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,356
+redquits,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,356
+ansible@13,formula,deprecated,2026-06-18,2027-06-18,is not maintained upstream,,355
+gtkmm,formula,deprecated,2026-05-22,2027-05-22,is not maintained upstream,,353
+usbimager,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,350
+codeberg-cli,formula,deprecated,2026-05-13,2027-05-13,has an archived upstream repository,forgejo-cli,349
+exifcleaner,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,348
+carla,formula,deprecated,2026-05-19,2027-05-19,needs end-of-life Qt 5,,346
+mcphost,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,,346
+fdclone,formula,deprecated,2026-01-05,2027-01-05,has a removed upstream repository,,345
+temurin@19,cask,disabled,2026-03-28,2026-03-28,is discontinued upstream,,345
+protege,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,344
+sloc,formula,deprecated,2026-12-17,2027-12-17,has an archived upstream repository,,343
+cakebrewjs,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,343
+huggingchat,cask,deprecated,2026-05-02,,is discontinued upstream,,340
+ftdi-vcp-driver,cask,deprecated,2026-05-16,,is no longer reliably reachable upstream,,337
+wifi-password,formula,deprecated,2026-12-06,2027-12-06,is not maintained upstream,,336
+gcollazo-mongodb,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,332
+obs-backgroundremoval,cask,disabled,2026-11-13,2026-11-13,the package is not compatible with Homebrew's installation parameters,,329
+detox,formula,deprecated,2026-07-28,2027-07-28,is not maintained upstream,,328
+gkrellm,formula,deprecated,2026-08-28,2027-08-28,needs EOL `gtk+`,,328
+moc,formula,deprecated,2026-08-03,2027-02-03,is not maintained upstream,,328
+fatal,formula,deprecated,2026-09-27,2027-03-27,has an archived upstream repository,,324
+mariadb@10.5,formula,disabled,2026-06-24,2026-06-24,is not supported upstream,,324
+geogebra,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,323
+motion,cask,deprecated,2026-12-07,,is discontinued upstream,,322
+acme,formula,deprecated,2026-10-17,2027-04-17,does not have a checksummed source,,319
+betaflight-configurator,cask,disabled,2026-12-26,2026-12-26,is discontinued upstream,,318
+emqx,formula,disabled,2026-11-30,2026-11-30,changed its license to only BUSL in 5.9.0,,317
+gltfquicklook,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,312
+jupyter-notebook-viewer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,310
+qtpass,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,310
+alex313031-thorium,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,307
+codelite,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,305
+mongo-c-driver@1,formula,deprecated,2026-04-01,2027-04-01,is not maintained upstream,,301
+dspdfviewer,formula,deprecated,2026-05-19,2027-05-19,needs end-of-life Qt 5,,300
+dadroit-json-viewer,cask,disabled,2026-09-27,2026-09-27,is no longer reliably reachable upstream,,297
+animdl,formula,deprecated,2026-04-27,2027-04-27,is not maintained upstream,,294
+morpheus,formula,deprecated,2026-05-19,2027-05-19,needs end-of-life Qt 5,,294
+flash,formula,deprecated,2026-11-27,2027-11-27,has an archived upstream repository,,292
+imgdiet,formula,deprecated,2026-11-03,2027-05-03,is not supported upstream,,290
+zurl,formula,deprecated,2026-10-07,2027-04-07,is deprecated upstream,pushpin,290
+cabal,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,289
+fx-cast-bridge,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,285
+nu,formula,disabled,2026-10-29,2026-10-29,is not maintained upstream,,284
+nuclear,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,283
+ubiquiti-unifi-controller,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,282
+vlc@nightly,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,281
+mdserve,formula,deprecated,2026-11-19,2027-05-19,has an archived upstream repository,,280
+soft-serve,formula,deprecated,2026-12-27,2027-12-27,has an archived upstream repository,,279
+kubernetes-cli@1.32,formula,disabled,2026-02-28,2026-02-28,is deprecated upstream,,278
+ansible@12,formula,disabled,2026-12-09,2026-12-09,is not maintained upstream,,277
+linkliar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,277
+betterdiscord-installer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,276
+earthly,formula,disabled,2026-06-29,2026-06-29,is not maintained upstream,,272
+spaceid,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,272
+vapoursynth-imwri,formula,deprecated,2026-05-25,2027-05-25,has an archived upstream repository,vapoursynth-bestsource,268
+zigup,formula,deprecated,2026-08-19,2027-08-19,does not build with Zig >= 0.15,,266
+goneovim,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,266
+unison-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,266
+fvim,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,265
+xonotic,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,264
+goenv@2,formula,deprecated,2026-05-04,2028-12-31,superseded by v3.x; disables 2028-12-31,goenv,263
+spandsp,formula,deprecated,2026-10-24,2027-04-24,is not maintained upstream,,263
+rq,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,263
+qtspim,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,261
+weka,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,261
+go2shell,cask,disabled,2026-03-30,2026-03-30,is not maintained upstream,,260
+pine,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,260
+goresym,formula,deprecated,2026-12-24,2027-12-24,has an archived upstream repository,,259
+iconsur,formula,deprecated,2026-08-01,2027-02-01,has an archived upstream repository,,258
+lsyncd,formula,deprecated,2026-05-17,2027-05-17,is not maintained upstream,,257
+keyboardholder,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,257
+figtree,cask,disabled,2026-03-02,2026-03-02,is not maintained upstream,,256
+glade,formula,deprecated,2026-01-30,2027-01-30,has an archived upstream repository,,255
+schema-evolution-manager,formula,deprecated,2026-12-22,2027-12-22,has an archived upstream repository,,254
+osc-cli,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,octl,253
+syncplay,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,249
+openboardview,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,246
+git-subrepo,formula,deprecated,2026-12-06,2027-12-06,was built with a source file whose checksum has changed since,,243
+davmail-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,241
+qlprettypatch,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,240
+galaxybudsclient,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,236
+machoview,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,236
+pencil,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,236
+ipget,formula,deprecated,2026-08-21,2027-08-21,has an archived upstream repository,kubo,234
+nagstamon,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,233
+tartufo,formula,deprecated,2026-09-30,2027-09-30,has an archived upstream repository,,232
+droidcam-obs,cask,deprecated,2026-11-01,,is not compatible with Homebrew's installation parameters,,232
+gpxsee,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,232
+chatall,cask,deprecated,2026-11-02,,is discontinued upstream,,231
+mechvibes,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,231
+isabelle,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,227
+xampp,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,225
+c-kermit,formula,deprecated,2026-08-09,2027-08-09,is not maintained upstream,openkermit,223
+hdhomerun,cask,deprecated,,2027-07-03,no longer meets the criteria for acceptable casks,,223
+lx-music,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,221
+servo,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,221
+noseyparker,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,titus,219
+brewservicesmenubar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,219
+sylpheed,formula,deprecated,2026-05-22,2027-05-22,is not maintained upstream,,217
+quicklookase,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,216
+openrct2,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,215
+ansible-cmdb,formula,deprecated,2026-09-05,2027-03-05,does not build,,214
+muse,cask,disabled,2026-10-01,2026-10-01,"requires a signed download URL, which is not supported by Homebrew",,214
+cljstyle,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,213
+desmume,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,211
+glyr,formula,disabled,2026-12-08,2026-12-08,is not maintained upstream,,209
+kubergrunt,formula,deprecated,2026-11-24,2027-05-24,has an archived upstream repository,,209
+wordnet,formula,deprecated,2026-06-22,2027-06-22,is not maintained upstream,,209
+as-tree,formula,deprecated,2026-10-02,2027-10-02,is not maintained upstream,,207
+openbci,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,206
+lidarr,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,205
+motrix@beta,cask,disabled,2026-10-23,2026-10-23,is discontinued upstream,motrix,205
+temurin@20,cask,disabled,2026-03-28,2026-03-28,is discontinued upstream,,203
+ansible@10,formula,disabled,2026-05-19,2026-05-19,is not maintained upstream,,201
+amazon-ecs-cli,formula,disabled,2026-12-25,2026-12-25,has an archived upstream repository,,201
+cd-discid,formula,disabled,2026-10-16,2026-10-16,is not maintained upstream,,200
+chai,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,200
+glyph,formula,deprecated,2026-08-19,2027-08-19,does not build with Zig >= 0.15,,199
+displaycal,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,198
+3dgenceslicer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,197
+docker-machine-driver-vmware,formula,deprecated,,2027-06-30,is deprecated upstream,,196
+klatexformula,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,196
+nwjs,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,196
+search-that-hash,formula,deprecated,2026-05-23,2027-05-23,is not maintained upstream,,195
+autorest,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,,194
+jxrlib,formula,deprecated,2026-08-23,2027-02-23,is not maintained upstream,,193
+monkeysphere,formula,deprecated,2026-05-25,2027-05-25,is not maintained upstream,,193
+cfn-flip,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,rain,191
+keydb,formula,deprecated,2026-10-04,2027-04-04,is not maintained upstream,,191
+ipe,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,190
+multimc,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,189
+pyfa,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,189
+rye,formula,disabled,2026-08-18,2026-08-18,is not maintained upstream,uv,188
+haproxy@2.8,formula,deprecated,,2028-04-01,is not maintained upstream,,187
+reveal-md,formula,deprecated,2026-11-22,2027-11-22,has an archived upstream repository,,186
+orka-desktop,cask,deprecated,2026-12-16,,is discontinued upstream,,186
+j,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,184
+manuskript,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,184
+xcodeclangformat,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,184
+carrot2,formula,deprecated,2026-10-28,2027-10-28,needs deprecated node@22 to build,,183
+oss-browser,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,183
+tikzit,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,181
+yippy,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,181
+openmw,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,180
+gocr,formula,deprecated,2026-06-22,2027-06-22,has a removed upstream repository,,179
+cellprofiler,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,179
+chatblade,formula,deprecated,2026-03-28,2027-03-28,is not maintained upstream,,178
+zappy,cask,disabled,2026-12-23,2026-12-23,is no longer available upstream,,178
+libgrape-lite,formula,deprecated,2026-11-21,2027-05-21,is not maintained upstream,,177
+chromium-gost,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,177
+pronterface,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,176
+apache-flink@1,formula,deprecated,2026-05-02,2027-05-02,is not supported upstream,,174
+ltex-ls,formula,deprecated,2026-07-06,2027-07-06,has an archived upstream repository,ltex-ls-plus,174
+mcp-get,formula,disabled,2026-07-08,2026-07-08,has an archived upstream repository,smithery-cli,174
+slsa-verifier,formula,deprecated,2026-12-27,2027-12-27,has an archived upstream repository,,174
+bloop,cask,disabled,2026-01-05,2026-01-05,is discontinued upstream,,174
+docker-ls,formula,deprecated,2026-02-17,2027-02-17,has an archived upstream repository,,173
+nuage,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,173
+sha2,formula,deprecated,2026-06-22,2027-06-22,has a removed upstream repository,,172
+qbittorrent@lt20,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,172
+wire,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,172
+kuzu,formula,deprecated,2026-01-20,2027-01-20,has an archived upstream repository,,170
+nestopia-ue,formula,deprecated,2026-09-15,2027-09-15,is deprecated upstream,,170
+sublercli,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,170
+1kc-razer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,169
+chiaki,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,169
+openvisualtraceroute,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,169
+oracle-jdk-javadoc@21,cask,disabled,2026-11-08,2026-11-08,no longer meets the criteria for acceptable casks,,169
+tickeys,cask,disabled,2026-04-30,2026-04-30,is not maintained upstream,,169
+vieb,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,167
+center-im,formula,deprecated,2026-08-28,2027-08-28,is not maintained upstream,,166
+ttyrec,formula,deprecated,2026-07-17,2027-01-17,is not maintained upstream,,165
+cmd-eikana,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,165
+hakuneko,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,165
+noxappplayer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,165
+tencent-docs,cask,disabled,2026-10-10,2026-10-10,is no longer reliably reachable upstream,,163
+nyx,formula,deprecated,2026-03-29,2027-03-29,has an archived upstream repository,,161
+modelio,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,161
+git-octopus,formula,disabled,2026-12-14,2026-12-14,has an archived upstream repository,,160
+lumen,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,159
+macast,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,159
+dataspell,cask,disabled,2026-09-01,2026-09-01,is discontinued upstream,pycharm,158
+dwarf-fortress-lmp,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,158
+youtype,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,158
+rustc-completion,formula,deprecated,2026-12-27,2027-12-27,has a removed upstream repository,,157
+legitify,formula,deprecated,2026-01-15,2027-01-15,is not maintained upstream,,156
+slimhud,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,156
+openslp,formula,deprecated,2026-05-09,2027-05-09,is not maintained upstream,,155
+redshift,formula,deprecated,2026-06-21,2027-06-21,has an archived upstream repository,,154
+gptscript,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,,153
+audiogridder-plugin,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,153
+defguard-client,cask,disabled,2026-12-19,2026-12-19,is now exclusively distributed on the Mac App Store,,153
+futurerestore-gui,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,152
+cfn-format,formula,deprecated,2026-08-08,2027-02-08,has an archived upstream repository,,150
+webkit2png,formula,disabled,2026-03-21,2026-03-21,is not supported upstream,,150
+netdownloadhelpercoapp,cask,deprecated,2026-05-02,,is discontinued upstream,,150
+texworks,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,150
+uvtools,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,150
+scidvsmac,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,149
+cargo-watch,formula,disabled,2026-04-27,2026-04-27,has an archived upstream repository,bacon,148
+musaicfm,cask,deprecated,2026-11-08,,is discontinued upstream,,148
+rockboxutility,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,147
+libunwind-headers,formula,deprecated,2026-05-17,2027-05-17,is not maintained upstream,,146
+acronis-true-image-cleanup-tool,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,146
+milkman,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,146
+apple-juice,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,145
+blurred,cask,disabled,2026-06-28,2026-06-28,is now exclusively distributed on the Mac App Store,,145
+streamlink-twitch-gui,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,145
+guetzli,formula,deprecated,2026-07-14,2027-01-14,has an archived upstream repository,,143
+easyeda,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,143
+iina+,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,143
+sendemail,formula,deprecated,2026-01-05,2027-01-05,has a removed upstream repository,,142
+websocketpp,formula,disabled,2026-04-10,2026-04-10,is not maintained upstream,,142
+chessx,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,142
+gpodder,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,142
+terraform-lsp,formula,deprecated,2026-08-23,2027-08-23,is not maintained upstream,,141
+bitbar,cask,disabled,2026-01-05,2026-01-05,is not maintained upstream,,141
+laravel-kit,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,140
+quakespasm,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,140
+yggdrasil,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,139
+nvi,formula,deprecated,2026-05-21,2027-05-21,is not maintained upstream,,137
+tachidesk-sorayomi,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,135
+zoho-mail,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,134
+ckan-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,133
+mfiles,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,133
+opensim,cask,disabled,2026-03-01,2026-03-01,is not maintained upstream,,132
+dungeon-crawl-stone-soup-console,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,131
+tetrio,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,130
+vine-server,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,130
+portx,cask,deprecated,2026-11-10,,is discontinued upstream,xcasca,129
+bltool,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,,129
+avifquicklook,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,128
+jedit,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,128
+pdf-toolbox,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,128
+gabedit,formula,deprecated,2026-03-14,2027-03-14,uses deprecated `gtkglext`,,127
+ariang,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,127
+cargo-component,formula,deprecated,2026-12-27,2027-12-27,has an archived upstream repository,,126
+deadbeef@nightly,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,126
+eiskaltdcpp,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,126
+git-it,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,126
+nuxeo,formula,disabled,2026-08-14,2026-08-14,is not maintained upstream,,125
+google-trends,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,125
+psst,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,125
+sqlworkbenchj,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,125
+tracexy,cask,disabled,2026-12-07,2026-12-07,is no longer available upstream,,125
+milkytracker,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,124
+widelands-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,124
+blackbox,formula,disabled,2026-12-09,2026-12-09,has an archived upstream repository,,123
+natron,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,122
+qlzipinfo,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,122
+libgit2@1.7,formula,disabled,2026-01-08,2026-01-08,is not supported upstream,,121
+rails-mcp-server,formula,disabled,2026-12-16,2026-12-16,has an archived upstream repository,,121
+blobsaver,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,121
+syncterm,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,120
+forkgram,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,119
+panwriter,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,119
+ulfius,formula,deprecated,2026-11-25,2027-11-25,has an archived upstream repository,,118
+cinc-workstation,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,118
+eurkey,cask,deprecated,2026-04-11,,is discontinued upstream,,117
+aamath,formula,deprecated,2026-07-17,2027-01-05,is not maintained upstream,,115
+chainner,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,115
+teamspeak-client@beta,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,115
+tempbox,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,115
+kubeaudit,formula,disabled,2026-01-10,2026-01-10,has an archived upstream repository,kube-bench,114
+amd-power-gadget,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,114
+google-assistant,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,114
+lastfm,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,114
+mu-editor,cask,disabled,2026-08-31,2026-08-31,is not maintained upstream,,113
+wings3d,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,113
+switchkey,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,112
+collada-dom,formula,deprecated,2026-05-04,2027-05-04,is not maintained upstream,,111
+denominator,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,,111
+zesarux,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,111
+derby,formula,deprecated,2026-01-03,2027-01-03,is not supported upstream,,110
+alloy,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,110
+bino,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,110
+tribler,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,109
+harbour,formula,deprecated,2026-01-05,2027-01-05,uses deprecated libxdiff,,108
+grafx,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,108
+v2ray-unofficial,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,108
+aws2-wrap,formula,disabled,2026-10-02,2026-10-02,has an archived upstream repository,,107
+comictagger,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,107
+persepolis-download-manager,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,107
+authoscope,formula,deprecated,2026-10-15,2027-04-15,is not maintained upstream,,106
+flif,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,jpeg-xl,106
+ghc@9.6,formula,disabled,2026-12-08,2026-12-08,is a versioned formula,,106
+nuttcp,formula,deprecated,2026-09-16,2027-03-16,is not maintained upstream,,106
+quodlibet,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,106
+codexia,cask,disabled,2026-10-27,2026-10-27,is no longer available upstream,,104
+crd2pulumi,formula,deprecated,2026-10-21,2027-04-21,has an archived upstream repository,,103
+goredo,formula,deprecated,2026-07-02,2027-07-02,is not available via HTTPS,,103
+mapcrafter,formula,deprecated,2026-12-01,2027-06-01,is not maintained upstream,,103
+markdown-service-tools,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,103
+virtual-ii,cask,disabled,2026-08-28,2026-08-28,is no longer reliably reachable upstream,,103
+digdag,formula,deprecated,2026-05-02,2027-05-02,is not maintained upstream,,102
+gitlab-release-cli,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,glab,102
+libassuan@2,formula,disabled,2026-01-11,2026-01-11,is a versioned formula,,102
+font-zed-sans,cask,deprecated,2026-04-04,,is discontinued upstream,,102
+nano-node,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,102
+steam-plus-plus,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,102
+assimp@5,formula,deprecated,2026-01-29,2027-01-29,is not supported upstream,,101
+aide-app,cask,disabled,2026-11-30,2026-11-30,is discontinued upstream,,101
+atlauncher,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,100
+chromedriver@beta,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,99
+dvdrtools,formula,deprecated,2026-06-30,2027-06-30,is not maintained upstream,,98
+reg,formula,deprecated,2026-08-23,2027-08-23,is not maintained upstream,,98
+stanford-ner,formula,deprecated,2026-11-22,2027-11-22,has a removed upstream repository,stanford-corenlp,98
+flume,formula,deprecated,2026-05-22,2027-05-22,is not maintained upstream,,97
+fuego,formula,deprecated,2026-10-17,2027-04-17,is not maintained upstream,,97
+ipynb-quicklook,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,97
+aces_container,formula,deprecated,2026-06-05,2027-06-05,has an archived upstream repository,openimageio,96
+pget,formula,deprecated,2026-08-23,2027-08-23,is not maintained upstream,,96
+qtads,formula,deprecated,2026-05-19,2027-05-19,needs end-of-life Qt 5,,96
+synfigstudio,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,96
+planck,formula,deprecated,2026-02-21,2027-02-21,is not maintained upstream,,95
+vcs,formula,disabled,2026-03-22,2026-03-22,has a removed upstream repository,,95
+yder,formula,deprecated,2026-12-27,2027-12-27,has an archived upstream repository,,95
+puppetry,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,95
+asuka,formula,deprecated,2026-10-15,2027-04-15,is not maintained upstream,,94
+google-chat,cask,disabled,2026-01-23,2026-01-23,is discontinued upstream,,94
+ha-menu,cask,deprecated,2026-10-31,2027-04-30,is discontinued upstream,,94
+h2o,formula,deprecated,2026-02-19,2027-02-19,upstream does not provide tagged versions anymore,,93
+findergo,cask,disabled,2026-02-22,2026-02-22,is not maintained upstream,,91
+gingko,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,90
+outguess,cask,disabled,2026-02-08,2026-02-08,is no longer reliably reachable upstream,,89
+zprint,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,89
+dd-utility,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,88
+osxfuse,cask,disabled,2026-03-28,2026-03-28,is discontinued upstream,macfuse,88
+vmpk,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,88
+erlang_ls,formula,deprecated,2026-02-17,2027-02-17,has an archived upstream repository,,87
+wx-cli,formula,disabled,2026-10-17,2026-10-17,does not build,,87
+openemu@experimental,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,87
+jsonfmt,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,,86
+psc-package,formula,deprecated,2026-12-17,2027-06-17,is not maintained upstream,,86
+stanford-parser,formula,deprecated,2026-12-16,2027-12-16,has a removed upstream repository,stanford-corenlp,86
+vineyard,formula,disabled,2026-08-13,2026-08-13,is not supported upstream,,86
+fishing-funds,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,86
+handshaker,cask,disabled,2026-03-01,2026-03-01,is not maintained upstream,,86
+topaz-video-ai,cask,disabled,2026-09-27,2026-09-27,is discontinued upstream,topaz-video,86
+utc-menu-clock,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,86
+ghc@9.8,formula,disabled,2026-12-08,2026-12-08,is a versioned formula,,85
+webfs,formula,deprecated,2026-12-06,2027-06-06,is not maintained upstream,,85
+direqual,cask,deprecated,2026-12-29,2027-12-29,is no longer reliably reachable upstream,,85
+discretescroll,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,85
+explorer,cask,disabled,2026-04-30,2026-04-30,is not maintained upstream,,85
+rivet,cask,deprecated,2026-12-26,,is discontinued upstream,,85
+tortoisehg,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,85
+fork-cleaner,formula,deprecated,2026-07-16,2027-01-16,has an archived upstream repository,,84
+orcania,formula,deprecated,2026-12-27,2027-12-27,has an archived upstream repository,,84
+ruff-lsp,formula,disabled,2026-02-06,2026-02-06,is deprecated upstream,ruff,84
+pusher,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,84
+tablen,cask,disabled,2026-10-05,2026-10-05,is no longer available upstream,,84
+inssider,cask,disabled,2026-03-02,2026-03-02,is not maintained upstream,,83
+seamonkey,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,83
+apib,formula,deprecated,2026-04-30,2027-04-30,has an archived upstream repository,,82
+movgrab,formula,deprecated,2026-04-07,2027-04-07,is not maintained upstream,,82
+tic80,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,82
+kuzco,formula,deprecated,2026-07-03,2027-01-03,does not build,,81
+leocad,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,81
+nesc,formula,deprecated,,2027-04-12,has an archived upstream repository,,80
+smpeg,formula,disabled,2026-12-01,2026-12-01,is not maintained upstream,,80
+font-lxgw-simzhisong,cask,deprecated,2026-09-12,,is discontinued upstream,,80
+listen1,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,80
+vitals,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,80
+nats-streaming-server,formula,deprecated,2026-02-17,2027-02-17,has an archived upstream repository,,79
+dotnet-reactor,cask,disabled,2026-11-16,2026-11-16,does not pass the macOS Gatekeeper check,,79
+goldencheetah,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,79
+sigdigger,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,79
+visual-paradigm,cask,disabled,2026-12-16,2026-12-16,no longer meets the criteria for acceptable casks,,79
+bsdmake,formula,deprecated,2026-05-17,2027-05-17,is not maintained upstream,,78
+opentoonz,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,78
+pdf-converter-master,cask,disabled,2026-10-03,2026-10-03,is no longer available upstream,,78
+timelapze,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,78
+alluxio,formula,deprecated,2026-05-02,2027-05-02,is not maintained upstream,,77
+creduce,formula,deprecated,2026-06-13,2027-06-13,is not maintained upstream,,77
+energy,formula,deprecated,2026-11-24,2027-11-24,is not supported upstream,,77
+glasskube,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,,77
+bandage,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,77
+dvdstyler,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,77
+ultrastardeluxe,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,77
+logdna-cli,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,76
+mediaelch,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,76
+visual-paradigm-ce,cask,disabled,2026-12-16,2026-12-16,no longer meets the criteria for acceptable casks,,76
+dumb,formula,disabled,2026-07-03,2026-07-03,has an archived upstream repository,libopenmpt,75
+intercept,formula,deprecated,2026-12-24,2027-12-24,has an archived upstream repository,,75
+odo-dev,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,,75
+veusz,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,75
+embulk,formula,disabled,2026-05-12,2026-05-12,is not maintained upstream,,74
+git-appraise,formula,deprecated,2026-12-27,2027-12-27,has an archived upstream repository,,74
+hub-tool,formula,disabled,2026-10-08,2026-10-08,has an archived upstream repository,,74
+endless-sky,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,74
+qladdict,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,73
+cloudpan189-go,formula,deprecated,2026-03-22,2027-03-22,has an archived upstream repository,,72
+libxdiff,formula,deprecated,2026-01-05,2027-01-05,is not available via HTTPS,,72
+polyglot,formula,deprecated,2026-01-05,2027-01-05,is not available via HTTPS,,72
+wxlua,formula,deprecated,2026-08-26,2027-02-26,is not maintained upstream,,72
+hydrogen,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,72
+quicknfo,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,72
+ueli,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,72
+archiver,formula,disabled,2026-04-27,2026-04-27,has an archived upstream repository,,71
+autodiff,formula,deprecated,2026-02-02,2027-02-02,is not maintained upstream,,71
+shyaml,formula,disabled,2026-10-26,2026-10-26,is not maintained upstream,yq,71
+vs-preview,formula,deprecated,2026-05-25,2027-05-25,has an archived upstream repository,vsview,71
+procexp,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,71
+textadept,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,71
+gdl,formula,disabled,2026-01-15,2026-01-15,has an archived upstream repository,,70
+autodmg,cask,deprecated,2026-11-14,,is discontinued upstream,,70
+blu-ray-player,cask,disabled,2026-11-02,2026-11-02,is no longer available upstream,,70
+kvirc,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,70
+matterhorn,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,70
+superslicer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,70
+taskwarrior-pomodoro,cask,disabled,2026-03-02,2026-03-02,is not maintained upstream,,70
+git-hooks-go,formula,deprecated,2026-07-09,2027-01-09,was built with a source file whose checksum has changed since,,69
+simple-mtpfs,formula,deprecated,2026-06-21,2027-06-21,is not maintained upstream,,69
+audiogridder-server,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,69
+bdinfo,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,69
+macstroke,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,69
+mks,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,69
+write,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,69
+container-use,formula,deprecated,2026-12-27,2027-12-27,has an archived upstream repository,,68
+keepkey-agent,formula,disabled,2026-09-16,2026-09-16,is not maintained upstream,,68
+dungeon-crawl-stone-soup-tiles,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,68
+hfsleuth,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,68
+metaz,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,68
+stella-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,68
+leaps,formula,deprecated,2026-07-17,2027-01-17,is not maintained upstream,,67
+statesmith,formula,deprecated,2026-11-10,2027-11-10,needs end-of-life .NET 9,,67
+boost-note,cask,disabled,2026-11-30,2026-11-30,is not maintained upstream,,67
+bridge,cask,disabled,2026-12-18,2026-12-18,is discontinued upstream,epic-games,67
+circuitjs1,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,67
+qlcommonmark,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,67
+smartsheet,cask,deprecated,,2027-01-06,is discontinued upstream,,67
+tinypng4mac,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,67
+kcptun,formula,disabled,2026-05-11,2026-05-11,has an archived upstream repository,,65
+lwtools,formula,deprecated,2026-09-18,2027-09-18,was built with a source file whose checksum has changed since,,65
+redict,formula,deprecated,2026-12-28,2027-12-28,has an archived upstream repository,valkey,65
+agentsmesh,cask,disabled,2026-11-02,2026-11-02,is no longer available upstream,,65
+font-lxgw-simxihei,cask,deprecated,2026-09-12,,is discontinued upstream,,65
+jet-pilot,cask,disabled,2026-10-04,2026-10-04,does not pass the macOS Gatekeeper check,,65
+lepton,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,65
+mountain,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,65
+onyx@beta,cask,disabled,2026-10-16,2026-10-16,is no longer available upstream,,65
+tmpmail,formula,deprecated,2026-08-02,2027-08-02,is not maintained upstream,,64
+cleanapp,cask,disabled,2026-12-12,2026-12-12,is discontinued upstream,,64
+gitdock,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,64
+blu-ray-player-pro,cask,disabled,2026-11-02,2026-11-02,is no longer available upstream,,63
+extraterm,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,63
+universal-gcode-platform,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,63
+solod,formula,deprecated,2026-11-17,2027-11-17,has an archived upstream repository,,62
+solr@8.11,formula,disabled,2026-11-07,2026-11-07,is not supported upstream,,62
+tcc,formula,disabled,2026-09-16,2026-09-16,is not supported upstream,,62
+aural,cask,disabled,2026-06-22,2026-06-22,is discontinued upstream,,62
+liteide,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,62
+orangedrangon-android-messages,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,62
+parallels@18,cask,deprecated,2026-11-12,,is not maintained upstream,,62
+rave,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,62
+timche-gmail-desktop,cask,disabled,2026-05-09,2026-05-09,is discontinued upstream,meru,62
+topaz-photo-ai,cask,disabled,2026-09-27,2026-09-27,is discontinued upstream,topaz-photo,62
+wombat,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,62
+benerator,formula,deprecated,2026-05-02,2027-05-02,is not maintained upstream,,61
+bluefish,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,61
+color-code,formula,deprecated,2026-05-19,2027-05-19,needs end-of-life Qt 5,,60
+cpptest,formula,deprecated,2026-09-28,2027-09-28,has an archived upstream repository,,60
+crash,formula,deprecated,2026-01-29,2027-01-29,is not maintained upstream,,60
+frege-repl,formula,deprecated,2026-05-22,2027-05-22,is not maintained upstream,,60
+freecol,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,60
+freesurfer,cask,disabled,2026-10-11,2026-10-11,does not pass the macOS Gatekeeper check,,60
+qlmobi,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,60
+ifunbox,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,59
+mediainfoex,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,59
+parsify,cask,deprecated,2026-12-28,,is discontinued upstream,,59
+password-gorilla,cask,disabled,2026-03-01,2026-03-01,is not maintained upstream,,59
+ssokit,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,59
+welly,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,59
+weaver,formula,deprecated,2026-08-11,2027-02-11,is deprecated upstream,,58
+fruit-screensaver,cask,disabled,2026-11-15,2026-11-15,does not pass the macOS Gatekeeper check,,58
+jameica,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,58
+kext-updater,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,58
+no-ip-duc,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,58
+profilecreator,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,58
+hostsx,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,57
+imagex,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,57
+vnote,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,57
+dynet,formula,deprecated,2026-02-02,2027-02-02,is not maintained upstream,,56
+inadyn,formula,disabled,2026-10-25,2026-10-25,has an archived upstream repository,,56
+fightcade,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,56
+guitar-pro,cask,disabled,2026-03-21,2026-03-21,has a download url that requires authentication,,56
+lazarus,cask,disabled,2026-01-27,2026-01-27,no longer meets the criteria for acceptable casks,,56
+lazpaint,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,56
+macpar-deluxe,cask,disabled,2026-09-14,2026-09-14,is no longer available upstream,,56
+parallels@19,cask,deprecated,2026-11-12,,is not maintained upstream,,56
+singularity,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,56
+kui,cask,disabled,2026-08-30,2026-08-30,is discontinued upstream,,55
+bar,formula,deprecated,2026-01-05,2027-01-05,is not available via HTTPS,,55
+cryfs,formula,deprecated,2026-06-21,2027-06-21,needs unmaintained `libfuse@2`,,55
+lcs,formula,deprecated,2026-10-17,2027-04-17,is not maintained upstream,,55
+redream,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,55
+warzone-2100,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,55
+redpen,formula,deprecated,2026-05-02,2027-05-02,is not maintained upstream,,54
+swagger2markup-cli,formula,deprecated,2026-05-02,2027-05-02,is not maintained upstream,,54
+chatmate-for-whatsapp,cask,disabled,2026-03-30,2026-03-30,is not maintained upstream,,54
+filemon,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,54
+sauerbraten,cask,disabled,2026-11-02,2026-11-02,does not pass the macOS Gatekeeper check,,54
+levant,formula,disabled,2026-06-27,2026-06-27,has an archived upstream repository,nomad-pack,53
+inav-configurator,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,53
+parallels-virtualization-sdk,cask,deprecated,2026-09-14,,is discontinued upstream,,53
+vincelwt-chatgpt,cask,disabled,2026-06-21,2026-06-21,is not maintained upstream,,53
+libgadu,formula,deprecated,2026-02-20,2027-02-20,has an archived upstream repository,,52
+tcpkali,formula,disabled,2026-03-19,2026-03-19,has a removed upstream repository,,52
+cinder,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,52
+dteoh-devdocs,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,52
+font-iosevka-comfy,cask,disabled,2026-02-22,2026-02-22,is discontinued upstream,font-aporetic,52
+haptickey,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,52
+obs-advanced-scene-switcher,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,52
+opensesame,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,52
+pb,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,52
+dbxml,formula,deprecated,2026-04-18,2027-04-18,is not maintained upstream,,51
+tunnel,formula,disabled,2026-02-23,2026-02-23,is not maintained upstream,,51
+buttercup,cask,disabled,2026-07-22,2026-07-22,is discontinued upstream,,51
+colorpicker-materialdesign,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,51
+jazz2-resurrection,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,51
+schism-tracker,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,51
+httpflow,formula,deprecated,2026-01-10,2027-01-10,is not maintained upstream,,50
+sproxy,formula,deprecated,2026-07-09,2027-01-09,has a removed upstream repository,,50
+appgrid,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,50
+jgrennison-openttd,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,50
+latexdraw,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,50
+oso-cloud,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,50
+retroactive,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,50
+simsim,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,50
+encfs,formula,deprecated,2026-06-21,2027-06-21,needs unmaintained `libfuse@2`,,49
+peg-markdown,formula,disabled,2026-10-16,2026-10-16,is not maintained upstream,,49
+solo2-cli,formula,deprecated,2026-07-24,2027-01-24,has an archived upstream repository,,49
+notion-enhanced,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,49
+polyphone,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,49
+qxmledit,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,49
+aldo,formula,deprecated,2026-11-11,2027-05-11,is not maintained upstream,,48
+jetbrains-space,cask,disabled,2026-10-06,2026-10-06,is no longer available upstream,,48
+mongotron,cask,disabled,2026-01-05,2026-01-05,is not maintained upstream,,48
+convertlit,formula,deprecated,2026-01-05,2027-01-05,is not available via HTTPS,,47
+omnara,formula,disabled,2026-09-15,2026-09-15,has an archived upstream repository,,47
+qdbm,formula,deprecated,2026-04-18,2027-04-18,is not maintained upstream,,47
+pastebot@2,cask,deprecated,2026-07-25,,is discontinued upstream,pastebot,47
+silicon-info,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,47
+tritium,cask,disabled,2026-12-02,2026-12-02,does not pass the macOS Gatekeeper check,,47
+vidcutter,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,47
+fastq-tools,formula,deprecated,2026-01-12,2027-01-12,is not maintained upstream,,46
+font-ark-pixel-16px-monospaced,cask,deprecated,2026-09-26,,is discontinued upstream,,46
+mindforger,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,46
+torrent-file-editor,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,46
+xaos,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,46
+cig,formula,deprecated,2026-07-10,2027-07-10,is not maintained upstream,,45
+csvtomd,formula,disabled,2026-01-10,2026-01-10,has an archived upstream repository,,45
+tsnet-serve,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,,45
+app-fair,cask,deprecated,2026-10-02,,is discontinued upstream,,45
+gitblade,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,45
+icollections,cask,disabled,2026-12-23,2026-12-23,is no longer reliably reachable upstream,,45
+spaceradar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,45
+starnet++,cask,deprecated,2026-10-26,,is not maintained upstream,,45
+treesheets,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,45
+mp3wrap,formula,deprecated,2026-07-17,2027-01-17,is not maintained upstream,,44
+repl,formula,deprecated,2026-12-19,2027-06-19,is not maintained upstream,,44
+archy,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,44
+darwindumper,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,44
+fpc-src-laz,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,44
+jcryptool,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,44
+tv-browser,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,44
+wavesurfer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,44
+electorrent,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,43
+gdat,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,43
+psi,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,43
+sonarr@beta,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,43
+topaz-gigapixel-ai,cask,disabled,2026-09-27,2026-09-27,is discontinued upstream,topaz-gigapixel,43
+valkyrie,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,43
+zy-player,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,43
+memcacheq,formula,deprecated,2026-04-19,2027-04-19,is not maintained upstream,,42
+eloquent,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,42
+subtools,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,42
+toinane-colorpicker,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,42
+whale,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,42
+ext4fuse,formula,deprecated,2026-06-21,2027-06-21,is not maintained upstream,,41
+perceptualdiff,formula,deprecated,2026-01-10,2027-01-10,uses deprecated `freeimage`,,41
+bitmessage,cask,disabled,2026-02-22,2026-02-22,is not maintained upstream,,41
+clock-bar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,41
+crunch-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,41
+powder,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,41
+aescrypt-packetizer,formula,disabled,2026-03-17,2026-03-17,switched to a commercial license in v4,,40
+uru,formula,deprecated,2026-12-18,2027-12-18,has a removed upstream repository,,40
+wiki,formula,disabled,2026-09-12,2026-09-12,is not maintained upstream,,40
+cerebro,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,40
+clover-configurator,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,40
+huly,cask,disabled,2026-10-03,2026-10-03,is no longer available upstream,,40
+quickhash,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,40
+receipts,cask,deprecated,2026-10-14,,is discontinued upstream,receipts-space,40
+trackerzapper,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,40
+intercal,formula,disabled,2026-09-25,2026-09-25,is not supported upstream,,39
+gdlauncher,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,39
+gisto,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,39
+playcover-community@beta,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,39
+pokerth,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,39
+apm-bash-completion,formula,disabled,2026-04-27,2026-04-27,has an archived upstream repository,,38
+freeling,formula,disabled,2026-08-13,2026-08-13,is not maintained upstream,,38
+json2hcl,formula,disabled,2026-10-26,2026-10-26,has an archived upstream repository,,38
+metashell,formula,deprecated,2026-12-19,2027-06-19,is not supported upstream,,38
+pcp,formula,disabled,2026-05-17,2026-05-17,has an archived upstream repository,,38
+ampps,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,38
+cilicon,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,38
+doppler-app,cask,disabled,2026-01-25,2026-01-25,is no longer reliably reachable upstream,,38
+jpc-qlcolorcode,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,38
+mcplinker,cask,disabled,2026-11-08,2026-11-08,is no longer available upstream,,38
+therm,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,38
+libart,formula,deprecated,2026-07-17,2027-01-17,has an archived upstream repository,,37
+oranda,formula,deprecated,2026-11-24,2027-11-24,is not maintained upstream,,37
+alipay-key-tool,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,37
+go-shiori,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,37
+iqmol,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,37
+dxflib,formula,deprecated,2026-10-21,2027-10-21,has a removed upstream repository,,36
+irrtoolset,formula,deprecated,2026-12-22,2027-12-22,has an archived upstream repository,bgpq4,35
+truffle,formula,disabled,2026-09-16,2026-09-16,is not supported upstream,,35
+bisq,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,35
+hashbackup,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,35
+kty,formula,deprecated,2026-10-15,2027-04-15,is not maintained upstream,,34
+libbitcoin-consensus,formula,disabled,2026-12-13,2026-12-13,does not build,,34
+lxsplit,formula,deprecated,2026-07-17,2027-01-17,is not maintained upstream,,34
+qodem,formula,deprecated,2026-07-17,2027-01-17,is not maintained upstream,,34
+backyard-ai,cask,deprecated,2026-09-20,,is discontinued upstream,,34
+enigma-game,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,34
+flame,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,34
+freeorion,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,34
+hyper@canary,cask,deprecated,2026-11-08,,is discontinued upstream,,34
+igdm,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,34
+psi-plus,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,34
+swimat,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,34
+cdsclient,formula,deprecated,2026-12-05,2027-06-05,is no longer reliably reachable upstream,,33
+glbinding@2,formula,deprecated,2026-05-18,2027-05-18,is not maintained upstream,,33
+ndenv,formula,disabled,2026-08-24,2026-08-24,is deprecated upstream,nodenv,33
+newlisp,formula,deprecated,2026-10-22,2027-10-22,has a removed upstream repository,,33
+affinity-photo@1,cask,disabled,2026-11-01,2026-11-01,is discontinued upstream,affinity,33
+after-dark-classic,cask,deprecated,2026-05-14,,is discontinued upstream,,33
+brewtarget,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,33
+jquake,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,33
+localizationeditor,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,33
+lofi,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,33
+plug,cask,deprecated,2026-01-14,,is now exclusively distributed on the Mac App Store,,33
+semulov,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,33
+tiddly,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,33
+curlftpfs,formula,deprecated,2026-06-21,2027-06-21,is not maintained upstream,,32
+dogecoin,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,32
+haptic-touch-bar,cask,disabled,2026-03-30,2026-03-30,is not maintained upstream,,32
+lightproxy,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,32
+openmsx-emulator,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,32
+plotdigitizer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,32
+clblas,formula,deprecated,2026-12-27,2027-12-27,has an archived upstream repository,,31
+ems-flasher,formula,deprecated,2026-11-29,2027-05-29,is not maintained upstream,,31
+fourstore,formula,deprecated,2026-01-12,2027-01-12,needs EOL `pcre`,,31
+libsbol,formula,deprecated,2026-03-01,2027-03-01,is not maintained upstream,,31
+mp3blaster,formula,deprecated,2026-06-01,2027-06-01,is not maintained upstream,,31
+developerexcuses,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,31
+font-ark-pixel-16px-proportional,cask,deprecated,2026-09-26,,is discontinued upstream,,31
+hedgewars,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,31
+macjournal,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,31
+mycrypto,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,31
+olive,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,31
+react-proto,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,31
+ultimate,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,31
+worldpainter,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,31
+bold,formula,deprecated,2026-08-19,2027-02-19,does not build with Zig >= 0.15,,30
+ccal,formula,disabled,2026-12-24,2026-12-24,does not build,,30
+cityhash,formula,deprecated,2026-05-13,2027-05-13,has an archived upstream repository,,30
+ry,formula,deprecated,2026-11-20,2027-05-20,is not maintained upstream,,30
+sigi,formula,deprecated,2026-09-17,2027-09-17,was built with a source file whose checksum has changed since,,30
+affinity-designer@1,cask,disabled,2026-11-01,2026-11-01,is discontinued upstream,affinity,30
+algodoo,cask,disabled,2026-11-16,2026-11-16,is no longer reliably reachable upstream,,30
+alpha,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,30
+angband-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,30
+brisk,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,30
+epoch-flip-clock,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,30
+moebius,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,30
+nulloy,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,30
+pages-data-merge,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,30
+quassel-client,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,30
+sqlight,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,30
+sunvox,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,30
+toptracker,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,30
+globjects,formula,deprecated,2026-05-18,2027-05-18,is not maintained upstream,,29
+plumesign,formula,deprecated,2026-12-27,2027-12-27,has an archived upstream repository,,29
+sbuild,formula,disabled,2026-12-24,2026-12-24,has an archived upstream repository,,29
+tarsnap-gui,formula,deprecated,2026-05-19,2027-05-19,needs end-of-life Qt 5,,29
+brisync,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,29
+exfalso,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,29
+mymonero,cask,deprecated,2026-12-13,,is discontinued upstream,,29
+objektiv,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,29
+quassel,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,29
+wacom-inkspace,cask,deprecated,2026-10-04,,is discontinued upstream,,29
+afuse,formula,deprecated,2026-06-21,2027-06-21,is not maintained upstream,,28
+amdatu-bootstrap,formula,disabled,2026-09-25,2026-09-25,is not maintained upstream,,28
+brag,formula,deprecated,2026-02-04,2027-02-04,is not maintained upstream,,28
+dupseek,formula,deprecated,2026-01-05,2027-01-05,is not available via HTTPS,,28
+securefs,formula,deprecated,2026-06-21,2027-06-21,needs unmaintained `libfuse@2`,,28
+cncjs,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,28
+grid-clock,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,28
+hydrus-network,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,28
+nanoem,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,28
+opendnsupdater,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,28
+opera@beta,cask,deprecated,2026-02-05,,is discontinued upstream,,28
+simpleclock,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,28
+tau,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,28
+ttscoff-mmd-quicklook,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,28
+iowow,formula,deprecated,2026-09-18,2027-03-18,was built with a source file whose checksum has changed since,,27
+kettle,formula,disabled,2026-09-19,2026-09-19,changed its license to BUSL on the next release,,27
+spdx-sbom-generator,formula,disabled,2026-02-13,2026-02-13,has an archived upstream repository,,27
+baretorrent,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,27
+couleurs,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,27
+fmail,cask,disabled,2026-10-11,2026-10-11,is no longer available upstream,,27
+icestudio,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,27
+lockdown,cask,disabled,2026-03-02,2026-03-02,is not maintained upstream,,27
+mjml-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,27
+qblocker,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,27
+smcfancontrol@beta,cask,deprecated,2026-12-07,,is not maintained upstream,,27
+ubports-installer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,27
+vassal,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,27
+gssh,formula,disabled,2026-06-03,2026-06-03,has an archived upstream repository,,26
+ios-class-guard,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,,26
+yconalyzer,formula,deprecated,2026-06-05,2027-06-05,is not maintained upstream,,26
+camed,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,26
+codux,cask,disabled,2026-11-01,2026-11-01,is not maintained upstream,,26
+electric-sheep,cask,disabled,2026-03-02,2026-03-02,is not maintained upstream,,26
+hp-prime,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,26
+lbry,cask,disabled,2026-11-30,2026-11-30,is not maintained upstream,,26
+papyrus,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,26
+pivy-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,26
+realforce,cask,disabled,2026-05-28,2026-05-28,is no longer reliably reachable upstream,,26
+chainhook,formula,deprecated,2026-02-27,2027-02-27,has an archived upstream repository,,25
+lexido,formula,disabled,2026-12-21,2026-12-21,has an archived upstream repository,,25
+libgdata,formula,disabled,2026-09-05,2026-09-05,is not maintained upstream,,25
+service-weaver,formula,disabled,2026-06-14,2026-06-14,is not maintained upstream,,25
+vimpc,formula,deprecated,2026-01-11,2027-01-11,is not maintained upstream,,25
+aqua-app,cask,disabled,2026-08-20,2026-08-20,is discontinued upstream,,25
+aria-maestosa,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,25
+qlfits,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,25
+routeconverter,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,25
+autobench,formula,disabled,2026-09-30,2026-09-30,is not maintained upstream,,24
+aws-keychain,formula,disabled,2026-12-08,2026-12-08,is not maintained upstream,aws-vault,24
+cartridge-cli,formula,deprecated,2026-01-31,2027-01-31,has an archived upstream repository,tt,24
+grafana-agent,formula,disabled,2026-02-01,2026-02-01,is deprecated upstream,grafana-alloy,24
+jetty-runner,formula,disabled,2026-06-04,2026-06-04,is deprecated upstream,,24
+launch4j,formula,disabled,2026-09-25,2026-09-25,is not supported upstream,,24
+tmpwatch,formula,deprecated,2026-11-24,2027-11-24,has an archived upstream repository,,24
+iconizer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,24
+loungy,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,24
+micro-sniff,cask,disabled,2026-07-28,2026-07-28,is now exclusively distributed on the Mac App Store,,24
+pikopixel,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,24
+quaternion,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,24
+scihubeva,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,24
+spotify4bigsur,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,24
+docker-machine-nfs,formula,disabled,2026-04-27,2026-04-27,has an archived upstream repository,,23
+fsw,formula,deprecated,2026-01-04,2027-01-04,is not maintained upstream,fswatch,23
+libcpuid,formula,disabled,2026-09-25,2026-09-25,is not supported upstream,,23
+vstr,formula,deprecated,2026-07-17,2027-01-17,is not maintained upstream,,23
+yamcha,formula,disabled,2026-10-11,2026-10-11,is not maintained upstream,,23
+active-trader-pro,cask,disabled,2026-12-17,2026-12-17,is discontinued upstream,,23
+airpass,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+ankama,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+deco,cask,disabled,2026-04-30,2026-04-30,is not maintained upstream,,23
+electronmail,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+endless-sky-high-dpi,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+fertigt-slate,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+isimulator,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+knock-app,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,23
+mjolnir,cask,disabled,2026-11-30,2026-11-30,is not maintained upstream,,23
+qdslrdashboard,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+qlswift,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,23
+sengi,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+sonic-robo-blast-2,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+transmission@nightly,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,23
+atomist-cli,formula,disabled,2026-08-01,2026-08-01,is not maintained upstream,,22
+cmuclmtk,formula,deprecated,2026-07-18,2027-01-18,is not maintained upstream,,22
+configen,formula,deprecated,2026-10-21,2027-10-21,has an archived upstream repository,,22
+ekg2,formula,disabled,2026-05-18,2026-05-18,is not maintained upstream,,22
+http_load,formula,disabled,2026-07-24,2026-07-24,has a removed upstream repository,,22
+mdz,formula,deprecated,2026-01-13,2027-01-13,is not supported upstream,,22
+slimerjs,formula,deprecated,2026-12-24,2027-06-24,is not maintained upstream,,22
+1password-cli@1,cask,disabled,2026-06-11,2026-06-11,is not maintained upstream,,22
+dmidiplayer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,22
+font-opendyslexic,cask,disabled,2026-09-27,2026-09-27,is no longer reliably reachable upstream,,22
+lo-rain,cask,disabled,2026-09-21,2026-09-21,is no longer reliably reachable upstream,,22
+osmc,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,22
+pokemon-reborn,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,22
+sonic-robo-blast-2-kart,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,22
+7777,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,21
+assinador-serpro,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,21
+cumulus,cask,disabled,2026-04-30,2026-04-30,is not maintained upstream,,21
+inkdown,cask,disabled,2026-01-27,2026-01-27,is now exclusively distributed on the Mac App Store,,21
+kindle-comic-creator,cask,disabled,2026-02-11,2026-02-11,is not maintained upstream,,21
+lemonlime,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,21
+pixel-picker,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,21
+quickgeojson,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,21
+simpholders,cask,disabled,2026-12-23,2026-12-23,is no longer available upstream,,21
+fuse-zip,formula,deprecated,2026-06-21,2027-06-21,is not maintained upstream,,20
+itex2mml,formula,deprecated,2026-12-17,2027-06-17,is not maintained upstream,,20
+libu2f-server,formula,disabled,2026-11-22,2026-11-22,is not maintained upstream,libfido2,20
+quictls,formula,disabled,2026-05-19,2026-05-19,has an archived upstream repository,,20
+safestringlib,formula,deprecated,2026-07-26,2027-01-26,has an archived upstream repository,,20
+apple-hewlett-packard-printer-drivers,cask,disabled,2026-11-11,2026-11-11,is not maintained upstream,,20
+armory,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,20
+chronos,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,20
+html-mangareader,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,20
+n1ghtshade,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,20
+spacesaver,cask,disabled,2026-04-05,2026-04-05,no longer meets the criteria for acceptable casks,,20
+starsector,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,20
+surge-synthesizer,cask,disabled,2026-03-02,2026-03-02,is discontinued upstream,surge-xt,20
+sysdig-inspect,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,20
+tuck,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,20
+liboil,formula,deprecated,2026-08-14,2027-02-14,is not maintained upstream,orc,19
+tokyo-dystopia,formula,deprecated,2026-04-18,2027-04-18,is not maintained upstream,,19
+bili-downloader,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,19
+elephicon,cask,disabled,2026-12-23,2026-12-23,is no longer available upstream,,19
+font-gentium-basic,cask,disabled,2026-06-25,2026-06-25,is discontinued upstream,,19
+mmhmm,cask,disabled,2026-05-27,2026-05-27,is discontinued upstream,,19
+quicklook-pfm,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,19
+react-studio,cask,disabled,2026-07-24,2026-07-24,is not maintained upstream,,19
+retroshare,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,19
+tales-of-majeyal,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,19
+tidelift,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,19
+avce00,formula,deprecated,2026-07-17,2027-01-17,is not maintained upstream,,18
+hyperestraier,formula,deprecated,2026-04-18,2027-04-18,is not maintained upstream,,18
+nuvie,formula,disabled,2026-01-23,2026-01-23,has moved to the ScummVM project,scummvm,18
+tpl,formula,disabled,2026-12-11,2026-12-11,has an archived upstream repository,,18
+dyn-updater,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,18
+duckietv,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,18
+font-gentium-book-basic,cask,disabled,2026-06-25,2026-06-25,is discontinued upstream,,18
+knuff,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,18
+phd2,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,18
+pycharm-edu,cask,disabled,2026-02-11,2026-02-11,is discontinued upstream,,18
+sekey,cask,disabled,2026-05-27,2026-05-27,is not maintained upstream,,18
+sleipnir,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,18
+textbar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,18
+vym,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,18
+rbenv-chefdk,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,,17
+abstract,cask,disabled,2026-10-03,2026-10-03,is no longer available upstream,,17
+ballast,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,17
+boltai@1,cask,disabled,2026-06-01,2026-06-01,is not maintained upstream,,17
+copytranslator,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,17
+modmove,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,17
+packet-peeper,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,17
+poi,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,17
+teeworlds,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,17
+valley,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,17
+weektodo,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,17
+ghc@9.4,formula,disabled,2026-01-05,2026-01-05,is not maintained upstream,,16
+pakchois,formula,deprecated,2026-12-14,2027-06-14,is not maintained upstream,,16
+candybar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,16
+drawpile,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,16
+kern,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,16
+pokemon-showdown,cask,disabled,2026-06-08,2026-06-08,is discontinued upstream,,16
+qlplayground,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,16
+redeclipse,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,16
+td-agent,cask,disabled,2026-03-01,2026-03-01,is discontinued upstream,,16
+turtl,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,16
+writerside,cask,disabled,2026-08-20,2026-08-20,is discontinued upstream,,16
+gorilla-cli,formula,disabled,2026-06-17,2026-06-17,is not maintained upstream,,15
+jsontoolkit,formula,disabled,2026-04-17,2026-04-17,does not build,,15
+qsoas,formula,disabled,2026-11-19,2026-11-19,needs end-of-life Qt 5,,15
+robodoc,formula,disabled,2026-12-16,2026-12-16,is not maintained upstream,,15
+zanata-client,formula,disabled,2026-09-25,2026-09-25,is not maintained upstream,,15
+cctalk,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,15
+encryptme,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,15
+grisbi,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,15
+invesalius,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,15
+kiibohd-configurator,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,15
+leela,cask,disabled,2026-03-04,2026-03-04,is discontinued upstream,,15
+little-navmap,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,15
+powder-player,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,15
+qlgradle,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,15
+qlnetcdf,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,15
+skype-for-business,cask,disabled,2026-05-09,2026-05-09,is discontinued upstream,,15
+volt-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,15
+vlmcsd,formula,disabled,2025-12-31,2025-12-31,has an archived upstream repository,,14
+jvmtop,formula,disabled,2026-09-25,2026-09-25,is not maintained upstream,,14
+mentat,formula,disabled,2026-01-10,2026-01-10,has an archived upstream repository,,14
+reop,formula,disabled,2026-09-27,2026-09-27,is not maintained upstream,,14
+xbee-comm,formula,deprecated,2026-07-19,2027-07-19,is not maintained upstream,,14
+aifun,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+autumn,cask,disabled,2026-04-30,2026-04-30,is not maintained upstream,,14
+betelguese,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+cinch,cask,disabled,2026-03-01,2026-03-01,is not maintained upstream,,14
+detexify,cask,disabled,2026-03-28,2026-03-28,is discontinued upstream,,14
+dust3d,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+haroopad,cask,disabled,2026-01-05,2026-01-05,is not maintained upstream,,14
+katana-app,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+nault,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+pktriot,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+postbox,cask,deprecated,2026-11-14,,is discontinued upstream,emclient,14
+qth,cask,disabled,2026-02-24,2026-02-24,is now exclusively distributed on the Mac App Store,,14
+thyme,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+wintertime,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+xit,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+zandronum,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,14
+cargo-shuttle,formula,disabled,2026-02-06,2026-02-06,is not maintained upstream,,13
+orogene,formula,disabled,2026-08-13,2026-08-13,is not supported upstream,,13
+tundra,formula,deprecated,2026-02-17,2027-02-17,has an archived upstream repository,,13
+xlearn,formula,disabled,2026-09-25,2026-09-25,is not supported upstream,,13
+bluesense,cask,disabled,2026-03-30,2026-03-30,is not maintained upstream,,13
+coinomi-wallet,cask,disabled,2026-05-27,2026-05-27,is now exclusively distributed on the Mac App Store,,13
+gauntlet,cask,disabled,2026-11-28,2026-11-28,is not maintained upstream,,13
+gridea,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,13
+operadriver,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,13
+pd-l2ork,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,13
+rocks-n-diamonds,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,13
+strawberry-wallpaper,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,13
+tidgi,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,13
+virtualhostx,cask,disabled,2026-11-08,2026-11-08,is discontinued upstream,,13
+x-moto,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,13
+apophenia,formula,disabled,2026-05-16,2026-05-16,needs `gsl` but is under an incompatible license,,12
+elektra,formula,disabled,2026-01-10,2026-01-10,has an archived upstream repository,,12
+esniper,formula,disabled,2026-09-30,2026-09-30,is not maintained upstream,,12
+aladin,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,12
+bilimini,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,12
+ccstudio,cask,disabled,2026-09-27,2026-09-27,is no longer available upstream,calibrite-profiler,12
+lw-scanner,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,12
+midi-router-client,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,12
+nagbar,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,12
+pure-writer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,12
+syncalicious,cask,disabled,2026-04-30,2026-04-30,is not maintained upstream,,12
+unity-android-support-for-editor,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,12
+wail,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,12
+wing-personal,cask,deprecated,2026-09-14,,is discontinued upstream,,12
+zettelkasten,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,12
+fauna-shell,formula,disabled,2026-06-22,2026-06-22,is not maintained upstream,,11
+geomview,formula,disabled,2026-09-25,2026-09-25,is not supported upstream,,11
+neosync,formula,disabled,2026-10-02,2026-10-02,has an archived upstream repository,,11
+irpf2025,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,11
+lynkeos,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,11
+nslogger,cask,disabled,2026-03-02,2026-03-02,is not maintained upstream,,11
+olympus,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,11
+startupizer,cask,disabled,2026-01-05,2026-01-05,is discontinued upstream,,11
+the-unofficial-homestuck-collection,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,11
+vibemeter,cask,disabled,2026-11-28,2026-11-28,is not maintained upstream,codexbar,11
+bookloupe,formula,deprecated,2026-01-05,2027-01-05,is not available via HTTPS,,10
+chakra,formula,disabled,2026-03-28,2026-03-28,fails to run on Linux after rebuild and last release was 2020-12-08,,10
+ircd-irc2,formula,disabled,2026-04-06,2026-04-06,is not maintained upstream,,10
+libpcl,formula,disabled,2026-09-25,2026-09-25,is not supported upstream,,10
+ppss,formula,deprecated,2026-07-17,2027-01-17,is deprecated upstream,,10
+uffizzi,formula,disabled,2026-12-26,2026-12-26,does not build,,10
+ananas-analytics-desktop-edition,cask,disabled,2026-02-22,2026-02-22,is not maintained upstream,,10
+decloner,cask,disabled,2026-04-01,2026-04-01,is not maintained upstream,,10
+dixa,cask,disabled,2026-12-23,2026-12-23,is no longer available upstream,,10
+font-golos-ui,cask,disabled,2026-08-07,2026-08-07,requires a login to download,,10
+jpadilla-rabbitmq,cask,disabled,2026-04-16,2026-04-16,is not maintained upstream,,10
+lunasea,cask,disabled,2026-04-02,2026-04-02,is discontinued upstream,,10
+netxms-console,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,10
+sanctum,cask,disabled,2026-09-16,2026-09-16,is no longer available upstream,,10
+simply-fortran,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,10
+supermjograph,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,10
+tigerjython,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,10
+tvrenamer,cask,disabled,2026-03-02,2026-03-02,is not maintained upstream,,10
+watchfacestudio,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,10
+git-series,formula,disabled,2026-09-14,2026-09-14,is not maintained upstream,,9
+opentsdb,formula,disabled,2026-09-25,2026-09-25,is not maintained upstream,,9
+regula,formula,disabled,2026-04-27,2026-04-27,has an archived upstream repository,policy-engine,9
+coffitivity-offline,cask,disabled,2026-04-30,2026-04-30,is not maintained upstream,,9
+editaro,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,9
+energia,cask,disabled,2026-10-03,2026-10-03,is no longer available upstream,,9
+novation-play,cask,disabled,2026-02-22,2026-02-22,download requires authentication,,9
+rolisteam,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,9
+tabtopus,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,9
+vimediamanager,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,9
+touca,formula,disabled,2026-08-13,2026-08-13,is not maintained upstream,,8
+blheli-configurator,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,8
+bonitastudiocommunity,cask,disabled,2026-04-03,2026-04-03,is discontinued upstream,,8
+deepstream,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,8
+firefly-iota-desktop,cask,deprecated,2026-11-08,,is discontinued upstream,,8
+keepassxc@snapshot,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,8
+pliim,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,8
+pynsource,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,8
+slicer@preview,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,8
+volta-app,cask,disabled,2026-02-23,2026-02-23,is no longer available upstream,,8
+cortexso,formula,disabled,2026-07-19,2026-07-19,has an archived upstream repository,,7
+flvstreamer,formula,disabled,2026-03-21,2026-03-21,is not maintained upstream,,7
+get-flash-videos,formula,disabled,2026-03-21,2026-03-21,is not maintained upstream,,7
+affinity-publisher@1,cask,disabled,2026-11-01,2026-11-01,is discontinued upstream,affinity,7
+bison-wallet,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,7
+conferences,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,7
+majsoul-plus,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,7
+mockplus,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,7
+servpane,cask,disabled,2026-01-05,2026-01-05,is not maintained upstream,,7
+sql-tabs,cask,disabled,2026-09-07,2026-09-07,is not maintained upstream,,7
+warsow,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,7
+haste-client,formula,disabled,2026-04-18,2026-04-18,has an archived upstream repository,,6
+driftwood,formula,disabled,2026-04-27,2026-04-27,has an archived upstream repository,trufflehog,6
+libspelling@0.2,formula,disabled,2026-01-11,2026-01-11,is a versioned formula,,6
+micro_inetd,formula,disabled,2026-03-18,2026-03-18,is not maintained upstream,,6
+mp3fs,formula,deprecated,2026-06-21,2027-06-21,is not maintained upstream,,6
+pari-nflistdata,formula,disabled,2026-10-22,2026-10-22,has a removed upstream repository,,6
+terrahub,formula,disabled,2026-02-13,2026-02-13,is not maintained upstream,,6
+airtrash,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,6
+cinco,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,6
+cisco-proximity,cask,disabled,2026-05-18,2026-05-18,is discontinued upstream,,6
+corona-tracker,cask,disabled,2026-11-30,2026-11-30,is discontinued upstream,,6
+firefly-shimmer,cask,deprecated,2026-11-08,,is discontinued upstream,,6
+inloop-qlplayground,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,6
+manyverse,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,6
+mbed-studio,cask,deprecated,2026-11-09,,is discontinued upstream,,6
+navicat-data-modeler-essentials,cask,deprecated,2026-02-23,,is discontinued upstream,,6
+quail,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,6
+skychart,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,6
+space-saver,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,6
+weakauras-companion,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,6
+dromeaudio,formula,disabled,2026-08-02,2026-08-02,is not maintained upstream,,5
+ext2fuse,formula,disabled,2026-03-06,2026-03-06,is not maintained upstream,,5
+nicovideo-dl,formula,disabled,2026-10-23,2026-10-23,has a removed upstream repository,,5
+qjson,formula,disabled,2026-11-22,2026-11-22,has an archived upstream repository,,5
+rofs-filtered,formula,deprecated,2026-06-21,2027-06-21,is not maintained upstream,,5
+ideamaker,cask,disabled,2026-01-23,2026-01-23,is no longer reliably reachable upstream,,5
+lego-mindstorms-ev3,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,5
+mailtrackerblocker,cask,disabled,2026-11-11,2026-11-11,does not support macOS Sonoma or newer,,5
+receiptquicklook,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,5
+repoz,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,5
+techsmith-capture,cask,disabled,2026-03-28,2026-03-28,is no longer available upstream,snagit,5
+thangs-sync,cask,disabled,2026-12-23,2026-12-23,is no longer available upstream,,5
+time-to-leave,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,5
+todour,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,5
+wireframe-sketcher,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,5
+xampp@7,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,5
+neverest,formula,disabled,2026-09-20,2026-09-20,does not build,,4
+pcb,formula,disabled,2026-09-06,2026-09-06,is not maintained upstream,,4
+wdfs,formula,disabled,2026-03-06,2026-03-06,is not maintained upstream,,4
+yamdi,formula,disabled,2026-03-21,2026-03-21,is not maintained upstream,,4
+bricksmith,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4
+guijs,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4
+instatus-out,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4
+ipepresenter,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4
+moscow-ml,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4
+openforis-collect,cask,disabled,2026-10-12,2026-10-12,does not pass the macOS Gatekeeper check,,4
+pololu-avr-programmer-v2,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4
+prezi-next,cask,disabled,2026-04-06,2026-04-06,is discontinued upstream,,4
+vertcoin-core,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,4
+voxql,cask,disabled,2026-09-27,2026-09-27,no longer meets the criteria for acceptable casks,,4
+grantlee,formula,disabled,2026-04-03,2026-04-03,is not maintained upstream,ktexttemplate,3
+augur,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3
+betwixt,cask,disabled,2026-04-30,2026-04-30,is not maintained upstream,,3
+codeship-jet,cask,disabled,2026-04-04,2026-04-04,is no longer available upstream,,3
+electrocrud,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3
+hermit-crab,cask,disabled,2026-05-16,2026-05-16,is no longer available upstream,,3
+isyncer,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3
+license-control-center,cask,disabled,2026-05-27,2026-05-27,is discontinued upstream,,3
+material-colors,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3
+megazeux,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3
+mmhmm-studio,cask,disabled,2026-05-27,2026-05-27,is discontinued upstream,,3
+mumble@snapshot,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3
+quickapp-studio,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3
+ringcentral-phone,cask,disabled,2026-12-23,2026-12-23,is discontinued upstream,ringcentral,3
+safeincloud-password-manager,cask,disabled,2026-03-15,2026-03-15,is now exclusively distributed on the Mac App Store,,3
+surfeasy-vpn,cask,disabled,2026-01-05,2026-01-05,is discontinued upstream,,3
+tlv,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,3
+rmcast,formula,disabled,2026-09-15,2026-09-15,has a removed upstream repository,,2
+ucg,formula,disabled,2026-09-25,2026-09-25,is not supported upstream,,2
+fmail2,cask,disabled,2026-05-16,2026-05-16,is discontinued upstream,,2
+font-andron-scriptor-web,cask,disabled,2026-01-24,2026-01-24,is no longer available upstream,,2
+groestlcoin-core,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2
+irpf2024,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2
+league-displays,cask,disabled,2026-10-14,2026-10-14,is no longer available upstream,,2
+menutube,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2
+morkro-papyrus,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,2
+polkadot-js,cask,disabled,2026-08-04,2026-08-04,is discontinued upstream,,2
+mmsrip,formula,disabled,2026-03-17,2026-03-17,is not maintained upstream,,1
+sgr,formula,disabled,2026-06-21,2026-06-21,is not maintained upstream,,1
+arkiwi,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1
+bit-fiddle,cask,disabled,2026-05-14,2026-05-14,is now exclusively distributed on the Mac App Store,,1
+cahier,cask,disabled,2026-02-23,2026-02-23,is discontinued upstream,,1
+celestialteapot-runway,cask,disabled,2026-05-03,2026-05-03,is no longer available upstream,,1
+heimdall-suite,cask,disabled,2026-03-29,2026-03-29,no longer meets the criteria for acceptable casks,,1
+jpadilla-redis,cask,disabled,2026-04-16,2026-04-16,is not maintained upstream,,1
+rewind,cask,disabled,2026-01-05,2026-01-05,is not maintained upstream,,1
+ryver,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1
+skyfonts,cask,disabled,2026-11-02,2026-11-02,is discontinued upstream,,1
+ved,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1
+wannianli,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,1
+unite-phone,cask,disabled,2025-12-31,2025-12-31,is no longer reliably reachable upstream,,0
+boxcryptor,cask,disabled,2026-01-07,2026-01-07,is discontinued upstream,,0
+fantasy-grounds,cask,disabled,2026-03-16,2026-03-16,is discontinued upstream,,0
+irpf2023,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,0
+langgraph-studio,cask,disabled,2026-08-30,2026-08-30,is discontinued upstream,,0
+limitless,cask,disabled,2026-06-21,2026-06-21,is discontinued upstream,,0
+ncar-ncl,cask,disabled,2026-01-27,2026-01-27,is no longer available upstream,,0
+privatevpn,cask,disabled,2026-01-07,2026-01-07,is no longer reliably reachable upstream,,0
+qmoji,cask,disabled,2026-09-01,2026-09-01,does not pass the macOS Gatekeeper check,,0
+serene,cask,disabled,2026-08-04,2026-08-04,is not maintained upstream,,0
+skype,cask,disabled,2026-05-09,2026-05-09,is discontinued upstream,,0
+skype@preview,cask,disabled,2026-05-09,2026-05-09,is discontinued upstream,,0
+unlox,cask,disabled,2026-03-02,2026-03-02,is not maintained upstream,,0
